@@ -105,5 +105,10 @@
    "புத்தகத்தைப் பெறுங்கள்"
   ]
  },
- "imgS": "/img/promo/smashwords-sale-2026-wide-s.webp"
+ "imgS": "/img/promo/smashwords-sale-2026-wide-s.webp",
+ "ru": {
+  "img": "/img/promo/smashwords-sale-2026-wide-ru.webp",
+  "img2": "/img/promo/smashwords-sale-2026-wide-ru@2x.webp",
+  "imgS": "/img/promo/smashwords-sale-2026-wide-ru-s.webp"
+ }
 }

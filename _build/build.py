@@ -545,8 +545,9 @@ def sale_block(lang, kind, slug):
     if kind != "books" or slug != "what-if-everything-turns-out-well":
         return ""
     x = SALE["t"].get(lang, SALE["t"]["en"])
+    SI = SALE["ru"] if lang in ("ru", "uk") else SALE
     return (f'<a class="sale" data-until="{SALE["until"]}" href="{SALE["url"]}" target="_blank" rel="noopener">'
-            f'<img src="{SALE["img"]}" srcset="{SALE["imgS"]} 720w, {SALE["img"]} 1200w, {SALE["img2"]} 2172w" sizes="(max-width:860px) 100vw, 820px" alt="{esc(x[0])}" width="1200" height="400" loading="lazy">'
+            f'<img src="{SI["img"]}" srcset="{SI["imgS"]} 720w, {SI["img"]} 1200w, {SI["img2"]} 2172w" sizes="(max-width:860px) 100vw, 820px" alt="{esc(x[0])}" width="1200" height="400" loading="lazy">'
             f'<span class="sale-cap">{esc(x[1])} <b>{esc(x[2])} →</b></span></a>'
             f'<script>(function(){{var a=document.currentScript.previousElementSibling;if(Date.now()>=Date.parse(a.dataset.until))a.remove();}})();</script>')
 
