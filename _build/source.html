@@ -27,6 +27,12 @@
 }
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
+/* always-visible scrollbar that can be dragged with the mouse (Chrome/Edge would otherwise show a thin overlay bar) */
+html::-webkit-scrollbar{width:14px}
+html::-webkit-scrollbar-track{background:#E6ECF8}
+html::-webkit-scrollbar-thumb{background:#8FA0CF;border-radius:8px;border:3px solid #E6ECF8;min-height:48px}
+html::-webkit-scrollbar-thumb:hover{background:#5D70B0}
+@supports not selector(::-webkit-scrollbar){html{scrollbar-width:auto;scrollbar-color:#8FA0CF #E6ECF8}}
 @media (prefers-reduced-motion: reduce){html{scroll-behavior:auto}*{animation:none!important;transition:none!important}}
 body{background:var(--page);color:var(--ink);font-family:var(--body);font-size:17px;line-height:1.55}
 body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:30;background:var(--card)}
@@ -38,7 +44,7 @@ p{margin:0}
 svg.i{width:22px;height:22px;flex:none;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
 
 /* header */
-header.top{position:sticky;top:env(safe-area-inset-top,0px);z-index:20;background:rgba(255,255,255,.92);backdrop-filter:blur(12px);box-shadow:0 1px 0 var(--line)}
+header.top{position:sticky;top:env(safe-area-inset-top,0px);z-index:20;background:#fff;box-shadow:0 1px 0 var(--line)}
 header.top .wrap{display:flex;align-items:center;gap:20px;padding-block:10px}
 .brand{display:flex;align-items:center;gap:10px;text-decoration:none;margin-right:auto;min-width:0}
 .brand svg{width:44px;height:44px;flex:none}
@@ -1178,7 +1184,7 @@ document.getElementById("btn-terms").onclick = () => openDialog(`<h3>${t("terms"
 
 const navLinks=[...document.querySelectorAll("nav.main a")];
 const secs=["top","books","apps","courses","about"].map(id=>document.getElementById(id));
-addEventListener("scroll",()=>{ let cur=0; secs.forEach((s,i)=>{ if(s && s.getBoundingClientRect().top<160) cur=i; }); navLinks.forEach((a,i)=>a.classList.toggle("on",i===cur)); },{passive:true});
+let navTick=false; addEventListener("scroll",()=>{ if(navTick) return; navTick=true; requestAnimationFrame(()=>{ navTick=false; let cur=0; secs.forEach((s,i)=>{ if(s && s.getBoundingClientRect().top<160) cur=i; }); navLinks.forEach((a,i)=>a.classList.toggle("on",i===cur)); }); },{passive:true});
 
 (function(){
   const dlgL=document.getElementById("lp"), grid=document.getElementById("lp-grid");
