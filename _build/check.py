@@ -34,8 +34,18 @@ for path, alts in pages.items():
         if p not in pages: probs.append(f"{path} hreflang target missing {p}")
         elif SITE + path not in pages[p].values(): probs.append(f"{path} not reciprocal with {p}")
 sm = open(os.path.join(ROOT, "sitemap.xml")).read()
-locs = re.findall(r"<loc>([^<]+)</loc>", sm)
+parts = re.findall(r"<sitemap><loc>([^<]+)</loc>", sm)  # sitemap index -> section sitemaps
+locs = []
+for u in parts:
+    f = os.path.join(ROOT, u.replace(SITE + "/", ""))
+    if not os.path.exists(f): probs.append(f"sitemap part missing {u}"); continue
+    locs += re.findall(r"<loc>([^<]+)</loc>", open(f).read())
+if not parts: locs = re.findall(r"<loc>([^<]+)</loc>", sm)
+root = open(os.path.join(ROOT, "index.html"), encoding="utf-8").read()
+if f'<link rel="canonical" href="{SITE}/">' not in root: probs.append("root canonical missing")
 for u in locs:
+    if u == SITE + "/": continue
     if u.replace(SITE, "") not in pages: probs.append(f"sitemap missing page {u}")
+if len(locs) != len(set(locs)): probs.append("sitemap duplicates")
 print(f"pages {len(pages)}, sitemap {len(locs)}, problems {len(probs)}")
 for p in probs[:60]: print(" ", p)

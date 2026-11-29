@@ -37,6 +37,31 @@ SOON_SLUGS = {"figure-out-why", "free-again", "pill-reminder", "perennial", "aff
 SOON_TXT = json.load(open(os.path.join(B, "soon.json"), encoding="utf-8"))
 FREE_APPS = {1, 2}  # MOMENT NOW, BREATH PRANA MOMENT (as on the site)
 
+SEO2 = json.load(open(os.path.join(B, "seo2", "strings.json"), encoding="utf-8"))
+LEGAL = json.load(open(os.path.join(B, "seo2", "legal.json"), encoding="utf-8"))
+LEGAL_LANGS = list(LEGAL)  # en, ru; other languages link to the English page
+AUTO_TR = SEO2["auto_tr"]  # languages whose articles are machine translated and not reviewed
+PATH_POST_SLUGS = ["how-to-stop-overthinking", "how-to-make-a-hard-decision", "breathing-exercises-for-calm"]  # step 3 of the three home "paths"
+
+
+def legal_url(lang, kind):
+    return f"/{lang if lang in LEGAL_LANGS else 'en'}/{kind}/"
+
+
+def git_date(*paths):
+    """last commit date of the given source files (YYYY-MM-DD); TODAY for uncommitted changes"""
+    rel = [os.path.relpath(x, ROOT) for x in paths if os.path.exists(x)]
+    if not rel:
+        return TODAY
+    try:
+        if subprocess.run(["git", "status", "--porcelain", "--"] + rel, cwd=ROOT, capture_output=True, text=True).stdout.strip():
+            return TODAY
+        d = subprocess.run(["git", "log", "-1", "--format=%cs", "--"] + rel, cwd=ROOT, capture_output=True, text=True).stdout.strip()
+        return d or TODAY
+    except Exception:
+        return TODAY
+
+
 PRUNE = ["I18N", "STORY", "FEAT", "APP_TXT", "BOOK_TXT", "ML_TXT", "EXTRA", "CF_TXT", "CT_TXT", "FREE_TXT", "APP_HINT", "ALSO_TXT", "RV_TXT"]
 
 
@@ -165,6 +190,17 @@ def complete(l):
 COMPLETE = [l for l in LANGS if complete(l)]
 print("languages with full texts:", " ".join(COMPLETE))
 JS = SEO_JS % (json.dumps(BOOK_SLUGS_RU), json.dumps(APP_SLUGS), json.dumps(MORE, ensure_ascii=False), json.dumps(COMPLETE)) + JS
+_pp = {}
+for _l in COMPLETE:
+    _pp[_l] = []
+    for _s in PATH_POST_SLUGS:
+        _f = os.path.join(B, "content", _l, "blog", _s + ".json")
+        _d = json.load(open(_f, encoding="utf-8")) if os.path.exists(_f) else None
+        _pp[_l].append([_d["h1"], url_item(_l, "blog", BLOG_SLUGS.index(_s))] if _d and _s in BLOG_SLUGS else None)
+JS = "const PATH_POSTS=" + json.dumps(_pp, ensure_ascii=False) + ";\n" + JS
+# privacy / terms are real pages now (links in build_home), not a dialog
+JS = must_replace(JS, 'document.getElementById("btn-privacy").onclick = () => openDialog(`<h3>${t("privacy")}</h3><p>${t("legal_body")}</p>`);\n', '')
+JS = must_replace(JS, 'document.getElementById("btn-terms").onclick = () => openDialog(`<h3>${t("terms")}</h3><p>${t("legal_body")}</p>`);\n', '')
 
 # split into one JS per language: big translation tables keep only English + that language
 lines = JS.split("\n")
@@ -279,11 +315,11 @@ def lang_name(l):
     return l
 
 
-def head(lang, title, desc, path, alts, og_img, og_type="website", jsonld=(), extra="", css=(CSS_FILE,)):
+def head(lang, title, desc, path, alts, og_img, og_type="website", jsonld=(), extra="", css=(CSS_FILE,), xdef=None):
     """alts: {lang: path} for hreflang"""
     hl = "".join(f'<link rel="alternate" hreflang="{HREFLANG.get(l, l)}" href="{SITE}{p}">' for l, p in alts.items())
-    if "en" in alts:
-        hl += f'<link rel="alternate" hreflang="x-default" href="{SITE}{alts["en"]}">'
+    if xdef or "en" in alts:
+        hl += f'<link rel="alternate" hreflang="x-default" href="{SITE}{xdef or alts["en"]}">'
     ld = "".join(f'<script type="application/ld+json">{json.dumps(j, ensure_ascii=False)}</script>' for j in jsonld)
     ver = "".join(f'<meta name="{k}" content="{esc(v)}">' for k, v in VERIFY.items())
     og_alt = "".join(f'<meta property="og:locale:alternate" content="{OG_LOCALE[l]}">' for l in alts if l != lang)
@@ -397,6 +433,7 @@ def footer(lang):
 <a class="brand" href="/{lang}/">{LOGO}<span><b>Nikolay Shcherbakov</b><span>{esc(META["brand_sub"].get(lang, META["brand_sub"]["en"]))}</span></span></a>
 <nav aria-label="Footer"><a href="/{lang}/#apps">{esc(U(lang, 'nav_apps'))}</a><a href="/{lang}/#books">{esc(U(lang, 'nav_books'))}</a><a href="/{lang}/blog/">{esc(U(lang, 'nav_blog'))}</a><a href="https://t.me/nikolay_intuition" rel="noopener">Telegram</a></nav>
 <nav class="social" aria-label="Social">""" + "".join(f'<a href="{u}" target="_blank" rel="noopener me">{esc(n)}</a>' for n, u in SOCIAL) + f"""</nav>
+<nav class="legal" aria-label="Legal"><a href="{legal_url(lang, 'privacy')}">{esc(SEO2["privacy"][lang])}</a><a href="{legal_url(lang, 'terms')}">{esc(SEO2["terms"][lang])}</a></nav>
 <p class="copy">{esc(META["copy"].get(lang, META["copy"]["en"]))}</p>
 </div></footer>
 <script src="{PAGE_JS_FILE}" defer></script>
@@ -444,7 +481,7 @@ def screens_html(slug, lang, name):
         from PIL import Image
         with Image.open(ROOT + u) as im:
             return im.size
-    imgs = "".join(f'<img src="{u}" alt="{esc(name)} — {esc(U(lang, "screens_h"))} {n + 1}" loading="lazy" decoding="async" width="{size(u)[0]}" height="{size(u)[1]}">' for n, u in enumerate(files))
+    imgs = "".join(f'<img src="{u}" alt="{esc(name)} — {esc(U(lang, "screens_h"))}: {n + 1} / {len(files)}" loading="lazy" decoding="async" width="{size(u)[0]}" height="{size(u)[1]}">' for n, u in enumerate(files))
     return f'<section class="screens" aria-labelledby="sc-h"><h2 id="sc-h">{esc(U(lang, "screens_h"))}</h2><div class="sc-row">{imgs}</div></section>'
 
 
@@ -456,15 +493,15 @@ def card(lang, kind, i):
     if kind == "apps":
         a = META["apps"][i]
         txt = (META["app_txt"].get(lang) or META["app_txt"]["en"])[i]
-        return f'<a class="rcard" href="{url_item(lang, "apps", i)}"><img src="{a["img"]}" alt="" loading="lazy" decoding="async" width="64" height="64"><span><small>{esc(U(lang, "app_word"))}</small><b>{esc(a["n"])}</b><span>{esc(txt["head"])}</span></span></a>'
+        return f'<a class="rcard" href="{url_item(lang, "apps", i)}"><img src="{a["img"]}" alt="{esc(a["n"])}" loading="lazy" decoding="async" width="64" height="64"><span><small>{esc(U(lang, "app_word"))}</small><b>{esc(a["n"])}</b><span>{esc(txt["head"])}</span></span></a>'
     if kind == "books":
         b = META["books"][i]
         img = b["imgRu"] if lang == "ru" and b.get("imgRu") else b["img"]
         title = b["t"].get(lang) or b["t"]["en"]
         txt = (META["book_txt"].get(lang) or META["book_txt"]["en"])[i]
-        return f'<a class="rcard book" href="{url_item(lang, "books", i)}"><img src="{img}" alt="" loading="lazy" decoding="async" width="64" height="96"><span><small>{esc(U(lang, "book_word"))}</small><b>{esc(title)}</b><span>{esc(txt["head"])}</span></span></a>'
+        return f'<a class="rcard book" href="{url_item(lang, "books", i)}"><img src="{img}" alt="{esc(title)}" loading="lazy" decoding="async" width="64" height="96"><span><small>{esc(U(lang, "book_word"))}</small><b>{esc(title)}</b><span>{esc(txt["head"])}</span></span></a>'
     doc, _ = load(lang, "blog", BLOG_SLUGS[i])
-    return f'<a class="rcard post" href="{url_item(lang, "blog", i)}"><span><small>{esc(U(lang, "nav_blog"))}</small><b>{esc(doc["h1"])}</b><span>{esc(short(strip_md(doc["lead"]), 150))}</span></span></a>'
+    return f'<a class="rcard post" href="{url_item(lang, "blog", i)}"><span><small><time datetime="{_BLOG[i]["date"]}">{_BLOG[i]["date"]}</time> · Nikolay Shcherbakov</small><b>{esc(doc["h1"])}</b><span>{esc(short(strip_md(doc["lead"]), 150))}</span></span></a>'
 
 
 def related_html(lang, doc, self_kind, self_i):
@@ -500,12 +537,16 @@ def gp_button(lang, url, slug):
     return f'<a class="btn gold" href="{url}" target="_blank" rel="noopener" data-gc="{slug}">{PLAY}<span>{esc(U(lang, "download_gp"))}</span></a>'
 
 
+def health_note(lang, kind, slug):
+    return f'<p class="pg-note hnote">{esc(SEO2["health_note"][lang])}</p>' if kind == "books" and slug == "minus-25-kg" else ""
+
+
 def build_item(kind, i):
     slug = (APP_SLUGS if kind == "apps" else BOOK_SLUGS)[i]
     langs = langs_for(kind, slug)
     alts = {l: url_item(l, kind, i) for l in langs}
     for lang in langs:
-        doc, _ = load(lang, kind, slug)
+        doc, src_lang = load(lang, kind, slug)
         path = alts[lang]
         home_anchor = "#apps" if kind == "apps" else "#books"
         sec_name = U(lang, "nav_apps" if kind == "apps" else "nav_books")
@@ -559,7 +600,7 @@ def build_item(kind, i):
         body = header(lang, alts, "nav_apps" if kind == "apps" else "nav_books") + f"""<main class="wrap pg-main">
 <nav class="crumbs" aria-label="Breadcrumb"><a href="/{lang}/">{esc(U(lang, 'nav_home'))}</a><span aria-hidden="true">›</span><a href="/{lang}/{home_anchor}">{esc(sec_name)}</a><span aria-hidden="true">›</span><span>{esc(name)}</span></nav>
 <article class="pg-art">
-<div class="pg-hero">{visual}<div class="pg-hero-t"><p class="kick">{kicker}</p><h1>{esc(doc["h1"])}</h1><p class="lead">{mdlinks(doc["lead"], lang)}</p><div class="pg-cta">{cta}</div></div></div>
+<div class="pg-hero">{visual}<div class="pg-hero-t"><p class="kick">{kicker}</p><h1>{esc(doc["h1"])}</h1><p class="lead">{mdlinks(doc["lead"], lang)}</p>{health_note(lang, kind, slug)}<div class="pg-cta">{cta}</div></div></div>
 {screens_html(slug, lang, name) if kind == "apps" else ""}
 <div class="prose">{sections_html(doc, lang)}</div>
 {faq_html(doc, lang)}
@@ -570,7 +611,7 @@ def build_item(kind, i):
 </main>
 """ + footer(lang)
         w(path + "index.html", head(lang, doc["title"], doc["description"], path, alts, og, "website" if kind == "apps" else "book", lds, css=(CSS_FILE, PAGE_CSS_FILE)) + body)
-        SITEMAP.append((path, alts))
+        SITEMAP.append((path, alts, None, git_date(os.path.join(B, "content", src_lang, kind, slug + ".json")), kind))
 
 
 def build_blog():
@@ -584,8 +625,8 @@ def build_blog():
             og = next((f"/img/og/app-{r}.jpg" for r in doc.get("related", []) if r in APP_SLUGS), "/img/og/home-v2.jpg")
             crumbs = [(U(lang, "nav_home"), f"/{lang}/"), (U(lang, "nav_blog"), f"/{lang}/blog/"), (doc["h1"], path)]
             date = doc.get("date", TODAY)
-            art = {"@context": "https://schema.org", "@type": "Article", "headline": doc["h1"][:110], "description": doc["description"],
-                   "datePublished": date, "dateModified": date, "inLanguage": HREFLANG.get(lang, lang), "mainEntityOfPage": SITE + path,
+            art = {"@context": "https://schema.org", "@type": "BlogPosting", "headline": doc["h1"][:110], "description": doc["description"],
+                   "datePublished": date, "dateModified": max(date, git_date(*[os.path.join(B, "content", lang, "blog", slug + ".json")])), "inLanguage": HREFLANG.get(lang, lang), "mainEntityOfPage": SITE + path,
                    "image": SITE + og, "author": {"@id": SITE + "/#person", "@type": "Person", "name": "Nikolay Shcherbakov", "url": f"{SITE}/{lang}/"},
                    "publisher": {"@type": "Person", "name": "Nikolay Shcherbakov"}}
             lds = [art, crumbs_ld(crumbs)] + ([faq_ld(doc["faq"])] if doc.get("faq") else [])
@@ -600,7 +641,7 @@ def build_blog():
             body = header(lang, alts, "nav_blog") + f"""<main class="wrap pg-main">
 <nav class="crumbs" aria-label="Breadcrumb"><a href="/{lang}/">{esc(U(lang, 'nav_home'))}</a><span aria-hidden="true">›</span><a href="/{lang}/blog/">{esc(U(lang, 'nav_blog'))}</a></nav>
 <article class="pg-art post">
-<header class="post-h"><h1>{esc(doc["h1"])}</h1><p class="meta">Nikolay Shcherbakov · <time datetime="{date}">{esc(U(lang, 'published'))}: {date}</time></p><p class="lead">{mdlinks(doc["lead"], lang)}</p></header>
+<header class="post-h"><h1>{esc(doc["h1"])}</h1><p class="meta">Nikolay Shcherbakov · <time datetime="{date}">{esc(U(lang, 'published'))}: {date}</time></p>{f'<p class="pg-note autotr">{esc(AUTO_TR[lang])}</p>' if lang in AUTO_TR else ""}<p class="lead">{mdlinks(doc["lead"], lang)}</p></header>
 <div class="prose">{sections_html(doc, lang)}</div>
 {cta}
 {faq_html(doc, lang)}
@@ -611,7 +652,7 @@ def build_blog():
 </main>
 """ + footer(lang)
             w(path + "index.html", head(lang, doc["title"], doc["description"], path, alts, og, "article", lds, css=(CSS_FILE, PAGE_CSS_FILE)) + body)
-            SITEMAP.append((path, alts))
+            SITEMAP.append((path, alts, None, max(date, git_date(os.path.join(B, "content", lang, "blog", slug + ".json"))), "blog"))
     for lang in langs:
         path = idx_alts[lang]
         cards = "".join(card(lang, "blog", i) for i in range(len(BLOG_SLUGS)))
@@ -626,7 +667,7 @@ def build_blog():
 </main>
 """ + footer(lang)
         w(path + "index.html", head(lang, U(lang, "blog_title"), U(lang, "blog_desc"), path, idx_alts, "/img/og/home-v2.jpg", "website", lds, css=(CSS_FILE, PAGE_CSS_FILE)) + body)
-        SITEMAP.append((path, idx_alts))
+        SITEMAP.append((path, idx_alts, None, max(p["date"] for p in _BLOG), "blog"))
     return langs
 
 
@@ -641,18 +682,42 @@ def build_home(blog_langs):
             body = must_replace(body, '<a href="#about" data-t="nav_me"></a>', f'<a href="#about" data-t="nav_me"></a>\n      <a href="/{lang}/blog/">{esc(U(lang, "nav_blog"))}</a>')
             body = must_replace(body, '<a href="#contact" data-t="nav_contact"></a>', f'<a href="#contact" data-t="nav_contact"></a><a href="/{lang}/blog/">{esc(U(lang, "nav_blog"))}</a>')
         body = body.replace('<img src="/img/', '<img loading="lazy" decoding="async" src="/img/')
-        # crawlable lists of app and book pages (visually hidden duplicates are bad; this is a real, small index in the footer)
-        idx = f'<div class="wrap seo-index"><h2>{esc(U(lang, "home_h_apps"))}</h2><ul>' + "".join(
-            f'<li><a href="{url_item(lang, "apps", i)}">{esc(META["apps"][i]["n"])}</a></li>' for i in range(len(APP_SLUGS)) if lang in COMPLETE) + \
-            f'</ul><h2>{esc(U(lang, "home_h_books"))}</h2><ul>' + "".join(
-            f'<li><a href="{url_item(lang, "books", i)}">{esc(META["books"][i]["t"].get(lang) or META["books"][i]["t"]["en"])}</a></li>' for i in range(len(BOOK_SLUGS)) if lang in COMPLETE) + "</ul></div>"
-        body = must_replace(body, "<footer>\n  <div class=\"wrap\">", "<footer>\n  " + idx + "\n  <div class=\"wrap\">")
+        # app and book pages are linked from the cards themselves; the footer keeps short section links only
+        body = must_replace(body, '<button type="button" id="btn-privacy" data-t="privacy"></button>', f'<a id="btn-privacy" href="{legal_url(lang, "privacy")}" data-t="privacy"></a>')
+        body = must_replace(body, '<button type="button" id="btn-terms" data-t="terms"></button>', f'<a id="btn-terms" href="{legal_url(lang, "terms")}" data-t="terms"></a>')
         hero = META.get("hero_img", "")
         extra = f'<link rel="preload" as="image" href="{hero}" fetchpriority="high">' if hero else ""
         lds = [person_ld(lang), {"@context": "https://schema.org", "@type": "WebSite", "name": "Nikolay Shcherbakov", "url": SITE + path, "inLanguage": HREFLANG.get(lang, lang)}]
-        page = head(lang, U(lang, "home_title"), U(lang, "home_desc"), path, alts, "/img/og/home-v2.jpg", "website", lds, extra) + "<body>" + body + f'<script src="{JS_FILES[lang]}" defer></script>\n</body>\n</html>\n'
+        page = head(lang, U(lang, "home_title"), U(lang, "home_desc"), path, alts, "/img/og/home-v2.jpg", "website", lds, extra, xdef="/") + "<body>" + body + f'<script src="{JS_FILES[lang]}" defer></script>\n</body>\n</html>\n'
         w(path + "index.html", page)
-        SITEMAP.insert(0, (path, alts))
+        SITEMAP.insert(0, (path, alts, "/", git_date(os.path.join(B, "source.html"), os.path.join(B, "content", lang, "ui.json")), "home"))
+
+
+def legal_p(text):
+    out = []
+    for part in re.split(r"(\[[^\]]+\]\(https://[^)]+\))", text):
+        m = re.fullmatch(r"\[([^\]]+)\]\((https://[^)]+)\)", part)
+        out.append(f'<a href="{esc(m.group(2))}" target="_blank" rel="noopener">{esc(m.group(1))}</a>' if m else esc(part))
+    return "".join(out)
+
+
+def build_legal():
+    for kind in ("privacy", "terms"):
+        alts = {l: f"/{l}/{kind}/" for l in LEGAL_LANGS}
+        for lang in LEGAL_LANGS:
+            d = LEGAL[lang][kind]; path = alts[lang]
+            secs = "".join(f'<h2>{esc(x["h2"])}</h2>' + "".join(f"<p>{legal_p(t)}</p>" for t in x["p"]) for x in d["sections"])
+            lds = [crumbs_ld([(U(lang, "nav_home"), f"/{lang}/"), (d["h1"], path)])]
+            body = header(lang, alts, "") + f"""<main class="wrap pg-main">
+<nav class="crumbs" aria-label="Breadcrumb"><a href="/{lang}/">{esc(U(lang, 'nav_home'))}</a><span aria-hidden="true">›</span><span>{esc(d["h1"])}</span></nav>
+<article class="pg-art post">
+<header class="post-h"><h1>{esc(d["h1"])}</h1><p class="meta">{esc(d["updated"])}</p></header>
+<div class="prose">{secs}</div>
+</article>
+</main>
+""" + footer(lang)
+            w(path + "index.html", head(lang, d["title"], d["description"], path, alts, "/img/og/home-v2.jpg", "website", lds, css=(CSS_FILE, PAGE_CSS_FILE)) + body)
+            SITEMAP.append((path, alts, None, git_date(os.path.join(B, "seo2", "legal.json")), "legal"))
 
 
 # ---------------------------------------------------------------- 7. root (x-default) and redirects
@@ -664,6 +729,7 @@ def build_root():
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Nikolay Shcherbakov — self-help books and Android apps</title>
 <meta name="description" content="{esc(U('en', 'home_desc'))}">
+<link rel="canonical" href="{SITE}/">
 <link rel="alternate" hreflang="x-default" href="{SITE}/">{alts}
 <meta property="og:title" content="Nikolay Shcherbakov — Books • Apps"><meta property="og:image" content="{SITE}/img/og/home-v2.jpg"><meta property="og:url" content="{SITE}/"><meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="/img/favicon.svg" type="image/svg+xml">
@@ -682,29 +748,46 @@ def build_root():
   var s=p.toString(); location.replace(path+(s?"?"+s:"")+h);
 }})();
 </script>
-<style>body{{font:17px/1.5 system-ui,sans-serif;max-width:640px;margin:40px auto;padding:0 16px;color:#1F2A48;background:#F6F9FF}}a{{color:#1B2B6E}}ul{{columns:2}}</style>
+<style>body{{font:17px/1.55 system-ui,sans-serif;max-width:680px;margin:40px auto;padding:0 16px;color:#1F2A48;background:#F6F9FF}}a{{color:#1B2B6E}}ul.l{{columns:2}}nav.s a{{margin-right:14px;font-weight:600}}</style>
+<script type="application/ld+json">{json.dumps(person_ld("en"), ensure_ascii=False)}</script>
 </head><body>
-<h1>Nikolay Shcherbakov</h1><p>Books • Apps • Courses</p>
-<ul>{links}</ul>
+<h1>Nikolay Shcherbakov — self-help books and Android apps</h1>
+<p>I am Nikolay Shcherbakov, an author and Android app developer. For more than 20 years I have practised meditation, breathing exercises, affirmations and attention techniques, and I turn what works into books, apps and short practices.</p>
+<p>My books are about intuition, decisions, intrusive thoughts, affirmations and fear of the future. My apps help you spend less time on your phone, breathe calmly, stay in the present moment, train your intuition and build healthy habits. The blog shares simple step-by-step practices you can try today.</p>
+<p>The site is available in 20 languages — choose yours below, or open a section in English:</p>
+<nav class="s" aria-label="Sections"><a href="/en/#apps">Apps</a><a href="/en/#books">Books</a><a href="/en/#courses">Courses</a><a href="/en/blog/">Blog</a></nav>
+<h2>Choose your language</h2>
+<ul class="l">{links}</ul>
 </body></html>
 """
     w("index.html", page)
-    w("404.html", page.replace("<head>", '<head><meta name="robots" content="noindex">', 1).replace('<link rel="alternate" hreflang="x-default" href="' + SITE + '/">' + alts, ""))
+    SITEMAP.insert(0, ("/", {l: f"/{l}/" for l in LANGS}, "/", git_date(os.path.join(B, "build.py")), "home"))
+    w("404.html", page.replace("<head>", '<head><meta name="robots" content="noindex">', 1).replace('<link rel="alternate" hreflang="x-default" href="' + SITE + '/">' + alts, "").replace(f'<link rel="canonical" href="{SITE}/">', ""))
 
 
 def build_sitemap():
-    seen = set(); urls = []
-    for path, alts in SITEMAP:
+    """sitemap.xml is an index of section sitemaps; lastmod = last commit date of the page's source files"""
+    seen = set(); groups = {}; latest = {}
+    for path, alts, xdef, lastmod, group in SITEMAP:
         if path in seen:
             continue
         seen.add(path)
         al = "".join(f'<xhtml:link rel="alternate" hreflang="{HREFLANG.get(l, l)}" href="{SITE}{p}"/>' for l, p in alts.items())
-        if "en" in alts:
-            al += f'<xhtml:link rel="alternate" hreflang="x-default" href="{SITE}{alts["en"]}"/>'
-        urls.append(f"<url><loc>{SITE}{path}</loc><lastmod>{TODAY}</lastmod>{al}</url>")
-    w("sitemap.xml", '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">\n' + "\n".join(urls) + "\n</urlset>\n")
+        if xdef or "en" in alts:
+            al += f'<xhtml:link rel="alternate" hreflang="x-default" href="{SITE}{xdef or alts["en"]}"/>'
+        groups.setdefault(group, []).append(f"<url><loc>{SITE}{path}</loc><lastmod>{lastmod}</lastmod>{al}</url>")
+        latest[group] = max(latest.get(group, ""), lastmod)
+    for f in glob.glob(os.path.join(ROOT, "sitemap-*.xml")):
+        os.remove(f)
+    idx = []
+    for g in ("home", "apps", "books", "blog", "legal"):
+        if g not in groups:
+            continue
+        w(f"sitemap-{g}.xml", '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">\n' + "\n".join(groups[g]) + "\n</urlset>\n")
+        idx.append(f"<sitemap><loc>{SITE}/sitemap-{g}.xml</loc><lastmod>{latest[g]}</lastmod></sitemap>")
+    w("sitemap.xml", '<?xml version="1.0" encoding="UTF-8"?>\n<sitemapindex xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + "\n".join(idx) + "\n</sitemapindex>\n")
     w("robots.txt", f"User-agent: *\nAllow: /\nDisallow: /_build/\n\nSitemap: {SITE}/sitemap.xml\nHost: nikolayshcherbakov.com\n")
-    return len(urls)
+    return len(seen)
 
 
 # ---------------------------------------------------------------- run
@@ -717,6 +800,7 @@ for i in range(len(BOOK_SLUGS)):
     build_item("books", i)
 blog_langs = build_blog()
 build_home(blog_langs)
+build_legal()
 build_root()
 n = build_sitemap()
 w("img/favicon.svg", '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48"><defs><linearGradient id="g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFC93C"/><stop offset="1" stop-color="#E8821E"/></linearGradient></defs><rect width="48" height="48" rx="12" fill="#1B2B6E"/><g fill="none" stroke="url(#g)" stroke-width="2.6" stroke-linejoin="round"><path d="M24 8c5 5 6 13 0 22-6-9-5-17 0-22z"/><path d="M24 30c-4-7-10-10-17-10 1 8 8 12 17 10z"/><path d="M24 30c4-7 10-10 17-10-1 8-8 12-17 10z"/><path d="M8 34c6 3 26 3 32 0"/></g></svg>')

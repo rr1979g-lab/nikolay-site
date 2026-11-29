@@ -1,0 +1,62 @@
+{
+"en": {
+ "privacy": {
+  "title": "Privacy Policy — nikolayshcherbakov.com",
+  "description": "How nikolayshcherbakov.com handles data: cookieless visit statistics, the contact form, the newsletter and where to find the privacy policy of each app.",
+  "h1": "Privacy Policy",
+  "updated": "Last updated: 29 November 2026",
+  "sections": [
+   {"h2": "Who runs this site", "p": ["This website is run by Nikolay Shcherbakov, author and Android app developer. If you have any question about your data, write through the contact form on the home page or on Telegram: [t.me/nikolayintuition](https://t.me/nikolayintuition)."]},
+   {"h2": "What happens when you visit", "p": ["The site is a set of static pages hosted on GitHub Pages. Like any web server, the host may keep technical logs (IP address, browser, time of the request) for security and operation.", "Visit statistics are counted with GoatCounter, a privacy-friendly service that does not use cookies and does not track you across sites. It shows only totals such as page views and which button was clicked.", "Fonts are loaded from Google Fonts, so your browser connects to Google servers to download them.", "Your choice of language is remembered in your own browser (local storage). It never leaves your device."]},
+   {"h2": "Contact form", "p": ["When you send a message, your name, email address and message are passed through the Web3Forms service and delivered to my email so that I can reply. I use them only to answer you and do not share them with anyone."]},
+   {"h2": "Newsletter", "p": ["If you subscribe, your email address is stored with the MailerLite newsletter service and used only to send you updates about new books, apps and practices. Every email has an unsubscribe link, and you can ask me to delete your address at any time."]},
+   {"h2": "Apps", "p": ["Each Android app has its own privacy policy, which describes what that app stores and why. You will find the link to it on the app's page in Google Play, in the “Privacy policy” section."]},
+   {"h2": "Links to other sites", "p": ["The site links to Google Play, Litres, Amazon, Telegram, YouTube and other services. Their own privacy rules apply when you open them."]},
+   {"h2": "Your rights", "p": ["You can ask what data I have about you, ask to correct it or delete it. Write through the contact form or on Telegram, and I will answer."]}
+  ]
+ },
+ "terms": {
+  "title": "Terms of Use — nikolayshcherbakov.com",
+  "description": "Terms of use of nikolayshcherbakov.com: information on the site is for self-development, it is not medical advice; purchases happen in Google Play, Litres and Amazon.",
+  "h1": "Terms of Use",
+  "updated": "Last updated: 29 November 2026",
+  "sections": [
+   {"h2": "About the content", "p": ["The site describes the books, apps, practices and courses of Nikolay Shcherbakov. The texts share personal experience and practical self-development exercises."]},
+   {"h2": "Not medical advice", "p": ["Nothing on this site is medical, psychological or nutritional advice and it does not replace a doctor. If you have health problems, talk to a specialist before changing your diet, training or breathing practice. Stop any exercise that makes you feel unwell."]},
+   {"h2": "Purchases and downloads", "p": ["Apps are downloaded from Google Play and books are bought on Litres or Amazon. Prices, payments, refunds and subscriptions are handled by those stores under their own terms."]},
+   {"h2": "Copyright", "p": ["The texts, book covers, app icons and screenshots on this site belong to Nikolay Shcherbakov. You are welcome to share links to the pages; please do not copy the content without permission."]},
+   {"h2": "Changes", "p": ["These terms may be updated. The date at the top of the page shows the latest version. Questions: the contact form on the home page or Telegram [t.me/nikolayintuition](https://t.me/nikolayintuition)."]}
+  ]
+ }
+},
+"ru": {
+ "privacy": {
+  "title": "Политика конфиденциальности — nikolayshcherbakov.com",
+  "description": "Как сайт nikolayshcherbakov.com обращается с данными: статистика посещений без cookie, форма обратной связи, рассылка и политики приложений.",
+  "h1": "Политика конфиденциальности",
+  "updated": "Обновлено: 29 ноября 2026",
+  "sections": [
+   {"h2": "Кто ведёт сайт", "p": ["Сайт ведёт Николай Щербаков — автор книг и разработчик Android-приложений. По любым вопросам о ваших данных пишите через форму на главной странице или в Telegram: [t.me/nikolayintuition](https://t.me/nikolayintuition)."]},
+   {"h2": "Что происходит при посещении", "p": ["Сайт состоит из статических страниц и размещён на GitHub Pages. Как и любой веб-сервер, хостинг может вести технические журналы (IP-адрес, браузер, время запроса) для безопасности и работы.", "Статистику посещений считает сервис GoatCounter. Он не использует cookie и не отслеживает вас на других сайтах — показывает только общие цифры: просмотры страниц и нажатия кнопок.", "Шрифты загружаются из Google Fonts, поэтому браузер обращается к серверам Google, чтобы их скачать.", "Выбранный язык запоминается в вашем браузере (local storage) и никуда не передаётся."]},
+   {"h2": "Форма обратной связи", "p": ["Когда вы отправляете сообщение, имя, адрес электронной почты и текст передаются через сервис Web3Forms и приходят мне на почту, чтобы я мог ответить. Я использую их только для ответа и никому не передаю."]},
+   {"h2": "Рассылка", "p": ["Если вы подписываетесь, адрес почты хранится в сервисе рассылок MailerLite и используется только для писем о новых книгах, приложениях и практиках. В каждом письме есть ссылка для отписки, а удалить адрес можно в любой момент по запросу."]},
+   {"h2": "Приложения", "p": ["У каждого Android-приложения своя политика конфиденциальности: в ней описано, какие данные оно хранит и зачем. Ссылка на неё есть на странице приложения в Google Play, в разделе «Политика конфиденциальности»."]},
+   {"h2": "Ссылки на другие сайты", "p": ["Сайт ссылается на Google Play, Литрес, Amazon, Telegram, YouTube и другие сервисы. Когда вы их открываете, действуют их собственные правила."]},
+   {"h2": "Ваши права", "p": ["Вы можете узнать, какие данные о вас у меня есть, попросить исправить или удалить их. Напишите через форму на сайте или в Telegram — я отвечу."]}
+  ]
+ },
+ "terms": {
+  "title": "Условия использования — nikolayshcherbakov.com",
+  "description": "Условия использования сайта nikolayshcherbakov.com: материалы для саморазвития, не медицинские рекомендации; покупки — в Google Play, на Литрес и Amazon.",
+  "h1": "Условия использования",
+  "updated": "Обновлено: 29 ноября 2026",
+  "sections": [
+   {"h2": "О материалах", "p": ["На сайте описаны книги, приложения, практики и курсы Николая Щербакова. Тексты основаны на личном опыте и предлагают практические упражнения для саморазвития."]},
+   {"h2": "Не медицинская рекомендация", "p": ["Материалы сайта не являются медицинской, психологической или диетологической консультацией и не заменяют врача. Если у вас есть проблемы со здоровьем, посоветуйтесь со специалистом, прежде чем менять питание, нагрузки или дыхательные практики. Прекращайте любое упражнение, если почувствовали себя плохо."]},
+   {"h2": "Покупки и скачивание", "p": ["Приложения скачиваются в Google Play, книги покупаются на Литрес или Amazon. Цены, оплату, возвраты и подписки обслуживают эти магазины по своим правилам."]},
+   {"h2": "Авторские права", "p": ["Тексты, обложки книг, иконки и скриншоты приложений на сайте принадлежат Николаю Щербакову. Делиться ссылками на страницы можно и нужно; копировать материалы без разрешения — нельзя."]},
+   {"h2": "Изменения", "p": ["Условия могут обновляться, актуальная дата — вверху страницы. Вопросы — через форму на главной странице или в Telegram [t.me/nikolayintuition](https://t.me/nikolayintuition)."]}
+  ]
+ }
+}
+}
