@@ -537,6 +537,20 @@ def gp_button(lang, url, slug):
     return f'<a class="btn gold" href="{url}" target="_blank" rel="noopener" data-gc="{slug}">{PLAY}<span>{esc(U(lang, "download_gp"))}</span></a>'
 
 
+SALE = json.load(open(os.path.join(B, "seo2", "sale.json"), encoding="utf-8"))
+
+
+def sale_block(lang, kind, slug):
+    """Smashwords end-of-year sale for the English e-book; the script hides it after SALE["until"]"""
+    if kind != "books" or slug != "what-if-everything-turns-out-well":
+        return ""
+    x = SALE["t"].get(lang, SALE["t"]["en"])
+    return (f'<a class="sale" data-until="{SALE["until"]}" href="{SALE["url"]}" target="_blank" rel="noopener">'
+            f'<img src="{SALE["img"]}" alt="{esc(x[0])}" width="512" height="768" loading="lazy">'
+            f'<span class="sale-b"><b class="sale-h">{esc(x[0])}</b><span>{esc(x[1])}</span><span class="btn gold sm">{esc(x[2])} →</span></span></a>'
+            f'<script>(function(){{var a=document.currentScript.previousElementSibling;if(Date.now()>=Date.parse(a.dataset.until))a.remove();}})();</script>')
+
+
 def health_note(lang, kind, slug):
     return f'<p class="pg-note hnote">{esc(SEO2["health_note"][lang])}</p>' if kind == "books" and slug == "minus-25-kg" else ""
 
@@ -601,6 +615,7 @@ def build_item(kind, i):
 <nav class="crumbs" aria-label="Breadcrumb"><a href="/{lang}/">{esc(U(lang, 'nav_home'))}</a><span aria-hidden="true">›</span><a href="/{lang}/{home_anchor}">{esc(sec_name)}</a><span aria-hidden="true">›</span><span>{esc(name)}</span></nav>
 <article class="pg-art">
 <div class="pg-hero">{visual}<div class="pg-hero-t"><p class="kick">{kicker}</p><h1>{esc(doc["h1"])}</h1><p class="lead">{mdlinks(doc["lead"], lang)}</p>{health_note(lang, kind, slug)}<div class="pg-cta">{cta}</div></div></div>
+{sale_block(lang, kind, slug)}
 {screens_html(slug, lang, name) if kind == "apps" else ""}
 <div class="prose">{sections_html(doc, lang)}</div>
 {faq_html(doc, lang)}
