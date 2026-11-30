@@ -652,7 +652,8 @@ def build_blog():
                 if r in APP_SLUGS:
                     k = APP_SLUGS.index(r); a = META["apps"][k]
                     txt = (META["app_txt"].get(lang) or META["app_txt"]["en"])[k]
-                    cta = f'<aside class="app-cta"><img src="{a["img"]}" alt="" width="72" height="72" loading="lazy" decoding="async"><div><b>{esc(a["n"])}</b><p>{esc(txt["head"])}. {esc(txt["desc"])}</p><div class="pg-cta">{gp_button(lang, a["url"], r)}<a class="linkbtn" href="{url_item(lang, "apps", k)}">{esc(U(lang, "more"))} →</a></div></div></aside>'
+                    btn = (web_button(lang, r) if r in WEB_APPS else "") + (f'<span class="btn gold off" aria-disabled="true"><span>{esc(SOON_TXT.get(lang, SOON_TXT["en"]))}</span></span>' if r in SOON_SLUGS else gp_button(lang, a["url"], r))
+                    cta = f'<aside class="app-cta"><img src="{a["img"]}" alt="" width="72" height="72" loading="lazy" decoding="async"><div><b>{esc(a["n"])}</b><p>{esc(txt["head"])}. {esc(txt["desc"])}</p><div class="pg-cta">{btn}<a class="linkbtn" href="{url_item(lang, "apps", k)}">{esc(U(lang, "more"))} →</a></div></div></aside>'
                     break
             body = header(lang, alts, "nav_blog") + f"""<main class="wrap pg-main">
 <nav class="crumbs" aria-label="Breadcrumb"><a href="/{lang}/">{esc(U(lang, 'nav_home'))}</a><span aria-hidden="true">›</span><a href="/{lang}/blog/">{esc(U(lang, 'nav_blog'))}</a></nav>
