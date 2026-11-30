@@ -1,0 +1,123 @@
+{
+ "slug": "how-to-turn-a-photo-into-a-video",
+ "date": "2026-11-30",
+ "title": "Telefonda Yapay Zekâ ile Fotoğrafı Videoya Dönüştürme",
+ "description": "Telefonda yapay zekâ ile fotoğrafı videoya dönüştürme: hangi fotoğrafı seçmeli, hareket nasıl tarif edilir, prompt örnekleri, formatlar ve sık hatalar.",
+ "h1": "Telefonunuzda yapay zekâ ile fotoğraf nasıl videoya dönüştürülür",
+ "lead": "Artık durağan bir fotoğraf gülümseyebilir, göz kırpabilir, başını çevirebilir ya da yavaş bir kamera hareketiyle canlanabilir. Bu yazıda iyi canlanan bir fotoğrafı nasıl seçeceğinizi, yapay zekânın sizi anlaması için hareketi nasıl tarif edeceğinizi ve sonucu nasıl bitmiş bir kısa videoya dönüştüreceğinizi bulacaksınız.",
+ "sections": [
+  {
+   "h2": "“Fotoğraftan videoya” aslında ne demek",
+   "p": [
+    "Yapay zekâ ile bir fotoğrafı videoya dönüştürdüğünüzde modele tek bir durağan görüntü ve ne olması gerektiğine dair kısa bir açıklama verirsiniz. Model sonraki birkaç saniyeyi hayal eder: bir kişi kameraya döner, saçlar rüzgârda dalgalanır, fincandan buhar yükselir, kamera yavaşça yaklaşır. Sonuç, sizin fotoğrafınızdan başlayan kısa bir klip olur.",
+    "Bu ne sihirdir ne de gerçekte yaşananların kaydıdır. Hareketi yapay zekâ uydurur; bu yüzden fotoğrafınız ve açıklamanız ne kadar netse video o kadar doğal görünür. Bunu yaratıcı bir araç olarak düşünün: bir portreyi, ürün fotoğrafını ya da seyahat fotoğrafını bir gönderi, tebrik veya reklam için canlandırmanın bir yolu."
+   ]
+  },
+  {
+   "h2": "İyi canlanan bir fotoğraf nasıl seçilir",
+   "p": [
+    "Sonucun yarısı fotoğraftır. Birkaç basit kontrol sizi pek çok denemeden kurtarır:"
+   ],
+   "ul": [
+    "Tek ve net bir özne. Ortada duran tek bir kişi, hayvan ya da nesne, kalabalık bir grup fotoğrafından daha öngörülebilir şekilde canlanır.",
+    "Net ve iyi aydınlatılmış. Bulanık, karanlık ya da aşırı sıkıştırılmış görüntüler yapay zekâya çok az ayrıntı verir ve hareket bulanık görünmeye başlar.",
+    "Görünür yüz ve eller. Kişinin gülümsemesi ya da el sallaması gerekiyorsa yüzün ve ellerin kesilmediğinden veya gizlenmediğinden emin olun.",
+    "Öznenin etrafında biraz boşluk. Her iki yanda biraz arka plan, kamera hareketleri ve baş dönüşleri için alan bırakır.",
+    "Amaca uygun yön. Dikey bir fotoğraf Reels, TikTok ve Shorts için, yatay bir fotoğraf ise YouTube için uygundur."
+   ]
+  },
+  {
+   "h2": "Hareketi tarif etmek: basit bir formül",
+   "p": [
+    "Açıklama (prompt), yapay zekâya neyin ve nasıl hareket etmesi gerektiğini söyler. Uzun ve şiirsel metinler nadiren işe yarar. Kısa ve somut bir cümle daha iyi çalışır. Kullanışlı bir formül: kim veya ne + ne yapıyor + kamera nasıl hareket ediyor + atmosfer veya ortam.",
+    "Kamerayı ayrıca düşünün. Kişi neredeyse hiç kıpırdamasa bile yavaş bir zoom, hafif bir dönüş ya da yumuşak bir ileri hareket çekimi canlı hissettirir. Nereden başlayacağınızı bilmiyorsanız portre için bir gülümseme ve göz kırpma, manzara ya da ürün içinse yalnızca bir kamera hareketi deneyin.",
+    "Beş değil, bir ya da iki eylem tarif edin. Sekiz saniye bir gülümseme ve baş çevirme için yeterlidir ama koca bir hikâye için yetmez. Uyarlayabileceğiniz örnekler:"
+   ],
+   "ul": [
+    "Portre: “Kameraya dönüp gülümsüyor, saçlarında rüzgâr, yumuşak gün ışığı.”",
+    "Eski aile fotoğrafı: “Hafif bir gülümseme ve göz kırpma, kamera yavaşça yaklaşıyor.”",
+    "Evcil hayvan: “Kedi başını kaldırıp kameraya bakıyor, kuyruğu hafifçe kıpırdıyor.”",
+    "Ürün: “Kamera fincanın etrafında yavaşça dönüyor, buhar yükseliyor, sıcak sabah ışığı.”",
+    "Manzara: “Bulutlar gökyüzünde süzülüyor, su dalgalanıyor, kamera ileri doğru kayıyor.”"
+   ]
+  },
+  {
+   "h2": "Adım adım: Frame AI ile fotoğraftan videoya",
+   "p": [
+    "Nikolay Shcherbakov, Android uygulaması [Frame AI](app:frame-ai)'ı tam da bu tür hızlı mobil video işleri için geliştirdi. Uygulama şu anda kapalı testte ve yakında Google Play'de olacak; bu sitedeki sayfasında tarayıcıda açılan bir web sürümünün bağlantısı da var. Uygulamada fotoğraftan videoya şöyle çalışır:"
+   ],
+   "ul": [
+    "Yapay zekâ videosu bölümünü açın ve telefonunuzdan bir fotoğraf seçin.",
+    "Hareketi kendi sözlerinizle tarif edin ya da “hafif bir gülümseme ve göz kırpma” veya “yavaş kamera zoomu” gibi hazır bir prompt ile başlayın.",
+    "Elinizde yalnızca birkaç kelime varsa Metin yardımı'na dokunun: bunları ücretsiz olarak net bir prompta dönüştürür.",
+    "Formatı seçin: sosyal medya için dikey 9:16 ya da YouTube için yatay 16:9.",
+    "Modu seçin: hızlı taslaklar için Hızlı (720p) ya da son sürüm için Kalite (1080p).",
+    "Oluşturun. Frame AI sesli, 8 saniyelik bir video oluşturur. Oluşturma işlemi uygulama içi kredi kullanır ve videoyu oluşturmak için fotoğraf Google'a gönderilir."
+   ]
+  },
+  {
+   "h2": "Sık yapılan hatalar ve çözümleri",
+   "ul": [
+    "Aynı anda çok fazla eylem. Video karmaşık görünüyorsa promptun yarısını silin ve ana hareketi bırakın.",
+    "Belirsiz ifadeler. “Güzel yap” yapay zekâya hiçbir şey anlatmaz. Hareketin adını koyun: gülümseme, göz kırpma, dönme, el sallama, yakınlaştırma.",
+    "Fotoğrafla savaşmak. Kişi sola bakıyorsa ondan sağa doğru kadrajdan çıkmasını istemek çoğu zaman tuhaf sonuçlar verir. Elinizdeki pozla çalışın.",
+    "En yüksek kaliteyle başlamak. Fikrinizi önce daha hızlı bir modda test edin, prompt işe yaradığında son sürümü hazırlayın.",
+    "Formatı unutmak. Reels için kırpılan yatay bir klip kenarlarını kaybeder; bu yüzden oluşturmadan önce 9:16 ya da 16:9 seçin."
+   ],
+   "p": [
+    "Sonucu beğenmezseniz hemen fotoğrafı değiştirmeye koşmayın. Çoğu zaman açıklamayı düzeltmek yeterlidir:"
+   ]
+  },
+  {
+   "h2": "Tek bir klipten bitmiş bir videoya",
+   "p": [
+    "Canlandırılmış bir fotoğraf nadiren videonun tamamıdır. Genellikle bir reel'in, tebriğin ya da reklamın açılış çekimi olur. Frame AI'da klipleri otomatik kurgu ile birleştirebilirsiniz: fotoğrafları ve videoları seçersiniz, uygulama da çekimlerinize uygun tempoyu, geçişleri, hareketi ve rengi belirler. Bir başlık ekleyebilir ve 9:16, 16:9, 1:1, 4:5 veya 3:4 seçebilirsiniz.",
+    "Ardından kısa bir videoyu sessiz izlemeyi kolaylaştıran öğeleri ekleyin: konuşmayı tanıyıp altyazıları zamanlayan otomatik altyazılar ya da yapay zekâ sesleri ve gerçek seslendirme sanatçılarıyla metinden seslendirme. Yazar, uygulamalarının reklam videolarını da bu şekilde hazırlıyor; örneğin [PHONE DETOX](app:phone-detox) ve [MOMENT NOW](app:moment-now) için."
+   ]
+  },
+  {
+   "h2": "Saygı, rıza ve dürüstlük",
+   "p": [
+    "Bir yüzü canlandırmak kişisel bir şeydir. Kendi fotoğraflarınızı ya da kişinin izin verdiği fotoğrafları kullanın, özellikle çocuklar söz konusuysa; yabancıların görüntülerini canlandırmadan önce iki kez düşünün. Bir yapay zekâ klibini bir olayın gerçek kaydı gibi sunmayın ve birinin hiç söylemediği ya da yapmadığı şeyleri ona yüklemek için kullanmayın.",
+    "Gizliliği de unutmayın: oluşturma için fotoğraf telefonunuzdan çıkar (Frame AI'da Google'a gönderilir). Bir görüntü herhangi bir hizmetle paylaşılamayacak kadar özelse onu fotoğraf olarak bırakın."
+   ]
+  },
+  {
+   "h2": "Bu hafta deneyebileceğiniz fikirler",
+   "ul": [
+    "Eski bir aile fotoğrafını hafif bir gülümsemeyle canlandırın ve akrabalarınıza gönderin.",
+    "Bir ürün fotoğrafını yavaş bir kamera hareketi ve başlıkla kısa bir reklama dönüştürün.",
+    "Bir seyahat manzarasını vlog'unuzun açılış çekimi olarak canlandırın.",
+    "Bir doğum günü tebriği hazırlayın: dönüp gülümseyen bir portre ve kısa bir seslendirme.",
+    "Aynı fotoğrafın farklı promptlarla üç sürümünü oluşturun ve hangi hareketin en doğal göründüğünü karşılaştırın."
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "Telefonda fotoğraf nasıl videoya dönüştürülür?",
+   "a": "Bir yapay zekâ video uygulaması kullanın: fotoğraf seçin, hareketi kısa bir cümleyle tarif edin, formatı seçin ve oluşturun. Frame AI'da sonuç sesli, 8 saniyelik bir videodur."
+  },
+  {
+   "q": "Yapay zekâ ile canlandırma için en iyi hangi fotoğraflar işe yarar?",
+   "a": "Tek ve net bir öznesi, görünür bir yüzü ve etrafında biraz boşluğu olan, net ve iyi aydınlatılmış fotoğraflar. Bulanık ya da kalabalık görüntüler daha az doğal canlanır."
+  },
+  {
+   "q": "Prompta ne yazmalıyım?",
+   "a": "Kim veya ne hareket ediyor, ne yapıyor, kamera nasıl hareket ediyor ve atmosfer. Örneğin: “Kameraya dönüp gülümsüyor, saçlarında rüzgâr.” Bir ya da iki eylemle sınırlı tutun."
+  },
+  {
+   "q": "Frame AI'da fotoğraftan video yapmak ücretsiz mi?",
+   "a": "Uygulama ve temel düzenleyici ücretsizdir. Yapay zekâ ile video oluşturma uygulama içi kredi kullanır; promptlar için Metin yardımı düğmesi ise ücretsizdir."
+  },
+  {
+   "q": "Başkalarının fotoğraflarını canlandırmak doğru mu?",
+   "a": "Yalnızca izinleriyle, özellikle de çocuklar söz konusuysa. Bir yapay zekâ klibini gerçek bir kayıt gibi sunmayın ve kimseyi yanıltmak için kullanmayın."
+  }
+ ],
+ "related": [
+  "frame-ai",
+  "phone-detox",
+  "moment-now"
+ ]
+}

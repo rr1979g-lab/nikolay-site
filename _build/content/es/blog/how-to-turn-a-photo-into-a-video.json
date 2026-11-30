@@ -1,0 +1,123 @@
+{
+ "slug": "how-to-turn-a-photo-into-a-video",
+ "date": "2026-11-30",
+ "title": "Cómo convertir una foto en video con IA en el móvil",
+ "description": "Cómo convertir una foto en video con IA en tu móvil: qué foto elegir, cómo describir el movimiento, ejemplos de prompts, formatos y errores comunes.",
+ "h1": "Cómo convertir una foto en video con IA en tu móvil",
+ "lead": "Una foto fija ya puede sonreír, parpadear, girar la cabeza o moverse con un lento movimiento de cámara. Aquí verás cómo elegir una foto que se anime bien, cómo describir el movimiento para que la IA te entienda y cómo convertir el resultado en un video corto terminado.",
+ "sections": [
+  {
+   "h2": "Qué significa realmente «de foto a video»",
+   "p": [
+    "Cuando conviertes una foto en video con IA, le das al modelo una sola imagen fija y una breve descripción de lo que debe pasar. El modelo imagina los segundos siguientes: una persona se gira hacia la cámara, el pelo se mueve con el viento, sale vapor de una taza, la cámara se acerca despacio. El resultado es un clip corto que empieza en tu imagen.",
+    "No es magia ni la grabación de lo que ocurrió de verdad. La IA inventa el movimiento, así que cuanto más clara sea tu foto y tu descripción, más natural se verá el video. Tómalo como una herramienta creativa: una forma de dar vida a un retrato, una foto de producto o una foto de viaje para una publicación, una felicitación o un anuncio."
+   ]
+  },
+  {
+   "h2": "Cómo elegir una foto que se anime bien",
+   "p": [
+    "La foto es la mitad del resultado. Unas cuantas comprobaciones sencillas te ahorran muchos intentos:"
+   ],
+   "ul": [
+    "Un solo sujeto claro. Una persona, un animal o un objeto en el centro se anima de forma más predecible que una foto de grupo abarrotada.",
+    "Nítida y bien iluminada. Las imágenes borrosas, oscuras o muy comprimidas dan a la IA muy poco detalle, y el movimiento empieza a verse emborronado.",
+    "Cara y manos visibles. Si la persona debe sonreír o saludar con la mano, asegúrate de que la cara y las manos no estén cortadas ni ocultas.",
+    "Algo de espacio alrededor del sujeto. Un poco de fondo a cada lado deja margen para movimientos de cámara y giros de cabeza.",
+    "Orientación acorde al objetivo. Una foto vertical va bien para Reels, TikTok y Shorts; una horizontal, para YouTube."
+   ]
+  },
+  {
+   "h2": "Cómo describir el movimiento: una fórmula sencilla",
+   "p": [
+    "La descripción (el prompt) le dice a la IA qué debe moverse y cómo. Los textos largos y poéticos rara vez ayudan. Una frase corta y concreta funciona mejor. Una fórmula útil es: quién o qué + qué hace + cómo se mueve la cámara + el ambiente o el entorno.",
+    "Piensa en la cámara por separado. Aunque la persona apenas se mueva, un zoom lento, una órbita suave o un avance fluido hacen que la toma se sienta viva. Si no sabes por dónde empezar, prueba una sonrisa y un parpadeo para un retrato, y solo un movimiento de cámara para un paisaje o un producto.",
+    "Describe una o dos acciones, no cinco. Ocho segundos bastan para una sonrisa y un giro de cabeza, pero no para toda una historia. Aquí tienes ejemplos que puedes adaptar:"
+   ],
+   "ul": [
+    "Retrato: «Se gira hacia la cámara y sonríe, viento en el pelo, luz suave de día».",
+    "Foto familiar antigua: «Una leve sonrisa y un parpadeo, la cámara se acerca despacio».",
+    "Mascota: «El gato levanta la cabeza y mira a la cámara, la cola se mueve ligeramente».",
+    "Producto: «Órbita lenta de la cámara alrededor de la taza, sube el vapor, cálida luz de la mañana».",
+    "Paisaje: «Las nubes cruzan el cielo, el agua se ondula, la cámara se desliza hacia delante»."
+   ]
+  },
+  {
+   "h2": "Paso a paso: de foto a video en Frame AI",
+   "p": [
+    "Nikolay Shcherbakov creó la app para Android [Frame AI](app:frame-ai) justo para este tipo de trabajo rápido de video en el móvil. La app está ahora en pruebas cerradas y llegará pronto a Google Play; su página en este sitio también enlaza a una versión web que se abre en el navegador. Así funciona el paso de foto a video en la app:"
+   ],
+   "ul": [
+    "Abre Video con IA y elige una foto de tu móvil.",
+    "Describe el movimiento con tus propias palabras o parte de un prompt listo, como «una leve sonrisa y un parpadeo» o «zoom lento de cámara».",
+    "Si solo tienes un par de palabras, toca Ayuda con el texto: las convierte en un prompt preciso de forma gratuita.",
+    "Elige el formato: vertical 9:16 para redes sociales u horizontal 16:9 para YouTube.",
+    "Elige el modo: Rápido (720p) para borradores rápidos o Calidad (1080p) para la versión final.",
+    "Genera. Frame AI crea un video de 8 segundos con sonido. La generación usa créditos de la app y, para crear el video, la foto se envía a Google."
+   ]
+  },
+  {
+   "h2": "Errores comunes y cómo corregirlos",
+   "ul": [
+    "Demasiadas acciones a la vez. Si el video se ve caótico, quita la mitad del prompt y deja el movimiento principal.",
+    "Palabras vagas. «Hazlo bonito» no le dice nada a la IA. Nombra el movimiento: sonreír, parpadear, girarse, saludar, acercar el zoom.",
+    "Ir en contra de la foto. Si una persona mira a la izquierda, pedirle que salga del encuadre por la derecha suele dar resultados extraños. Trabaja con la pose que tienes.",
+    "Empezar con la máxima calidad. Prueba primero tu idea en un modo más rápido y haz la versión final cuando el prompt funcione.",
+    "Olvidarse del formato. Un clip horizontal recortado para Reels pierde los bordes, así que elige 9:16 o 16:9 antes de generar."
+   ],
+   "p": [
+    "Si no te gusta el resultado, no te apresures a cambiar la foto. La mayoría de las veces basta con ajustar la descripción:"
+   ]
+  },
+  {
+   "h2": "De un clip a un video terminado",
+   "p": [
+    "Una foto animada rara vez es el video completo. Normalmente se convierte en la toma inicial de un reel, una felicitación o un anuncio. En Frame AI puedes unir clips con el montaje automático: seleccionas fotos y videos, y la app elige el ritmo, las transiciones, el movimiento y el color según tu material. Puedes añadir un título y elegir 9:16, 16:9, 1:1, 4:5 o 3:4.",
+    "Después añade lo que hace que un video corto se pueda ver sin sonido: subtítulos automáticos que reconocen la voz y sincronizan los textos, o una locución a partir de texto con voces de IA y locutores reales. El propio autor hace así los videos publicitarios de sus apps, por ejemplo de [PHONE DETOX](app:phone-detox) y [MOMENT NOW](app:moment-now)."
+   ]
+  },
+  {
+   "h2": "Respeto, consentimiento y honestidad",
+   "p": [
+    "Animar una cara es algo personal. Usa tus propias fotos o fotos para las que tengas el permiso de la persona, sobre todo si hay niños, y piénsalo dos veces antes de animar imágenes de desconocidos. No presentes un clip de IA como la grabación real de un hecho, ni lo uses para atribuir a alguien palabras o actos que nunca dijo ni hizo.",
+    "Ten en cuenta también la privacidad: para la generación, la foto sale de tu móvil (en Frame AI se envía a Google). Si una imagen es demasiado privada para compartirla con cualquier servicio, déjala como foto."
+   ]
+  },
+  {
+   "h2": "Ideas para probar esta semana",
+   "ul": [
+    "Da vida a una foto familiar antigua con una sonrisa suave y envíasela a tus familiares.",
+    "Convierte una foto de producto en un anuncio corto con un movimiento lento de cámara y un título.",
+    "Anima un paisaje de viaje como toma inicial de un vlog.",
+    "Haz una felicitación de cumpleaños: un retrato que se gira y sonríe, más una breve locución.",
+    "Crea tres versiones de una misma foto con prompts distintos y compara qué movimiento se ve más natural."
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "¿Cómo puedo convertir una foto en video en el móvil?",
+   "a": "Usa una app de video con IA: elige una foto, describe el movimiento en una frase corta, escoge el formato y genera. En Frame AI el resultado es un video de 8 segundos con sonido."
+  },
+  {
+   "q": "¿Qué fotos funcionan mejor para animar con IA?",
+   "a": "Fotos nítidas y bien iluminadas, con un sujeto claro, la cara visible y algo de espacio alrededor. Las imágenes borrosas o abarrotadas se animan de forma menos natural."
+  },
+  {
+   "q": "¿Qué debo escribir en el prompt?",
+   "a": "Quién o qué se mueve, qué hace, cómo se mueve la cámara y el ambiente. Por ejemplo: «Se gira hacia la cámara y sonríe, viento en el pelo». Limítate a una o dos acciones."
+  },
+  {
+   "q": "¿Es gratis hacer un video a partir de una foto en Frame AI?",
+   "a": "La app y el editor básico son gratuitos. La generación de video con IA usa créditos de la app, y el botón Ayuda con el texto para los prompts es gratuito."
+  },
+  {
+   "q": "¿Está bien animar fotos de otras personas?",
+   "a": "Solo con su permiso, sobre todo si son niños. No presentes un clip de IA como una grabación real ni lo uses para engañar a nadie."
+  }
+ ],
+ "related": [
+  "frame-ai",
+  "phone-detox",
+  "moment-now"
+ ]
+}

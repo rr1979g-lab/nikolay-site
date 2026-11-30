@@ -1,6 +1,11 @@
 {
  "posts": [
   {
+   "slug": "how-to-turn-a-photo-into-a-video",
+   "slug_ru": "kak-sdelat-video-iz-foto",
+   "date": "2026-11-30"
+  },
+  {
    "slug": "how-to-make-a-hard-decision",
    "slug_ru": "kak-prinyat-trudnoe-reshenie",
    "date": "2026-11-29"

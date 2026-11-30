@@ -1,0 +1,123 @@
+{
+ "slug": "how-to-turn-a-photo-into-a-video",
+ "date": "2026-11-30",
+ "title": "Aus einem Foto ein Video machen – mit KI am Handy",
+ "description": "Mit KI aus einem Foto ein Video machen – direkt am Handy: welches Foto Sie wählen, wie Sie die Bewegung beschreiben, Prompt-Beispiele, Formate und Fehler.",
+ "h1": "So machen Sie mit KI am Handy aus einem Foto ein Video",
+ "lead": "Ein Standbild kann heute lächeln, blinzeln, den Kopf drehen oder durch eine langsame Kamerafahrt lebendig werden. Hier erfahren Sie, welches Foto sich gut animieren lässt, wie Sie die Bewegung so beschreiben, dass die KI Sie versteht, und wie aus dem Ergebnis ein fertiges kurzes Video wird.",
+ "sections": [
+  {
+   "h2": "Was „Foto zu Video“ eigentlich bedeutet",
+   "p": [
+    "Wenn Sie mit KI aus einem Foto ein Video machen, geben Sie dem Modell ein einzelnes Standbild und eine kurze Beschreibung dessen, was passieren soll. Das Modell stellt sich die nächsten Sekunden vor: Eine Person dreht sich zur Kamera, das Haar weht im Wind, aus einer Tasse steigt Dampf auf, die Kamera fährt langsam näher heran. Das Ergebnis ist ein kurzer Clip, der mit Ihrem Bild beginnt.",
+    "Das ist keine Zauberei und auch keine Aufnahme dessen, was wirklich geschehen ist. Die KI erfindet die Bewegung – je klarer Ihr Foto und Ihre Beschreibung, desto natürlicher wirkt das Video. Sehen Sie es als kreatives Werkzeug: So erwecken Sie ein Porträt, ein Produktfoto oder ein Reisebild für einen Post, einen Gruß oder eine Anzeige zum Leben."
+   ]
+  },
+  {
+   "h2": "Welches Foto sich gut animieren lässt",
+   "p": [
+    "Das Foto ist die halbe Miete. Ein paar einfache Prüfungen ersparen Ihnen viele Versuche:"
+   ],
+   "ul": [
+    "Ein klares Motiv. Eine einzelne Person, ein Tier oder ein Gegenstand in der Bildmitte lässt sich berechenbarer animieren als ein volles Gruppenfoto.",
+    "Scharf und gut beleuchtet. Unscharfe, dunkle oder stark komprimierte Bilder liefern der KI zu wenig Details, und die Bewegung wirkt verschmiert.",
+    "Gesicht und Hände sichtbar. Wenn die Person lächeln oder winken soll, achten Sie darauf, dass Gesicht und Hände nicht abgeschnitten oder verdeckt sind.",
+    "Etwas Platz um das Motiv. Ein wenig Hintergrund an jeder Seite lässt Raum für Kamerabewegungen und Kopfdrehungen.",
+    "Ausrichtung passend zum Ziel. Ein Hochformat eignet sich für Reels, TikTok und Shorts, ein Querformat für YouTube."
+   ]
+  },
+  {
+   "h2": "Die Bewegung beschreiben: eine einfache Formel",
+   "p": [
+    "Die Beschreibung (der Prompt) sagt der KI, was sich wie bewegen soll. Lange poetische Texte helfen selten, ein kurzer, konkreter Satz funktioniert besser. Eine nützliche Formel: wer oder was + was passiert + wie sich die Kamera bewegt + Stimmung oder Umgebung.",
+    "Denken Sie gesondert an die Kamera. Selbst wenn sich die Person kaum bewegt, wirkt die Aufnahme durch einen langsamen Zoom, eine sanfte Kreisfahrt oder eine ruhige Vorwärtsfahrt lebendig. Wenn Sie nicht wissen, wo Sie anfangen sollen, versuchen Sie bei einem Porträt ein Lächeln und ein Blinzeln, bei einer Landschaft oder einem Produkt nur eine Kamerabewegung.",
+    "Beschreiben Sie eine oder zwei Aktionen, nicht fünf. Acht Sekunden reichen für ein Lächeln und eine Kopfdrehung, aber nicht für eine ganze Geschichte. Hier sind Beispiele, die Sie anpassen können:"
+   ],
+   "ul": [
+    "Porträt: „Sie dreht sich zur Kamera und lächelt, Wind im Haar, weiches Tageslicht.“",
+    "Altes Familienfoto: „Ein leichtes Lächeln und ein Blinzeln, die Kamera fährt langsam näher.“",
+    "Haustier: „Die Katze hebt den Kopf und schaut in die Kamera, der Schwanz bewegt sich leicht.“",
+    "Produkt: „Langsame Kreisfahrt um die Tasse, Dampf steigt auf, warmes Morgenlicht.“",
+    "Landschaft: „Wolken ziehen über den Himmel, das Wasser kräuselt sich, die Kamera gleitet nach vorn.“"
+   ]
+  },
+  {
+   "h2": "Schritt für Schritt: Foto zu Video in Frame AI",
+   "p": [
+    "Nikolay Shcherbakov hat die Android-App [Frame AI](app:frame-ai) genau für diese Art schneller Videoarbeit am Handy entwickelt. Die App befindet sich derzeit im geschlossenen Test und kommt bald auf Google Play; ihre Seite auf dieser Website verlinkt außerdem auf eine Webversion, die sich im Browser öffnet. So funktioniert „Foto zu Video“ in der App:"
+   ],
+   "ul": [
+    "Öffnen Sie „KI-Video“ und wählen Sie ein Foto von Ihrem Handy.",
+    "Beschreiben Sie die Bewegung in eigenen Worten oder beginnen Sie mit einem fertigen Prompt wie „ein leichtes Lächeln und ein Blinzeln“ oder „langsamer Kamerazoom“.",
+    "Wenn Ihnen nur ein paar Stichworte einfallen, tippen Sie auf „Texthilfe“: Sie macht daraus kostenlos einen präzisen Prompt.",
+    "Wählen Sie das Format: Hochformat 9:16 für soziale Netzwerke oder Querformat 16:9 für YouTube.",
+    "Wählen Sie den Modus: „Schnell“ (720p) für Entwürfe oder „Qualität“ (1080p) für die finale Version.",
+    "Starten Sie die Generierung. Frame AI erstellt ein 8-Sekunden-Video mit Ton. Die Generierung verbraucht In-App-Credits, und für die Erstellung des Videos wird das Foto an Google gesendet."
+   ]
+  },
+  {
+   "h2": "Häufige Fehler und wie Sie sie beheben",
+   "ul": [
+    "Zu viele Aktionen auf einmal. Wirkt das Video chaotisch, streichen Sie die Hälfte des Prompts und behalten Sie die Hauptbewegung.",
+    "Vage Worte. „Mach es schön“ sagt der KI nichts. Benennen Sie die Bewegung: lächeln, blinzeln, drehen, winken, heranzoomen.",
+    "Gegen das Foto arbeiten. Schaut eine Person nach links, führt die Bitte, nach rechts aus dem Bild zu gehen, oft zu seltsamen Ergebnissen. Arbeiten Sie mit der vorhandenen Pose.",
+    "Gleich mit der höchsten Qualität starten. Testen Sie Ihre Idee zuerst in einem schnelleren Modus und erstellen Sie die finale Version, sobald der Prompt funktioniert.",
+    "Das Format vergessen. Ein Querformat-Clip, der für Reels zugeschnitten wird, verliert die Ränder – wählen Sie also vor der Generierung 9:16 oder 16:9."
+   ],
+   "p": [
+    "Wenn Ihnen das Ergebnis nicht gefällt, tauschen Sie nicht gleich das Foto aus. Meist genügt es, die Beschreibung anzupassen:"
+   ]
+  },
+  {
+   "h2": "Vom einzelnen Clip zum fertigen Video",
+   "p": [
+    "Ein animiertes Foto ist selten schon das ganze Video. Meist wird es zur Eröffnungsszene eines Reels, eines Grußes oder einer Anzeige. In Frame AI können Sie Clips per Auto-Schnitt zusammenfügen: Wählen Sie Fotos und Videos aus, und die App passt Tempo, Übergänge, Bewegung und Farbe an Ihr Material an. Sie können einen Titel hinzufügen und 9:16, 16:9, 1:1, 4:5 oder 3:4 wählen.",
+    "Ergänzen Sie dann, was ein kurzes Video auch ohne Ton gut ansehbar macht: automatische Untertitel, die Sprache erkennen und den Text zeitlich setzen, oder ein Voiceover aus Text mit KI-Stimmen und echten Sprechern. Der Autor erstellt so selbst Werbevideos für seine Apps, zum Beispiel für [PHONE DETOX](app:phone-detox) und [MOMENT NOW](app:moment-now)."
+   ]
+  },
+  {
+   "h2": "Respekt, Einwilligung und Ehrlichkeit",
+   "p": [
+    "Ein Gesicht zu animieren ist etwas Persönliches. Verwenden Sie eigene Fotos oder Fotos, für die Sie die Erlaubnis der Person haben – besonders bei Kindern – und überlegen Sie zweimal, bevor Sie Bilder von Fremden animieren. Geben Sie einen KI-Clip nicht als echte Aufnahme eines Ereignisses aus und legen Sie niemandem damit Worte oder Taten in den Mund, die er nie gesagt oder getan hat.",
+    "Denken Sie auch an den Datenschutz: Für die Generierung verlässt das Foto Ihr Handy (in Frame AI wird es an Google gesendet). Ist ein Bild zu privat, um es irgendeinem Dienst anzuvertrauen, lassen Sie es lieber ein Foto bleiben."
+   ]
+  },
+  {
+   "h2": "Ideen für diese Woche",
+   "ul": [
+    "Erwecken Sie ein altes Familienfoto mit einem sanften Lächeln zum Leben und schicken Sie es an Ihre Verwandten.",
+    "Machen Sie aus einem Produktfoto eine kurze Anzeige mit langsamer Kamerafahrt und Titel.",
+    "Animieren Sie eine Reiselandschaft als Eröffnungsszene für einen Vlog.",
+    "Gestalten Sie einen Geburtstagsgruß: ein Porträt, das sich dreht und lächelt, dazu ein kurzes Voiceover.",
+    "Erstellen Sie drei Versionen eines Fotos mit verschiedenen Prompts und vergleichen Sie, welche Bewegung am natürlichsten wirkt."
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "Wie mache ich am Handy aus einem Foto ein Video?",
+   "a": "Nutzen Sie eine KI-Video-App: Foto auswählen, die Bewegung in einem kurzen Satz beschreiben, Format wählen und generieren. In Frame AI entsteht ein 8 Sekunden langes Video mit Ton."
+  },
+  {
+   "q": "Welche Fotos eignen sich am besten für KI-Animation?",
+   "a": "Scharfe, gut beleuchtete Fotos mit einem klaren Motiv, sichtbarem Gesicht und etwas Platz drumherum. Unscharfe oder überladene Bilder wirken animiert weniger natürlich."
+  },
+  {
+   "q": "Was sollte ich in den Prompt schreiben?",
+   "a": "Wer oder was sich bewegt, was passiert, wie sich die Kamera bewegt und welche Stimmung herrscht. Zum Beispiel: „Sie dreht sich zur Kamera und lächelt, Wind im Haar.“ Bleiben Sie bei ein oder zwei Aktionen."
+  },
+  {
+   "q": "Ist es kostenlos, in Frame AI ein Video aus einem Foto zu machen?",
+   "a": "Die App und der Basis-Editor sind kostenlos. Die KI-Videogenerierung verbraucht In-App-Credits, und die Schaltfläche „Texthilfe“ für Prompts ist kostenlos."
+  },
+  {
+   "q": "Darf ich Fotos anderer Menschen animieren?",
+   "a": "Nur mit deren Erlaubnis, besonders bei Kindern. Geben Sie einen KI-Clip nicht als echte Aufnahme aus und nutzen Sie ihn nicht, um jemanden zu täuschen."
+  }
+ ],
+ "related": [
+  "frame-ai",
+  "phone-detox",
+  "moment-now"
+ ]
+}

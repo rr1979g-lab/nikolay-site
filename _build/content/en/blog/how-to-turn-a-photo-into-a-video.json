@@ -1,0 +1,123 @@
+{
+ "slug": "how-to-turn-a-photo-into-a-video",
+ "date": "2026-11-30",
+ "title": "How to Turn a Photo Into a Video With AI on Your Phone",
+ "description": "How to turn a photo into a video with AI on your phone: which photo to pick, how to describe the motion, prompt examples, formats and common mistakes.",
+ "h1": "How to turn a photo into a video with AI on your phone",
+ "lead": "A still photo can now smile, blink, turn its head or drift with a slow camera move. Here is how to choose a photo that animates well, how to describe the motion so the AI understands you, and how to turn the result into a finished short video.",
+ "sections": [
+  {
+   "h2": "What “photo to video” actually means",
+   "p": [
+    "When you turn a photo into a video with AI, you give the model one still image and a short description of what should happen. The model imagines the next few seconds: a person turns to the camera, hair moves in the wind, steam rises from a cup, the camera slowly moves closer. The result is a short clip that starts from your picture.",
+    "It is not magic and it is not a recording of what really happened. The AI invents the motion, so the clearer your photo and your description, the more natural the video looks. Treat it as a creative tool: a way to bring a portrait, a product shot or a travel photo to life for a post, a greeting or an ad."
+   ]
+  },
+  {
+   "h2": "How to choose a photo that animates well",
+   "p": [
+    "The photo is half of the result. A few simple checks save a lot of attempts:"
+   ],
+   "ul": [
+    "One clear subject. A single person, an animal or one object in the centre animates more predictably than a crowded group shot.",
+    "Sharp and well lit. Blurry, dark or heavily compressed images give the AI too little detail, and the motion starts to look smeared.",
+    "Visible face and hands. If the person should smile or wave, make sure the face and hands are not cut off or hidden.",
+    "Some space around the subject. A little background on each side gives room for camera moves and head turns.",
+    "Orientation that matches the goal. A vertical photo suits Reels, TikTok and Shorts; a horizontal one suits YouTube."
+   ]
+  },
+  {
+   "h2": "How to describe the motion: a simple formula",
+   "p": [
+    "The description (the prompt) tells the AI what should move and how. Long poetic texts rarely help. A short, concrete sentence works better. A useful formula is: who or what + what they do + how the camera moves + the mood or surroundings.",
+    "Think about the camera separately. Even if the person barely moves, a slow zoom, a gentle orbit or a smooth push forward makes the shot feel alive. If you don’t know where to start, try a smile and a blink for a portrait, and only a camera move for a landscape or a product.",
+    "Describe one or two actions, not five. Eight seconds is enough for a smile and a turn of the head, but not for a whole story. Here are examples you can adapt:"
+   ],
+   "ul": [
+    "Portrait: “She turns to the camera and smiles, wind in her hair, soft daylight.”",
+    "Old family photo: “A light smile and a blink, the camera slowly moves closer.”",
+    "Pet: “The cat lifts its head and looks into the camera, the tail moves slightly.”",
+    "Product: “Slow camera orbit around the cup, steam rises, warm morning light.”",
+    "Landscape: “Clouds drift across the sky, the water ripples, the camera glides forward.”"
+   ]
+  },
+  {
+   "h2": "Step by step: photo to video in Frame AI",
+   "p": [
+    "Nikolay Shcherbakov made the Android app [Frame AI](app:frame-ai) for exactly this kind of quick mobile video work. The app is currently in closed testing and is coming soon to Google Play; its page on this site also links to a web version that opens in the browser. Here is how photo to video works in the app:"
+   ],
+   "ul": [
+    "Open AI video and pick a photo from your phone.",
+    "Describe the motion in your own words, or start from a ready prompt such as “a light smile and a blink” or “slow camera zoom”.",
+    "If you only have a couple of words, tap Text help: it turns them into a precise prompt for free.",
+    "Choose the format: vertical 9:16 for social media or horizontal 16:9 for YouTube.",
+    "Choose the mode: Fast (720p) for quick drafts or Quality (1080p) for the final version.",
+    "Generate. Frame AI creates an 8-second video with sound. Generation uses in-app credits, and to create the video the photo is sent to Google."
+   ]
+  },
+  {
+   "h2": "Common mistakes and how to fix them",
+   "ul": [
+    "Too many actions at once. If the video looks chaotic, remove half of the prompt and keep the main movement.",
+    "Vague words. “Make it beautiful” tells the AI nothing. Name the movement: smile, blink, turn, wave, zoom in.",
+    "Fighting the photo. If a person is looking left, asking them to walk right out of the frame often gives strange results. Work with the pose you have.",
+    "Starting with the highest quality. Test your idea in a faster mode first, then make the final version once the prompt works.",
+    "Forgetting the format. A horizontal clip cropped for Reels loses the edges, so choose 9:16 or 16:9 before you generate."
+   ],
+   "p": [
+    "If you don’t like the result, don’t rush to change the photo. Most of the time it is enough to adjust the description:"
+   ]
+  },
+  {
+   "h2": "From one clip to a finished video",
+   "p": [
+    "An animated photo is rarely the whole video. Usually it becomes the opening shot of a reel, a greeting or an ad. In Frame AI you can put clips together with auto-edit: select photos and videos, and the app picks pacing, transitions, motion and colour to suit your footage. You can add a title and choose 9:16, 16:9, 1:1, 4:5 or 3:4.",
+    "Then add what makes a short video easy to watch without sound: auto subtitles that recognise speech and time the captions, or a voiceover from text with AI voices and real voice actors. The author himself makes ad videos for his apps this way, for example for [PHONE DETOX](app:phone-detox) and [MOMENT NOW](app:moment-now)."
+   ]
+  },
+  {
+   "h2": "Respect, consent and honesty",
+   "p": [
+    "Animating a face is a personal thing. Use your own photos or photos where you have the person’s permission, especially for children, and think twice before animating images of strangers. Don’t present an AI clip as a real recording of an event, and don’t use it to put words or actions into someone’s mouth that they never said or did.",
+    "Remember privacy too: for generation the photo leaves your phone (in Frame AI it is sent to Google). If a picture is too private to share with any service, keep it as a photo."
+   ]
+  },
+  {
+   "h2": "Ideas to try this week",
+   "ul": [
+    "Bring an old family photo to life with a gentle smile and send it to relatives.",
+    "Turn a product photo into a short ad with a slow camera move and a title.",
+    "Animate a travel landscape as the opening shot of a vlog.",
+    "Make a birthday greeting: a portrait that turns and smiles, plus a short voiceover.",
+    "Create three versions of one photo with different prompts and compare which motion looks most natural."
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "How can I turn a photo into a video on my phone?",
+   "a": "Use an AI video app: choose a photo, describe the motion in one short sentence, pick the format and generate. In Frame AI the result is an 8-second video with sound."
+  },
+  {
+   "q": "Which photos work best for AI animation?",
+   "a": "Sharp, well-lit photos with one clear subject, a visible face and a little space around it. Blurry or crowded images animate less naturally."
+  },
+  {
+   "q": "What should I write in the prompt?",
+   "a": "Who or what moves, what they do, how the camera moves and the mood. For example: “She turns to the camera and smiles, wind in her hair.” Keep it to one or two actions."
+  },
+  {
+   "q": "Is it free to make a video from a photo in Frame AI?",
+   "a": "The app and the basic editor are free. AI video generation uses in-app credits, and the Text help button for prompts is free."
+  },
+  {
+   "q": "Is it okay to animate photos of other people?",
+   "a": "Only with their permission, especially for children. Don’t present an AI clip as a real recording or use it to mislead anyone."
+  }
+ ],
+ "related": [
+  "frame-ai",
+  "phone-detox",
+  "moment-now"
+ ]
+}

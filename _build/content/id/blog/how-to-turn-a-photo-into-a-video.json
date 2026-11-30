@@ -1,0 +1,123 @@
+{
+ "slug": "how-to-turn-a-photo-into-a-video",
+ "date": "2026-11-30",
+ "title": "Cara Mengubah Foto Jadi Video dengan AI di HP",
+ "description": "Cara mengubah foto jadi video dengan AI di HP: foto mana yang dipilih, cara menjelaskan gerakan, contoh prompt, format, dan kesalahan umum.",
+ "h1": "Cara mengubah foto jadi video dengan AI di HP",
+ "lead": "Kini foto diam bisa tersenyum, berkedip, menoleh, atau bergerak pelan mengikuti gerakan kamera. Berikut cara memilih foto yang mudah dianimasikan, cara menjelaskan gerakan agar AI memahami maksud Anda, dan cara mengolah hasilnya menjadi video pendek yang siap dibagikan.",
+ "sections": [
+  {
+   "h2": "Apa sebenarnya arti “foto jadi video”",
+   "p": [
+    "Saat Anda mengubah foto menjadi video dengan AI, Anda memberi model satu gambar diam dan deskripsi singkat tentang apa yang harus terjadi. Model lalu membayangkan beberapa detik berikutnya: seseorang menoleh ke kamera, rambut tertiup angin, uap naik dari cangkir, kamera perlahan mendekat. Hasilnya adalah klip pendek yang dimulai dari gambar Anda.",
+    "Ini bukan sihir dan juga bukan rekaman dari kejadian yang sebenarnya. AI mengarang gerakannya sendiri, jadi semakin jelas foto dan deskripsi Anda, semakin alami videonya. Anggap ini alat kreatif: cara menghidupkan potret, foto produk, atau foto perjalanan untuk unggahan, ucapan, atau iklan."
+   ]
+  },
+  {
+   "h2": "Cara memilih foto yang mudah dianimasikan",
+   "p": [
+    "Foto menentukan separuh hasil. Beberapa pengecekan sederhana menghemat banyak percobaan:"
+   ],
+   "ul": [
+    "Satu subjek yang jelas. Satu orang, hewan, atau benda di tengah lebih mudah diprediksi saat dianimasikan dibanding foto grup yang ramai.",
+    "Tajam dan cukup cahaya. Gambar yang buram, gelap, atau terlalu terkompresi memberi AI terlalu sedikit detail, dan gerakannya mulai terlihat berlepotan.",
+    "Wajah dan tangan terlihat. Jika orang di foto harus tersenyum atau melambai, pastikan wajah dan tangannya tidak terpotong atau tertutup.",
+    "Ada ruang di sekitar subjek. Sedikit latar di setiap sisi memberi ruang untuk gerakan kamera dan menoleh.",
+    "Orientasi sesuai tujuan. Foto vertikal cocok untuk Reels, TikTok, dan Shorts; foto horizontal cocok untuk YouTube."
+   ]
+  },
+  {
+   "h2": "Cara menjelaskan gerakan: rumus sederhana",
+   "p": [
+    "Deskripsi (prompt) memberi tahu AI apa yang harus bergerak dan bagaimana. Teks panjang yang puitis jarang membantu. Kalimat singkat dan konkret bekerja lebih baik. Rumus yang berguna: siapa atau apa + apa yang dilakukan + bagaimana kamera bergerak + suasana atau lingkungan.",
+    "Pikirkan kamera secara terpisah. Meski orangnya hampir tidak bergerak, zoom pelan, putaran lembut, atau dorongan maju yang halus membuat gambar terasa hidup. Jika Anda bingung mulai dari mana, coba senyum dan kedipan untuk potret, dan hanya gerakan kamera untuk pemandangan atau produk.",
+    "Jelaskan satu atau dua aksi, bukan lima. Delapan detik cukup untuk senyum dan menoleh, tetapi tidak untuk satu cerita utuh. Berikut contoh yang bisa Anda sesuaikan:"
+   ],
+   "ul": [
+    "Potret: “Dia menoleh ke kamera dan tersenyum, rambut tertiup angin, cahaya siang yang lembut.”",
+    "Foto keluarga lama: “Senyum tipis dan kedipan, kamera perlahan mendekat.”",
+    "Hewan peliharaan: “Kucing mengangkat kepala dan menatap kamera, ekornya bergerak sedikit.”",
+    "Produk: “Kamera berputar pelan mengelilingi cangkir, uap naik, cahaya pagi yang hangat.”",
+    "Pemandangan: “Awan melayang di langit, air beriak, kamera meluncur ke depan.”"
+   ]
+  },
+  {
+   "h2": "Langkah demi langkah: foto jadi video di Frame AI",
+   "p": [
+    "Nikolay Shcherbakov membuat aplikasi Android [Frame AI](app:frame-ai) tepat untuk pekerjaan video seluler yang cepat seperti ini. Aplikasi ini sedang dalam pengujian tertutup dan akan segera hadir di Google Play; halamannya di situs ini juga menautkan ke versi web yang bisa dibuka di browser. Begini cara kerja foto jadi video di aplikasi:"
+   ],
+   "ul": [
+    "Buka Video AI dan pilih foto dari HP Anda.",
+    "Jelaskan gerakan dengan kata-kata Anda sendiri, atau mulai dari prompt siap pakai seperti “senyum tipis dan kedipan” atau “zoom kamera pelan”.",
+    "Jika Anda hanya punya beberapa kata, ketuk Bantuan teks: fitur ini mengubahnya menjadi prompt yang tepat secara gratis.",
+    "Pilih format: vertikal 9:16 untuk media sosial atau horizontal 16:9 untuk YouTube.",
+    "Pilih mode: Cepat (720p) untuk draf cepat atau Kualitas (1080p) untuk versi akhir.",
+    "Buat videonya. Frame AI membuat video 8 detik dengan suara. Pembuatan video memakai kredit dalam aplikasi, dan untuk membuat video, foto dikirim ke Google."
+   ]
+  },
+  {
+   "h2": "Kesalahan umum dan cara memperbaikinya",
+   "ul": [
+    "Terlalu banyak aksi sekaligus. Jika video terlihat kacau, hapus separuh prompt dan pertahankan gerakan utamanya.",
+    "Kata-kata yang samar. “Buat jadi indah” tidak memberi tahu AI apa pun. Sebutkan gerakannya: senyum, kedip, menoleh, melambai, zoom in.",
+    "Melawan foto. Jika orang di foto melihat ke kiri, memintanya berjalan keluar bingkai ke kanan sering memberi hasil aneh. Manfaatkan pose yang sudah ada.",
+    "Langsung memakai kualitas tertinggi. Uji ide Anda dulu di mode yang lebih cepat, lalu buat versi akhir setelah prompt-nya berhasil.",
+    "Lupa format. Klip horizontal yang dipotong untuk Reels kehilangan bagian tepinya, jadi pilih 9:16 atau 16:9 sebelum membuat video."
+   ],
+   "p": [
+    "Jika hasilnya kurang memuaskan, jangan buru-buru mengganti foto. Sering kali cukup dengan menyesuaikan deskripsinya:"
+   ]
+  },
+  {
+   "h2": "Dari satu klip menjadi video utuh",
+   "p": [
+    "Foto yang dianimasikan jarang menjadi seluruh video. Biasanya ia menjadi adegan pembuka reel, ucapan, atau iklan. Di Frame AI Anda bisa menggabungkan klip dengan edit otomatis: pilih foto dan video, lalu aplikasi memilih tempo, transisi, gerakan, dan warna yang sesuai dengan rekaman Anda. Anda bisa menambahkan judul dan memilih 9:16, 16:9, 1:1, 4:5, atau 3:4.",
+    "Lalu tambahkan hal yang membuat video pendek tetap enak ditonton tanpa suara: subtitle otomatis yang mengenali ucapan dan mengatur waktu teks, atau sulih suara dari teks dengan suara AI dan pengisi suara sungguhan. Penulis sendiri membuat video iklan untuk aplikasinya dengan cara ini, misalnya untuk [PHONE DETOX](app:phone-detox) dan [MOMENT NOW](app:moment-now)."
+   ]
+  },
+  {
+   "h2": "Hormat, persetujuan, dan kejujuran",
+   "p": [
+    "Menganimasikan wajah adalah hal yang pribadi. Gunakan foto Anda sendiri atau foto yang sudah mendapat izin dari orangnya, terutama untuk anak-anak, dan pikirkan baik-baik sebelum menganimasikan foto orang asing. Jangan sajikan klip AI sebagai rekaman asli suatu peristiwa, dan jangan gunakan untuk membuat seseorang seolah mengatakan atau melakukan hal yang tidak pernah ia katakan atau lakukan.",
+    "Ingat juga soal privasi: untuk pembuatan video, foto keluar dari HP Anda (di Frame AI foto dikirim ke Google). Jika sebuah foto terlalu pribadi untuk dibagikan ke layanan apa pun, biarkan tetap menjadi foto."
+   ]
+  },
+  {
+   "h2": "Ide untuk dicoba minggu ini",
+   "ul": [
+    "Hidupkan foto keluarga lama dengan senyum lembut dan kirimkan ke kerabat.",
+    "Ubah foto produk menjadi iklan pendek dengan gerakan kamera pelan dan judul.",
+    "Animasikan foto pemandangan perjalanan sebagai adegan pembuka vlog.",
+    "Buat ucapan ulang tahun: potret yang menoleh dan tersenyum, ditambah sulih suara singkat.",
+    "Buat tiga versi dari satu foto dengan prompt berbeda, lalu bandingkan gerakan mana yang paling alami."
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "Bagaimana cara mengubah foto jadi video di HP?",
+   "a": "Gunakan aplikasi video AI: pilih foto, jelaskan gerakan dalam satu kalimat singkat, pilih format, lalu buat videonya. Di Frame AI hasilnya berupa video 8 detik dengan suara."
+  },
+  {
+   "q": "Foto seperti apa yang paling bagus untuk dianimasikan AI?",
+   "a": "Foto yang tajam, cukup cahaya, dengan satu subjek jelas, wajah terlihat, dan sedikit ruang di sekitarnya. Gambar buram atau ramai hasil animasinya kurang alami."
+  },
+  {
+   "q": "Apa yang harus ditulis di prompt?",
+   "a": "Siapa atau apa yang bergerak, apa yang dilakukan, bagaimana kamera bergerak, dan suasananya. Contoh: “Dia menoleh ke kamera dan tersenyum, rambut tertiup angin.” Cukup satu atau dua aksi."
+  },
+  {
+   "q": "Apakah membuat video dari foto di Frame AI gratis?",
+   "a": "Aplikasi dan editor dasarnya gratis. Pembuatan video AI memakai kredit dalam aplikasi, sedangkan tombol Bantuan teks untuk prompt gratis."
+  },
+  {
+   "q": "Bolehkah menganimasikan foto orang lain?",
+   "a": "Hanya dengan izin mereka, terutama untuk anak-anak. Jangan sajikan klip AI sebagai rekaman asli atau menggunakannya untuk menyesatkan siapa pun."
+  }
+ ],
+ "related": [
+  "frame-ai",
+  "phone-detox",
+  "moment-now"
+ ]
+}
