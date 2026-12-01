@@ -1,6 +1,11 @@
 {
  "posts": [
   {
+   "slug": "sourdough-starter-at-home",
+   "slug_ru": "zakvaska-dlya-hleba-doma",
+   "date": "2026-12-01"
+  },
+  {
    "slug": "how-to-turn-a-photo-into-a-video",
    "slug_ru": "kak-sdelat-video-iz-foto",
    "date": "2026-11-30"
