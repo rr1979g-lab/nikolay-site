@@ -232,6 +232,9 @@ function rvSummary(){ const el=document.getElementById("rv-sum"); if(!el) return
 const FREE_TXT={"en": {"app_free": "The app is free", "free_banner": "Completely free: MOMENT NOW and BREATH PRANA MOMENT — download and use without paying anything."}, "ar": {"app_free": "التطبيق مجاني", "free_banner": "مجانيان تمامًا: MOMENT NOW وBREATH PRANA MOMENT — حمّلهما واستخدمهما دون أن تدفع شيئًا."}};
 for(const lg in FREE_TXT){ if(T[lg]) Object.assign(T[lg],FREE_TXT[lg]); }
 const FREE_APPS=["MOMENT NOW","BREATH PRANA MOMENT"];
+const NY={"until": "2027-01-01T00:00:00+02:00", "t": {"en": ["New Year gift", "Free until 31.12.2026"], "ru": ["Новогодний подарок", "Бесплатно до 31.12.2026"], "uk": ["Новорічний подарунок", "Безкоштовно до 31.12.2026"], "ar": ["هدية رأس السنة", "مجانًا حتى 31.12.2026"], "zh": ["新年礼物", "免费至 2026.12.31"], "fr": ["Cadeau du Nouvel An", "Gratuit jusqu'au 31.12.2026"], "de": ["Neujahrsgeschenk", "Kostenlos bis 31.12.2026"], "he": ["מתנה לשנה החדשה", "בחינם עד 31.12.2026"], "hi": ["नए साल का तोहफ़ा", "31.12.2026 तक मुफ़्त"], "id": ["Hadiah Tahun Baru", "Gratis hingga 31.12.2026"], "it": ["Regalo di Capodanno", "Gratis fino al 31.12.2026"], "ja": ["お年玉プレゼント", "2026年12月31日まで無料"], "ko": ["새해 선물", "2026.12.31까지 무료"], "pt": ["Presente de Ano Novo", "Grátis até 31.12.2026"], "es": ["Regalo de Año Nuevo", "Gratis hasta el 31.12.2026"], "tr": ["Yeni Yıl hediyesi", "31.12.2026'ya kadar ücretsiz"], "bn": ["নববর্ষের উপহার", "৩১.১২.২০২৬ পর্যন্ত বিনামূল্যে"], "mr": ["नववर्षाची भेट", "31.12.2026 पर्यंत मोफत"], "te": ["నూతన సంవత్సర కానుక", "31.12.2026 వరకు ఉచితం"], "ta": ["புத்தாண்டுப் பரிசு", "31.12.2026 வரை இலவசம்"]}};
+const isNY=()=>Date.now()<Date.parse(NY.until);
+function nyRib(){ const x=NY.t[lang]||NY.t.en; return isNY()?`<div class="ny-rib"><span class="ny-gift" aria-hidden="true">🎁</span><span><b>${esc(x[0])}</b><small>${esc(x[1])}</small></span></div>`:""; }
 function isFree(a){ return !!a && FREE_APPS.includes(a.n); }
 function freeTag(a){ return isFree(a)?`<span class="free">${esc(t("app_free"))}</span>`:""; }
 
@@ -284,7 +287,8 @@ function render(){
   const appIdx=APPS.map((a,i)=>i), liveApps=appIdx.filter(i=>!isSoon(APPS[i])), soonApps=appIdx.filter(i=>isSoon(APPS[i]));
   document.getElementById("apps-list").innerHTML = liveApps.map(i=>{ const a=APPS[i], x=appX(i);
     const btn=a.url?`<a class="btn gold sm" href="${a.url}" target="_blank" rel="noopener">${t("gp")}</a>`:`<span class="btn sm off" aria-disabled="true">${t("soon")}</span>`;
-    return `<article class="appc${isFree(a)?" is-free":""}">${appIcon(a)}<div class="appc-b"><b>${esc(a.n)} <span class="plat">${t("android")}</span>${freeTag(a)}</b><h3>${esc(x.head)}</h3><p>${esc(x.desc)}</p><div class="appc-a">${btn}<a class="linkbtn more-app" href="${appHref(i)}">${esc(MORE_TXT[lang]||MORE_TXT.en)} <span aria-hidden="true">→</span></a></div></div></article>`;
+    const ny=isFree(a)&&isNY();
+    return `<article class="appc${isFree(a)?" is-free":""}${ny?" ny":""}">${appIcon(a)}<div class="appc-b"><b>${esc(a.n)} <span class="plat">${t("android")}</span>${freeTag(a)}</b><h3>${esc(x.head)}</h3><p>${esc(x.desc)}</p>${ny?nyRib():""}<div class="appc-a">${btn}<a class="linkbtn more-app" href="${appHref(i)}">${esc(MORE_TXT[lang]||MORE_TXT.en)} <span aria-hidden="true">→</span></a></div></div></article>`;
   }).join("") + (soonApps.length ? `<div class="soon-box"><h3 class="soon-h">${esc(SOON_TXT[lang]||SOON_TXT.en)}</h3><ul class="soon-list">${soonApps.map(i=>{ const a=APPS[i];
     return `<li><a href="${typeof appHref==="function"?appHref(i):"#apps"}">${appIcon(a)}<span><b>${esc(a.n)}</b><small>${esc(appX(i).head)}</small></span></a></li>`; }).join("")}</ul></div>` : "");
 
@@ -292,7 +296,7 @@ function render(){
   document.getElementById("course-list").innerHTML = openC.map(c=>{
     const L=c[lang];
     const link = c.book!==undefined ? `${t("with_book")} <b>${esc(BOOKS[c.book][lang].t)}</b>` : `${t("with_app")} <b>${esc(APPS[c.app].n)}</b>`;
-    return `<article class="course${c.free?" is-free":""}"><div class="meta"><span class="pill">${c.d30?t("days30"):t("program")}</span>${c.url?`<span class="pill open">${t("status_open")}</span>`:`<span class="pill soon">${t("status_soon")}</span>`}</div>${c.free?`<div><span class="free free-c">${esc(COURSE_FREE_TXT[lang]||COURSE_FREE_TXT.en)}</span></div>`:""}<h3>${esc(L[0])}</h3><p>${esc(L[1])}</p><p class="link">${link}</p>${c.url?`<div><a class="btn gold sm" href="${c.url}" target="_blank" rel="noopener">${t("join_course")}</a></div>`:""}</article>`;
+    return `<article class="course${c.free?" is-free":""}${c.free&&isNY()?" ny":""}"><div class="meta"><span class="pill">${c.d30?t("days30"):t("program")}</span>${c.url?`<span class="pill open">${t("status_open")}</span>`:`<span class="pill soon">${t("status_soon")}</span>`}</div>${c.free?`<div><span class="free free-c">${esc(COURSE_FREE_TXT[lang]||COURSE_FREE_TXT.en)}</span></div>`:""}<h3>${esc(L[0])}</h3><p>${esc(L[1])}</p><p class="link">${link}</p>${c.free?nyRib():""}${c.url?`<div><a class="btn gold sm" href="${c.url}" target="_blank" rel="noopener">${t("join_course")}</a></div>`:""}</article>`;
   }).join("") + (soonC.length ? `<div class="soon-box"><h3 class="soon-h">${esc(COURSE_SOON_H[lang]||COURSE_SOON_H.en)}</h3><ul class="soon-list soon-c">${soonC.map(c=>`<li><span><b>${esc(c[lang][0])}</b><small>${esc(c[lang][1])}</small></span></li>`).join("")}</ul></div>` : "");
 
   document.getElementById("quotes").innerHTML = t("quotes").map(q=>`<blockquote>${esc(q)}</blockquote>`).join("");
