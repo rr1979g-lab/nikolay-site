@@ -190,6 +190,7 @@ body.route-book main > section:not(#bookpage), body.route-book main > .benefits{
 .ny{position:relative;overflow:hidden;background:linear-gradient(180deg,#EAF3FF 0%,#F8FBFF 55%,#fff 100%)!important;box-shadow:0 0 0 3px #F2C14E,0 0 22px rgba(242,193,78,.55),0 16px 34px -20px rgba(27,43,110,.7)!important}
 .ny::before{content:"❄  ✦  ❄";position:absolute;bottom:20px;right:16px;font-size:18px;letter-spacing:4px;color:#9CC4F2;opacity:.9;pointer-events:none}
 .ny::after{content:"";position:absolute;left:0;right:0;bottom:0;height:16px;background:radial-gradient(14px 9px at 12px 16px,#fff 98%,transparent) 0 0/26px 16px repeat-x;opacity:.95;pointer-events:none}
+.nygift{display:block;width:100%;max-width:560px;height:auto;margin:0 auto 28px;border-radius:24px;box-shadow:0 18px 40px -22px rgba(27,43,110,.8)}
 .ny-rib{display:flex;align-items:center;gap:10px;margin:4px 0 2px;padding:8px 14px 8px 10px;border-radius:14px;background:linear-gradient(90deg,#B3121B,#E0313B);color:#fff;box-shadow:0 8px 18px -10px rgba(179,18,27,.8);width:fit-content;max-width:100%}
 @media (max-width:700px){.ny::before{display:none}}
 .ny-rib .ny-gift{font-size:26px;line-height:1}
@@ -741,6 +742,7 @@ dialog::backdrop{background:rgba(20,30,70,.45)}
 
   <section class="block" id="apps">
     <div class="wrap">
+      <div class="nygift-slot"></div>
       <div class="head"><div><h2 data-t="apps_h"></h2><p data-t="apps_lead"></p></div></div>
       <p class="free-banner"><span class="fb-badge" data-t="app_free"></span><span data-t="free_banner"></span></p>
       <div class="nyb-slot"></div>
@@ -807,6 +809,7 @@ dialog::backdrop{background:rgba(20,30,70,.45)}
 
   <section class="block" id="courses">
     <div class="wrap">
+      <div class="nygift-slot"></div>
       <div class="banner">
         <div class="photo"></div>
         <div class="in">
@@ -1134,6 +1137,10 @@ const FREE_APPS=["MOMENT NOW","BREATH PRANA MOMENT"];
 const NY={"until": "2027-01-01T00:00:00+02:00", "t": {"en": "Free — a New Year gift", "ru": "Бесплатно — подарок к Новому году", "uk": "Безкоштовно — подарунок до Нового року", "ar": "مجانًا — هدية بمناسبة رأس السنة", "zh": "免费——新年礼物", "fr": "Gratuit — un cadeau pour le Nouvel An", "de": "Kostenlos — ein Geschenk zum neuen Jahr", "he": "בחינם — מתנה לשנה החדשה", "hi": "मुफ़्त — नए साल का तोहफ़ा", "id": "Gratis — hadiah Tahun Baru", "it": "Gratis — un regalo per il nuovo anno", "ja": "無料 — 新年のプレゼント", "ko": "무료 — 새해 선물", "pt": "Grátis — um presente de Ano Novo", "es": "Gratis — un regalo de Año Nuevo", "tr": "Ücretsiz — Yeni Yıl hediyesi", "bn": "বিনামূল্যে — নববর্ষের উপহার", "mr": "मोफत — नववर्षाची भेट", "te": "ఉచితం — నూతన సంవత్సర కానుక", "ta": "இலவசம் — புத்தாண்டுப் பரிசு"}};
 const isNY=()=>Date.now()<Date.parse(NY.until);
 function nyRib(){ const x=NY.t[lang]||NY.t.en; return isNY()?`<div class="ny-rib"><span class="ny-gift" aria-hidden="true">🎁</span><span><b>${esc(x)}</b></span></div>`:""; }
+/* "New Year gift = free" banner before Apps and Courses, until 1 February 2027 */
+const NYGIFT={until:"2027-02-01T00:00:00+02:00",alt:{ru:"Новогодний подарок: MOMENT NOW, BREATH PRANA MOMENT и курс по интуиции с INTUITION TRAINER — бесплатно",en:"New Year gift: MOMENT NOW, BREATH PRANA MOMENT and the intuition course with INTUITION TRAINER — free"}};
+function nyGift(){ const k=(lang==="ru"||lang==="uk")?"ru":"en", im="/img/promo/ny-gift-2026-"+k, on=Date.now()<Date.parse(NYGIFT.until);
+  document.querySelectorAll(".nygift-slot").forEach(el=>{ el.innerHTML = on ? `<img class="nygift" src="${im}.webp" srcset="${im}-s.webp 480w, ${im}.webp 800w, ${im}@2x.webp 1199w" sizes="(max-width:600px) 100vw, 560px" alt="${esc(NYGIFT.alt[k])}" width="800" height="876" loading="lazy">` : ""; }); }
 function isFree(a){ return !!a && FREE_APPS.includes(a.n); }
 function freeTag(a){ return isFree(a)?`<span class="free">${esc(t("app_free"))}</span>`:""; }
 
@@ -1195,6 +1202,7 @@ function render(){
     return `<li><a href="${typeof appHref==="function"?appHref(i):"#apps"}">${appIcon(a)}<span><b>${esc(a.n)}</b><small>${esc(appX(i).head)}</small></span></a></li>`; }).join("")}</ul></div>` : "");
 
   const openC=COURSES.filter(c=>c.url), soonC=COURSES.filter(c=>!c.url);
+  nyGift();
   document.getElementById("course-list").innerHTML = openC.map(c=>{
     const L=c[lang];
     const link = c.book!==undefined ? `${t("with_book")} <b>${esc(BOOKS[c.book][lang].t)}</b>` : `${t("with_app")} <b>${esc(APPS[c.app].n)}</b>`;
