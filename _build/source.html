@@ -186,6 +186,7 @@ body.route-book main > section:not(#bookpage), body.route-book main > .benefits{
 .course.is-free{box-shadow:0 0 0 2px #3DDC84,0 14px 30px -20px rgba(30,166,90,.7);background:linear-gradient(180deg,#F2FFF6,#fff 45%)}
 .free.free-c{margin-inline-start:0;font-size:13px;padding:4px 12px}
 /* New Year look for the free apps and the free course (until NY.until) */
+.nyb{display:block;width:100%;max-width:560px;height:auto;margin:0 auto 24px;border-radius:24px;box-shadow:0 18px 40px -22px rgba(27,43,110,.7)}
 .ny{position:relative;overflow:hidden;background:linear-gradient(180deg,#EAF3FF 0%,#F8FBFF 55%,#fff 100%)!important;box-shadow:0 0 0 3px #F2C14E,0 0 22px rgba(242,193,78,.55),0 16px 34px -20px rgba(27,43,110,.7)!important}
 .ny::before{content:"❄  ✦  ❄";position:absolute;bottom:20px;right:16px;font-size:18px;letter-spacing:4px;color:#9CC4F2;opacity:.9;pointer-events:none}
 .ny::after{content:"";position:absolute;left:0;right:0;bottom:0;height:16px;background:radial-gradient(14px 9px at 12px 16px,#fff 98%,transparent) 0 0/26px 16px repeat-x;opacity:.95;pointer-events:none}
@@ -742,6 +743,7 @@ dialog::backdrop{background:rgba(20,30,70,.45)}
     <div class="wrap">
       <div class="head"><div><h2 data-t="apps_h"></h2><p data-t="apps_lead"></p></div></div>
       <p class="free-banner"><span class="fb-badge" data-t="app_free"></span><span data-t="free_banner"></span></p>
+      <div class="nyb-slot"></div>
       <div class="apps" id="apps-list"></div>
       <p class="apps-ios"><a href="https://t.me/nikolayintuition" target="_blank" rel="noopener" data-t="ios_note"></a></p>
       <p class="apps-note" data-t="apps_hint"></p>
@@ -813,6 +815,7 @@ dialog::backdrop{background:rgba(20,30,70,.45)}
           <a class="btn gold" href="#course-list"><span data-t="cta_courses"></span><svg class="i" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
         </div>
       </div>
+      <div class="nyb-slot"></div>
       <div class="courses" id="course-list"></div>
       <p class="note" data-t="courses_note"></p>
     </div>
@@ -1161,6 +1164,9 @@ function render(){
 
   ["shelf","captions"].forEach(id=>document.getElementById(id).style.setProperty("--n",BOOKS.length));
   const bkOrder=BOOKS.map((b,i)=>i); if(lang!=="ru"&&lang!=="uk") bkOrder.sort((x,y)=>(hasEn(BOOKS[y])-hasEn(BOOKS[x]))||x-y);
+  /* New Year "free" banner before apps and courses (Russian image: ru/uk only), until 1 February 2027 */
+  { const on=(lang==="ru"||lang==="uk")&&Date.now()<Date.parse("2027-02-01T00:00:00+02:00"), im="/img/promo/ny-free-2026-ru";
+    document.querySelectorAll(".nyb-slot").forEach(el=>{ el.innerHTML = on ? `<img class="nyb" src="${im}.webp" srcset="${im}-s.webp 480w, ${im}.webp 800w, ${im}@2x.webp 1199w" sizes="(max-width:600px) 100vw, 560px" alt="Новогодний подарок — бесплатно: MOMENT NOW, BREATH PRANA MOMENT и курс «Развитие интуиции» с INTUITION TRAINER" width="800" height="875" loading="lazy">` : ""; }); }
   /* book sale banner (shown until SALE.until) */
   { const sb=document.getElementById("sale-box"), on=Date.now()<Date.parse(SALE.until), x=SALE.t[lang]||SALE.t.en;
     const SI=(lang==="ru"||lang==="uk")?SALE.ru:SALE;
