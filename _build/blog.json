@@ -1,6 +1,11 @@
 {
  "posts": [
   {
+   "slug": "what-to-cook-with-what-you-have",
+   "slug_ru": "chto-prigotovit-iz-togo-chto-est",
+   "date": "2026-12-02"
+  },
+  {
    "slug": "sourdough-starter-at-home",
    "slug_ru": "zakvaska-dlya-hleba-doma",
    "date": "2026-12-01"

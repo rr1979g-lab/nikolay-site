@@ -11,7 +11,7 @@ Nikolay may add, remove or reorder lines at any time.
 - [x] (2026-11-29) how-to-make-a-hard-decision | kak-prinyat-trudnoe-reshenie | Как принять трудное решение: голова или сердце | links: head-heart, the-right-choice
 - [x] (2026-11-30) how-to-turn-a-photo-into-a-video | kak-sdelat-video-iz-foto | Как сделать видео из фото на телефоне с помощью ИИ | links: frame-ai
 - [x] (2026-12-01) sourdough-starter-at-home | zakvaska-dlya-hleba-doma | Закваска для хлеба дома: пошагово с первого дня | links: ferment-lab
-- [ ] what-to-cook-with-what-you-have | chto-prigotovit-iz-togo-chto-est | Что приготовить из того, что есть в холодильнике | links: fridge
+- [x] (2026-12-02) what-to-cook-with-what-you-have | chto-prigotovit-iz-togo-chto-est | Что приготовить из того, что есть в холодильнике | links: fridge
 - [ ] daily-affirmations-how-they-work | affirmacii-na-kazhdyj-den | Аффирмации на каждый день: как работают и как составить свои | links: affirmation, destiny-to-order
 - [ ] how-to-build-a-habit | kak-sformirovat-privychku | Как сформировать привычку и не бросить через неделю | links: perennial, life-compass
 - [ ] mindfulness-for-beginners | osoznannost-dlya-nachinayushchih | Осознанность для начинающих: 5 простых практик на каждый день | links: moment-now, breath-prana-moment
