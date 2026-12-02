@@ -206,6 +206,9 @@ body.route-book main > section:not(#bookpage), body.route-book main > .benefits{
 /* promo popup */
 #promo{max-width:min(440px,calc(100vw - 24px));border-radius:32px;overflow:hidden;background:transparent;box-shadow:0 40px 90px -30px rgba(8,16,48,.85)}
 .pm-two{display:grid;gap:10px;width:100%}.pm-two .pm-go{width:100%;justify-content:center}
+.pm-flabel{margin:0;font:800 17px var(--body);color:#12961F;text-transform:uppercase;letter-spacing:.03em}
+.pm-go2{display:flex;align-items:center;justify-content:center;gap:8px;padding:10px 14px;border-radius:999px;border:1.5px solid #C9D3EE;background:#fff;color:#1B2B6E;font:700 15px var(--body);text-decoration:none}
+.pm-go2 svg{width:18px;height:18px;color:#229ED9;flex:none}.pm-go2:hover{background:#F3F6FF}
 #promo::backdrop{background:rgba(10,18,48,.55);backdrop-filter:blur(3px);-webkit-backdrop-filter:blur(3px)}
 .pm{position:relative;display:grid;justify-items:center;text-align:center;gap:14px;padding:30px 22px 22px;background:radial-gradient(120% 60% at 50% 0%,#FFFDF6 0%,#FFF7E6 55%,#FDF1DA 100%);border-radius:32px}
 .pm-x{position:absolute;top:14px;right:14px;width:42px;height:42px;border-radius:50%;border:0;background:#EEE9DF;color:var(--navy);font:700 22px/1 var(--body);cursor:pointer;box-shadow:inset 0 1px 2px rgba(0,0,0,.08)}
@@ -279,6 +282,7 @@ body.route-book main > section:not(#bookpage), body.route-book main > .benefits{
  .pm-go,.pm.rich .pm-go{padding:13px 16px;font-size:16px}.pm-go svg{width:20px;height:20px}
  .pm-later,.pm.rich .pm-later{font-size:14px;padding:0 8px}
  .pm-lang{padding:7px 14px;font-size:14px}
+#promo .pm-lang{background:transparent;border:1.5px solid #E3D6B8;box-shadow:none;color:#6B5A36;font-weight:700;font-size:13px;padding:6px 12px}
  .pm.rich::after{height:70px;bottom:-34px}
 }
 @media (max-height:680px){
@@ -1626,9 +1630,9 @@ const PROMO_TXT={"en": ["Today's pick", "Download on Google Play", "Maybe later"
     } else if(item.type==="course"){ const c=COURSES[item.i], L=c[lang]||c.en, a=APPS[c.app];
       body=`<div class="pm-ic">${appIcon(a)}</div><p class="pm-n">${esc(t("program"))} · ${esc(t("with_app"))} ${esc(a.n)}</p>
         <h2 class="pm-h" id="pm-h">${esc(L[0])}</h2><p class="pm-d">${esc(L[1])}</p>
-        <div class="pm-free"><span class="ray l" aria-hidden="true"><i></i><i></i><i></i></span><span class="pill"><b>${esc(COURSE_FREE_TXT[lang]||COURSE_FREE_TXT.en)}</b></span><span class="ray r" aria-hidden="true"><i></i><i></i><i></i></span></div>
-        <div id="pm-go" class="pm-two"><a class="btn gold pm-go" href="${c.url}" target="_blank" rel="noopener"><span>${esc(t("join_course"))}</span><svg class="chev" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
-        <a class="btn pm-go pm-go2" href="${a.url}" target="_blank" rel="noopener">${PLAY}<span>${esc(a.n)} — ${esc(PT("dl"))}</span></a></div>`;
+        <p class="pm-flabel">✓ ${esc(COURSE_FREE_TXT[lang]||COURSE_FREE_TXT.en)}</p>
+        <div id="pm-go" class="pm-two"><a class="btn gold pm-go" href="${a.url}" target="_blank" rel="noopener">${PLAY}<span>${esc(a.n)} — ${esc(PT("dl"))}</span><svg class="chev" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+        <a class="pm-go2" href="${c.url}" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M21.4 4.6 2.9 11.7c-1.2.5-1.2 1.2-.2 1.5l4.7 1.5 1.8 5.6c.2.6.1.9.8.9.5 0 .7-.2 1-.5l2.3-2.2 4.8 3.5c.9.5 1.5.2 1.7-.8l3.1-14.7c.3-1.3-.5-1.9-1.5-1.4zM9 14.3l9.1-5.7c.4-.3.8-.1.5.2l-7.8 7-.3 3.2L9 14.3z"/></svg><span>${esc(t("join_course"))}</span></a></div>`;
     } else { const b=BOOKS[item.i], L=b[lang]||b.en, x=(BOOK_TXT[lang]||BOOK_TXT.en)[item.i]||{};
       body=`<img class="pm-cv" src="${cov(b)}" alt=""><p class="pm-n">${esc(L.t||b.en.t)}</p>
         <h2 class="pm-h" id="pm-h">${esc(x.head||"")}</h2><p class="pm-d">${esc(x.desc||"")}</p>
