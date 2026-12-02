@@ -190,6 +190,7 @@ body.route-book main > section:not(#bookpage), body.route-book main > .benefits{
 .buy-stack .btn{justify-content:center;width:max-content;min-width:220px;max-width:100%}
 /* promo popup */
 #promo{max-width:min(440px,calc(100vw - 24px));border-radius:32px;overflow:hidden;background:transparent;box-shadow:0 40px 90px -30px rgba(8,16,48,.85)}
+.pm-two{display:grid;gap:10px;width:100%}.pm-two .pm-go{width:100%;justify-content:center}
 #promo::backdrop{background:rgba(10,18,48,.55);backdrop-filter:blur(3px);-webkit-backdrop-filter:blur(3px)}
 .pm{position:relative;display:grid;justify-items:center;text-align:center;gap:14px;padding:30px 22px 22px;background:radial-gradient(120% 60% at 50% 0%,#FFFDF6 0%,#FFF7E6 55%,#FDF1DA 100%);border-radius:32px}
 .pm-x{position:absolute;top:14px;right:14px;width:42px;height:42px;border-radius:50%;border:0;background:#EEE9DF;color:var(--navy);font:700 22px/1 var(--body);cursor:pointer;box-shadow:inset 0 1px 2px rgba(0,0,0,.08)}
