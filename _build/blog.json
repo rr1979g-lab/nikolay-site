@@ -1,6 +1,11 @@
 {
  "posts": [
   {
+   "slug": "daily-affirmations-how-they-work",
+   "slug_ru": "affirmacii-na-kazhdyj-den",
+   "date": "2026-12-03"
+  },
+  {
    "slug": "what-to-cook-with-what-you-have",
    "slug_ru": "chto-prigotovit-iz-togo-chto-est",
    "date": "2026-12-02"
