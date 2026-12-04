@@ -1,6 +1,11 @@
 {
  "posts": [
   {
+   "slug": "how-to-build-a-habit",
+   "slug_ru": "kak-sformirovat-privychku",
+   "date": "2026-12-04"
+  },
+  {
    "slug": "daily-affirmations-how-they-work",
    "slug_ru": "affirmacii-na-kazhdyj-den",
    "date": "2026-12-03"
