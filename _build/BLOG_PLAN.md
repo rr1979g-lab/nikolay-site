@@ -14,7 +14,7 @@ Nikolay may add, remove or reorder lines at any time.
 - [x] (2026-12-02) what-to-cook-with-what-you-have | chto-prigotovit-iz-togo-chto-est | Что приготовить из того, что есть в холодильнике | links: fridge
 - [x] (2026-12-03) daily-affirmations-how-they-work | affirmacii-na-kazhdyj-den | Аффирмации на каждый день: как работают и как составить свои | links: affirmation, destiny-to-order
 - [x] (2026-12-04) how-to-build-a-habit | kak-sformirovat-privychku | Как сформировать привычку и не бросить через неделю | links: perennial, life-compass
-- [ ] mindfulness-for-beginners | osoznannost-dlya-nachinayushchih | Осознанность для начинающих: 5 простых практик на каждый день | links: moment-now, breath-prana-moment
+- [x] (2026-12-05) mindfulness-for-beginners | osoznannost-dlya-nachinayushchih | Осознанность для начинающих: 5 простых практик на каждый день | links: moment-now, breath-prana-moment
 - [ ] how-to-calm-down-quickly | kak-bystro-uspokoitsya | Как быстро успокоиться: 7 способов за 5 минут | links: breath-prana-moment, moment-now
 - [ ] screen-time-for-kids-by-age | skolko-vremeni-rebenku-v-telefone | Сколько времени ребёнку можно проводить в телефоне | links: parent-lock
 - [ ] how-to-trust-your-intuition | kak-doveryat-intuicii | Как отличить интуицию от страха | links: intuition-trainer, the-intuition-code

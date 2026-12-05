@@ -1,6 +1,11 @@
 {
  "posts": [
   {
+   "slug": "mindfulness-for-beginners",
+   "slug_ru": "osoznannost-dlya-nachinayushchih",
+   "date": "2026-12-05"
+  },
+  {
    "slug": "how-to-build-a-habit",
    "slug_ru": "kak-sformirovat-privychku",
    "date": "2026-12-04"
