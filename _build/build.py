@@ -433,7 +433,7 @@ def footer(lang):
 <a class="brand" href="/{lang}/">{LOGO}<span><b>Nikolay Shcherbakov</b><span>{esc(META["brand_sub"].get(lang, META["brand_sub"]["en"]))}</span></span></a>
 <nav aria-label="Footer"><a href="/{lang}/#apps">{esc(U(lang, 'nav_apps'))}</a><a href="/{lang}/#books">{esc(U(lang, 'nav_books'))}</a><a href="/{lang}/blog/">{esc(U(lang, 'nav_blog'))}</a><a href="https://t.me/nikolay_intuition" rel="noopener">Telegram</a></nav>
 <nav class="social" aria-label="Social">""" + "".join(f'<a href="{u}" target="_blank" rel="noopener me">{esc(n)}</a>' for n, u in SOCIAL) + f"""</nav>
-<nav class="legal" aria-label="Legal"><a href="{legal_url(lang, 'privacy')}">{esc(SEO2["privacy"][lang])}</a><a href="{legal_url(lang, 'terms')}">{esc(SEO2["terms"][lang])}</a></nav>
+<nav class="legal" aria-label="Legal">{"".join(f'<a href="{legal_url(lang, k)}">{esc(SEO2[k][lang])}</a>' for k in ("terms", "privacy", "safety", "help"))}</nav>
 <p class="copy">{esc(META["copy"].get(lang, META["copy"]["en"]))}</p>
 </div></footer>
 <script src="{PAGE_JS_FILE}" defer></script>
@@ -700,8 +700,8 @@ def build_home(blog_langs):
             body = must_replace(body, '<a href="#contact" data-t="nav_contact"></a>', f'<a href="#contact" data-t="nav_contact"></a><a href="/{lang}/blog/">{esc(U(lang, "nav_blog"))}</a>')
         body = body.replace('<img src="/img/', '<img loading="lazy" decoding="async" src="/img/')
         # app and book pages are linked from the cards themselves; the footer keeps short section links only
-        body = must_replace(body, '<button type="button" id="btn-privacy" data-t="privacy"></button>', f'<a id="btn-privacy" href="{legal_url(lang, "privacy")}" data-t="privacy"></a>')
-        body = must_replace(body, '<button type="button" id="btn-terms" data-t="terms"></button>', f'<a id="btn-terms" href="{legal_url(lang, "terms")}" data-t="terms"></a>')
+        body = must_replace(body, '<button type="button" id="btn-privacy" data-t="privacy"></button>', f'<a id="btn-privacy" href="{legal_url(lang, "privacy")}">{esc(SEO2["privacy"][lang])}</a>')
+        body = must_replace(body, '<button type="button" id="btn-terms" data-t="terms"></button>', "".join(f'<a href="{legal_url(lang, k)}">{esc(SEO2[k][lang])}</a>' for k in ("terms", "safety", "help")))
         hero = META.get("hero_img", "")
         extra = f'<link rel="preload" as="image" href="{hero}" fetchpriority="high">' if hero else ""
         lds = [person_ld(lang), {"@context": "https://schema.org", "@type": "WebSite", "name": "Nikolay Shcherbakov", "url": SITE + path, "inLanguage": HREFLANG.get(lang, lang)}]
@@ -719,7 +719,7 @@ def legal_p(text):
 
 
 def build_legal():
-    for kind in ("privacy", "terms"):
+    for kind in ("terms", "privacy", "safety", "help"):
         alts = {l: f"/{l}/{kind}/" for l in LEGAL_LANGS}
         for lang in LEGAL_LANGS:
             d = LEGAL[lang][kind]; path = alts[lang]

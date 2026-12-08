@@ -1,62 +1,394 @@
 {
-"en": {
- "privacy": {
-  "title": "Privacy Policy — nikolayshcherbakov.com",
-  "description": "How nikolayshcherbakov.com handles data: cookieless visit statistics, the contact form, the newsletter and where to find the privacy policy of each app.",
-  "h1": "Privacy Policy",
-  "updated": "Last updated: 29 November 2026",
-  "sections": [
-   {"h2": "Who runs this site", "p": ["This website is run by Nikolay Shcherbakov, author and Android app developer. If you have any question about your data, write through the contact form on the home page or on Telegram: [t.me/nikolayintuition](https://t.me/nikolayintuition)."]},
-   {"h2": "What happens when you visit", "p": ["The site is a set of static pages hosted on GitHub Pages. Like any web server, the host may keep technical logs (IP address, browser, time of the request) for security and operation.", "Visit statistics are counted with GoatCounter, a privacy-friendly service that does not use cookies and does not track you across sites. It shows only totals such as page views and which button was clicked.", "Fonts are loaded from Google Fonts, so your browser connects to Google servers to download them.", "Your choice of language is remembered in your own browser (local storage). It never leaves your device."]},
-   {"h2": "Contact form", "p": ["When you send a message, your name, email address and message are passed through the Web3Forms service and delivered to my email so that I can reply. I use them only to answer you and do not share them with anyone."]},
-   {"h2": "Newsletter", "p": ["If you subscribe, your email address is stored with the MailerLite newsletter service and used only to send you updates about new books, apps and practices. Every email has an unsubscribe link, and you can ask me to delete your address at any time."]},
-   {"h2": "Apps", "p": ["Each Android app has its own privacy policy, which describes what that app stores and why. You will find the link to it on the app's page in Google Play, in the “Privacy policy” section."]},
-   {"h2": "Links to other sites", "p": ["The site links to Google Play, Litres, Amazon, Telegram, YouTube and other services. Their own privacy rules apply when you open them."]},
-   {"h2": "Your rights", "p": ["You can ask what data I have about you, ask to correct it or delete it. Write through the contact form or on Telegram, and I will answer."]}
-  ]
+ "en": {
+  "privacy": {
+   "title": "Privacy — nikolayshcherbakov.com",
+   "description": "How nikolayshcherbakov.com handles data: cookieless visit statistics, the contact form, the newsletter and where to find the privacy policy of each app.",
+   "h1": "Privacy",
+   "updated": "Last updated: 29 November 2026",
+   "sections": [
+    {
+     "h2": "Who runs this site",
+     "p": [
+      "This website is run by Nikolay Shcherbakov, author and Android app developer. If you have any question about your data, write through the contact form on the home page or on Telegram: [t.me/nikolayintuition](https://t.me/nikolayintuition)."
+     ]
+    },
+    {
+     "h2": "What happens when you visit",
+     "p": [
+      "The site is a set of static pages hosted on GitHub Pages. Like any web server, the host may keep technical logs (IP address, browser, time of the request) for security and operation.",
+      "Visit statistics are counted with GoatCounter, a privacy-friendly service that does not use cookies and does not track you across sites. It shows only totals such as page views and which button was clicked.",
+      "Fonts are loaded from Google Fonts, so your browser connects to Google servers to download them.",
+      "Your choice of language is remembered in your own browser (local storage). It never leaves your device."
+     ]
+    },
+    {
+     "h2": "Contact form",
+     "p": [
+      "When you send a message, your name, email address and message are passed through the Web3Forms service and delivered to my email so that I can reply. I use them only to answer you and do not share them with anyone."
+     ]
+    },
+    {
+     "h2": "Newsletter",
+     "p": [
+      "If you subscribe, your email address is stored with the MailerLite newsletter service and used only to send you updates about new books, apps and practices. Every email has an unsubscribe link, and you can ask me to delete your address at any time."
+     ]
+    },
+    {
+     "h2": "Apps",
+     "p": [
+      "Each Android app has its own privacy policy, which describes what that app stores and why. You will find the link to it on the app's page in Google Play, in the “Privacy policy” section."
+     ]
+    },
+    {
+     "h2": "Links to other sites",
+     "p": [
+      "The site links to Google Play, Litres, Amazon, Telegram, YouTube and other services. Their own privacy rules apply when you open them."
+     ]
+    },
+    {
+     "h2": "Your rights",
+     "p": [
+      "You can ask what data I have about you, ask to correct it or delete it. Write through the contact form or on Telegram, and I will answer."
+     ]
+    }
+   ]
+  },
+  "terms": {
+   "title": "Rules — nikolayshcherbakov.com",
+   "description": "Terms of use of nikolayshcherbakov.com: information on the site is for self-development, it is not medical advice; purchases happen in Google Play, Litres and Amazon.",
+   "h1": "Rules",
+   "updated": "Last updated: 29 November 2026",
+   "sections": [
+    {
+     "h2": "About the content",
+     "p": [
+      "The site describes the books, apps, practices and courses of Nikolay Shcherbakov. The texts share personal experience and practical self-development exercises."
+     ]
+    },
+    {
+     "h2": "Not medical advice",
+     "p": [
+      "Nothing on this site is medical, psychological or nutritional advice and it does not replace a doctor. If you have health problems, talk to a specialist before changing your diet, training or breathing practice. Stop any exercise that makes you feel unwell."
+     ]
+    },
+    {
+     "h2": "Purchases and downloads",
+     "p": [
+      "Apps are downloaded from Google Play and books are bought on Litres or Amazon. Prices, payments, refunds and subscriptions are handled by those stores under their own terms."
+     ]
+    },
+    {
+     "h2": "Copyright",
+     "p": [
+      "The texts, book covers, app icons and screenshots on this site belong to Nikolay Shcherbakov. You are welcome to share links to the pages; please do not copy the content without permission."
+     ]
+    },
+    {
+     "h2": "Changes",
+     "p": [
+      "These terms may be updated. The date at the top of the page shows the latest version. Questions: the contact form on the home page or Telegram [t.me/nikolayintuition](https://t.me/nikolayintuition)."
+     ]
+    }
+   ]
+  },
+  "safety": {
+   "title": "Safety — nikolayshcherbakov.com",
+   "description": "Safe use of Nikolay Shcherbakov's apps, books and practices: health notes, children, official links and how to avoid scams.",
+   "h1": "Safety",
+   "updated": "Last updated: 8 December 2026",
+   "sections": [
+    {
+     "h2": "Practices and your health",
+     "p": [
+      "The breathing exercises, meditations and other practices on this site, in the books and in the apps are for self-development. They are not treatment and do not replace a doctor or a psychologist.",
+      "If you have heart or lung disease, high or low blood pressure, are pregnant, or feel unwell during an exercise — stop and talk to a specialist. Do not hold your breath while driving or in water.",
+      "The book “Minus 25 kg” describes the author's personal experience, not a diet plan. Talk to a doctor before changing what you eat."
+     ]
+    },
+    {
+     "h2": "If you feel very bad",
+     "p": [
+      "If you are in crisis or think about harming yourself, do not stay alone with it: call your local emergency number or a crisis hotline, or talk to someone you trust. The apps and books cannot help in an emergency."
+     ]
+    },
+    {
+     "h2": "Children",
+     "p": [
+      "The apps are made for adults, except PARENT LOCK, which parents install to limit a child's screen time. FERMENT LAB is only for adults."
+     ]
+    },
+    {
+     "h2": "Official links only",
+     "p": [
+      "Download the apps only from Google Play. Buy the books only on Litres, Amazon or Books2Read (Smashwords) through the links on this site.",
+      "I never ask for your password, card details or a code from a message, and I never ask you to pay by bank transfer or gift cards. If someone does this in my name, it is a scam — do not pay and write to me."
+     ]
+    },
+    {
+     "h2": "Your data",
+     "p": [
+      "The site does not use advertising trackers. What happens with the contact form and the newsletter is described on the Privacy page."
+     ]
+    },
+    {
+     "h2": "Report a problem",
+     "p": [
+      "Found a fake account, a suspicious message in my name or a security problem on the site? Write through the contact form on the home page or on Telegram: [t.me/nikolayintuition](https://t.me/nikolayintuition)."
+     ]
+    }
+   ]
+  },
+  "help": {
+   "title": "Help — nikolayshcherbakov.com",
+   "description": "Answers to common questions: how to download the apps, buy the books, join the free course, change the language and contact the author.",
+   "h1": "Help",
+   "updated": "Last updated: 8 December 2026",
+   "sections": [
+    {
+     "h2": "How do I download an app?",
+     "p": [
+      "Open the app's card and tap «Google Play». The apps are for Android. Apps marked «Coming soon to Google Play» are in testing and will appear in the store later."
+     ]
+    },
+    {
+     "h2": "Are the apps free?",
+     "p": [
+      "MOMENT NOW and BREATH PRANA MOMENT are free. For the other apps, see the app's page in Google Play: some features may be paid there."
+     ]
+    },
+    {
+     "h2": "Where can I buy the books?",
+     "p": [
+      "Russian editions are on Litres, English e-books are on Amazon and Books2Read (Smashwords). Each book card shows which edition it is and where to buy it. On Litres you can read a free fragment first."
+     ]
+    },
+    {
+     "h2": "How do I join the free course?",
+     "p": [
+      "Open the «Courses» section and tap «Join on Telegram» on the «Developing Intuition» course. You need the Telegram app."
+     ]
+    },
+    {
+     "h2": "How do I change the site language?",
+     "p": [
+      "Use the language button at the top right. The site is available in 20 languages."
+     ]
+    },
+    {
+     "h2": "How do I unsubscribe from the newsletter?",
+     "p": [
+      "Use the «Unsubscribe» link at the bottom of any newsletter email."
+     ]
+    },
+    {
+     "h2": "A problem with an app or a purchase",
+     "p": [
+      "Payments and refunds for apps are handled by Google Play, for books — by Litres, Amazon or Smashwords. Write to their support about a payment. For a bug in an app, write to me and describe your phone model and what happened."
+     ]
+    },
+    {
+     "h2": "Still need help?",
+     "p": [
+      "Write through the contact form on the home page or on Telegram: [t.me/nikolayintuition](https://t.me/nikolayintuition)."
+     ]
+    }
+   ]
+  }
  },
- "terms": {
-  "title": "Terms of Use — nikolayshcherbakov.com",
-  "description": "Terms of use of nikolayshcherbakov.com: information on the site is for self-development, it is not medical advice; purchases happen in Google Play, Litres and Amazon.",
-  "h1": "Terms of Use",
-  "updated": "Last updated: 29 November 2026",
-  "sections": [
-   {"h2": "About the content", "p": ["The site describes the books, apps, practices and courses of Nikolay Shcherbakov. The texts share personal experience and practical self-development exercises."]},
-   {"h2": "Not medical advice", "p": ["Nothing on this site is medical, psychological or nutritional advice and it does not replace a doctor. If you have health problems, talk to a specialist before changing your diet, training or breathing practice. Stop any exercise that makes you feel unwell."]},
-   {"h2": "Purchases and downloads", "p": ["Apps are downloaded from Google Play and books are bought on Litres or Amazon. Prices, payments, refunds and subscriptions are handled by those stores under their own terms."]},
-   {"h2": "Copyright", "p": ["The texts, book covers, app icons and screenshots on this site belong to Nikolay Shcherbakov. You are welcome to share links to the pages; please do not copy the content without permission."]},
-   {"h2": "Changes", "p": ["These terms may be updated. The date at the top of the page shows the latest version. Questions: the contact form on the home page or Telegram [t.me/nikolayintuition](https://t.me/nikolayintuition)."]}
-  ]
+ "ru": {
+  "privacy": {
+   "title": "Конфиденциальность — nikolayshcherbakov.com",
+   "description": "Как сайт nikolayshcherbakov.com обращается с данными: статистика посещений без cookie, форма обратной связи, рассылка и политики приложений.",
+   "h1": "Конфиденциальность",
+   "updated": "Обновлено: 29 ноября 2026",
+   "sections": [
+    {
+     "h2": "Кто ведёт сайт",
+     "p": [
+      "Сайт ведёт Николай Щербаков — автор книг и разработчик Android-приложений. По любым вопросам о ваших данных пишите через форму на главной странице или в Telegram: [t.me/nikolayintuition](https://t.me/nikolayintuition)."
+     ]
+    },
+    {
+     "h2": "Что происходит при посещении",
+     "p": [
+      "Сайт состоит из статических страниц и размещён на GitHub Pages. Как и любой веб-сервер, хостинг может вести технические журналы (IP-адрес, браузер, время запроса) для безопасности и работы.",
+      "Статистику посещений считает сервис GoatCounter. Он не использует cookie и не отслеживает вас на других сайтах — показывает только общие цифры: просмотры страниц и нажатия кнопок.",
+      "Шрифты загружаются из Google Fonts, поэтому браузер обращается к серверам Google, чтобы их скачать.",
+      "Выбранный язык запоминается в вашем браузере (local storage) и никуда не передаётся."
+     ]
+    },
+    {
+     "h2": "Форма обратной связи",
+     "p": [
+      "Когда вы отправляете сообщение, имя, адрес электронной почты и текст передаются через сервис Web3Forms и приходят мне на почту, чтобы я мог ответить. Я использую их только для ответа и никому не передаю."
+     ]
+    },
+    {
+     "h2": "Рассылка",
+     "p": [
+      "Если вы подписываетесь, адрес почты хранится в сервисе рассылок MailerLite и используется только для писем о новых книгах, приложениях и практиках. В каждом письме есть ссылка для отписки, а удалить адрес можно в любой момент по запросу."
+     ]
+    },
+    {
+     "h2": "Приложения",
+     "p": [
+      "У каждого Android-приложения своя политика конфиденциальности: в ней описано, какие данные оно хранит и зачем. Ссылка на неё есть на странице приложения в Google Play, в разделе «Политика конфиденциальности»."
+     ]
+    },
+    {
+     "h2": "Ссылки на другие сайты",
+     "p": [
+      "Сайт ссылается на Google Play, Литрес, Amazon, Telegram, YouTube и другие сервисы. Когда вы их открываете, действуют их собственные правила."
+     ]
+    },
+    {
+     "h2": "Ваши права",
+     "p": [
+      "Вы можете узнать, какие данные о вас у меня есть, попросить исправить или удалить их. Напишите через форму на сайте или в Telegram — я отвечу."
+     ]
+    }
+   ]
+  },
+  "terms": {
+   "title": "Правила — nikolayshcherbakov.com",
+   "description": "Условия использования сайта nikolayshcherbakov.com: материалы для саморазвития, не медицинские рекомендации; покупки — в Google Play, на Литрес и Amazon.",
+   "h1": "Правила",
+   "updated": "Обновлено: 29 ноября 2026",
+   "sections": [
+    {
+     "h2": "О материалах",
+     "p": [
+      "На сайте описаны книги, приложения, практики и курсы Николая Щербакова. Тексты основаны на личном опыте и предлагают практические упражнения для саморазвития."
+     ]
+    },
+    {
+     "h2": "Не медицинская рекомендация",
+     "p": [
+      "Материалы сайта не являются медицинской, психологической или диетологической консультацией и не заменяют врача. Если у вас есть проблемы со здоровьем, посоветуйтесь со специалистом, прежде чем менять питание, нагрузки или дыхательные практики. Прекращайте любое упражнение, если почувствовали себя плохо."
+     ]
+    },
+    {
+     "h2": "Покупки и скачивание",
+     "p": [
+      "Приложения скачиваются в Google Play, книги покупаются на Литрес или Amazon. Цены, оплату, возвраты и подписки обслуживают эти магазины по своим правилам."
+     ]
+    },
+    {
+     "h2": "Авторские права",
+     "p": [
+      "Тексты, обложки книг, иконки и скриншоты приложений на сайте принадлежат Николаю Щербакову. Делиться ссылками на страницы можно и нужно; копировать материалы без разрешения — нельзя."
+     ]
+    },
+    {
+     "h2": "Изменения",
+     "p": [
+      "Условия могут обновляться, актуальная дата — вверху страницы. Вопросы — через форму на главной странице или в Telegram [t.me/nikolayintuition](https://t.me/nikolayintuition)."
+     ]
+    }
+   ]
+  },
+  "safety": {
+   "title": "Безопасность — nikolayshcherbakov.com",
+   "description": "Безопасное использование приложений, книг и практик Николая Щербакова: здоровье, дети, официальные ссылки и как не попасться мошенникам.",
+   "h1": "Безопасность",
+   "updated": "Обновлено: 8 декабря 2026",
+   "sections": [
+    {
+     "h2": "Практики и здоровье",
+     "p": [
+      "Дыхательные упражнения, медитации и другие практики на сайте, в книгах и приложениях — для саморазвития. Это не лечение, они не заменяют врача или психолога.",
+      "Если у вас болезни сердца или лёгких, высокое или низкое давление, беременность или во время упражнения стало плохо — остановитесь и посоветуйтесь со специалистом. Не задерживайте дыхание за рулём и в воде.",
+      "Книга «Минус 25 кг» — личный опыт автора, а не план питания. Перед изменением рациона посоветуйтесь с врачом."
+     ]
+    },
+    {
+     "h2": "Если вам очень плохо",
+     "p": [
+      "Если вы в кризисе или думаете причинить себе вред, не оставайтесь с этим один на один: позвоните в экстренную службу или на телефон доверия, поговорите с близким человеком. Приложения и книги не помогут в экстренной ситуации."
+     ]
+    },
+    {
+     "h2": "Дети",
+     "p": [
+      "Приложения рассчитаны на взрослых, кроме PARENT LOCK — его устанавливают родители, чтобы ограничить экранное время ребёнка. FERMENT LAB — только для взрослых."
+     ]
+    },
+    {
+     "h2": "Только официальные ссылки",
+     "p": [
+      "Скачивайте приложения только в Google Play. Покупайте книги только на Литрес, Amazon или Books2Read (Smashwords) по ссылкам с этого сайта.",
+      "Я никогда не спрашиваю пароль, данные карты или код из сообщения и не прошу перевести деньги на карту или купить подарочные карты. Если кто-то делает это от моего имени — это мошенники: не платите и напишите мне."
+     ]
+    },
+    {
+     "h2": "Ваши данные",
+     "p": [
+      "На сайте нет рекламных трекеров. Что происходит с формой обратной связи и рассылкой, описано на странице «Конфиденциальность»."
+     ]
+    },
+    {
+     "h2": "Сообщить о проблеме",
+     "p": [
+      "Нашли поддельный аккаунт, подозрительное сообщение от моего имени или проблему безопасности на сайте? Напишите через форму на главной странице или в Telegram: [t.me/nikolayintuition](https://t.me/nikolayintuition)."
+     ]
+    }
+   ]
+  },
+  "help": {
+   "title": "Помощь — nikolayshcherbakov.com",
+   "description": "Ответы на частые вопросы: как скачать приложения, купить книги, попасть на бесплатный курс, сменить язык сайта и связаться с автором.",
+   "h1": "Помощь",
+   "updated": "Обновлено: 8 декабря 2026",
+   "sections": [
+    {
+     "h2": "Как скачать приложение?",
+     "p": [
+      "Откройте карточку приложения и нажмите «Google Play». Приложения работают на Android. Приложения с пометкой «Скоро в Google Play» сейчас на тестировании и появятся в магазине позже."
+     ]
+    },
+    {
+     "h2": "Приложения бесплатные?",
+     "p": [
+      "MOMENT NOW и BREATH PRANA MOMENT — бесплатные. Про остальные смотрите страницу приложения в Google Play: часть функций там может быть платной."
+     ]
+    },
+    {
+     "h2": "Где купить книги?",
+     "p": [
+      "Русские издания — на Литрес, электронные книги на английском — на Amazon и Books2Read (Smashwords). На карточке каждой книги указано, какое это издание и где его купить. На Литрес можно сначала прочитать бесплатный фрагмент."
+     ]
+    },
+    {
+     "h2": "Как попасть на бесплатный курс?",
+     "p": [
+      "Откройте раздел «Курсы» и нажмите «Присоединиться в Telegram» у курса «Развитие интуиции». Нужно приложение Telegram."
+     ]
+    },
+    {
+     "h2": "Как сменить язык сайта?",
+     "p": [
+      "Кнопка языка справа вверху. Сайт доступен на 20 языках."
+     ]
+    },
+    {
+     "h2": "Как отписаться от рассылки?",
+     "p": [
+      "Нажмите ссылку «Отписаться» внизу любого письма рассылки."
+     ]
+    },
+    {
+     "h2": "Проблема с приложением или покупкой",
+     "p": [
+      "Оплату и возврат за приложения обслуживает Google Play, за книги — Литрес, Amazon или Smashwords: по вопросам оплаты пишите в их поддержку. Если приложение работает с ошибкой, напишите мне — укажите модель телефона и что произошло."
+     ]
+    },
+    {
+     "h2": "Не нашли ответ?",
+     "p": [
+      "Напишите через форму на главной странице или в Telegram: [t.me/nikolayintuition](https://t.me/nikolayintuition)."
+     ]
+    }
+   ]
+  }
  }
-},
-"ru": {
- "privacy": {
-  "title": "Политика конфиденциальности — nikolayshcherbakov.com",
-  "description": "Как сайт nikolayshcherbakov.com обращается с данными: статистика посещений без cookie, форма обратной связи, рассылка и политики приложений.",
-  "h1": "Политика конфиденциальности",
-  "updated": "Обновлено: 29 ноября 2026",
-  "sections": [
-   {"h2": "Кто ведёт сайт", "p": ["Сайт ведёт Николай Щербаков — автор книг и разработчик Android-приложений. По любым вопросам о ваших данных пишите через форму на главной странице или в Telegram: [t.me/nikolayintuition](https://t.me/nikolayintuition)."]},
-   {"h2": "Что происходит при посещении", "p": ["Сайт состоит из статических страниц и размещён на GitHub Pages. Как и любой веб-сервер, хостинг может вести технические журналы (IP-адрес, браузер, время запроса) для безопасности и работы.", "Статистику посещений считает сервис GoatCounter. Он не использует cookie и не отслеживает вас на других сайтах — показывает только общие цифры: просмотры страниц и нажатия кнопок.", "Шрифты загружаются из Google Fonts, поэтому браузер обращается к серверам Google, чтобы их скачать.", "Выбранный язык запоминается в вашем браузере (local storage) и никуда не передаётся."]},
-   {"h2": "Форма обратной связи", "p": ["Когда вы отправляете сообщение, имя, адрес электронной почты и текст передаются через сервис Web3Forms и приходят мне на почту, чтобы я мог ответить. Я использую их только для ответа и никому не передаю."]},
-   {"h2": "Рассылка", "p": ["Если вы подписываетесь, адрес почты хранится в сервисе рассылок MailerLite и используется только для писем о новых книгах, приложениях и практиках. В каждом письме есть ссылка для отписки, а удалить адрес можно в любой момент по запросу."]},
-   {"h2": "Приложения", "p": ["У каждого Android-приложения своя политика конфиденциальности: в ней описано, какие данные оно хранит и зачем. Ссылка на неё есть на странице приложения в Google Play, в разделе «Политика конфиденциальности»."]},
-   {"h2": "Ссылки на другие сайты", "p": ["Сайт ссылается на Google Play, Литрес, Amazon, Telegram, YouTube и другие сервисы. Когда вы их открываете, действуют их собственные правила."]},
-   {"h2": "Ваши права", "p": ["Вы можете узнать, какие данные о вас у меня есть, попросить исправить или удалить их. Напишите через форму на сайте или в Telegram — я отвечу."]}
-  ]
- },
- "terms": {
-  "title": "Условия использования — nikolayshcherbakov.com",
-  "description": "Условия использования сайта nikolayshcherbakov.com: материалы для саморазвития, не медицинские рекомендации; покупки — в Google Play, на Литрес и Amazon.",
-  "h1": "Условия использования",
-  "updated": "Обновлено: 29 ноября 2026",
-  "sections": [
-   {"h2": "О материалах", "p": ["На сайте описаны книги, приложения, практики и курсы Николая Щербакова. Тексты основаны на личном опыте и предлагают практические упражнения для саморазвития."]},
-   {"h2": "Не медицинская рекомендация", "p": ["Материалы сайта не являются медицинской, психологической или диетологической консультацией и не заменяют врача. Если у вас есть проблемы со здоровьем, посоветуйтесь со специалистом, прежде чем менять питание, нагрузки или дыхательные практики. Прекращайте любое упражнение, если почувствовали себя плохо."]},
-   {"h2": "Покупки и скачивание", "p": ["Приложения скачиваются в Google Play, книги покупаются на Литрес или Amazon. Цены, оплату, возвраты и подписки обслуживают эти магазины по своим правилам."]},
-   {"h2": "Авторские права", "p": ["Тексты, обложки книг, иконки и скриншоты приложений на сайте принадлежат Николаю Щербакову. Делиться ссылками на страницы можно и нужно; копировать материалы без разрешения — нельзя."]},
-   {"h2": "Изменения", "p": ["Условия могут обновляться, актуальная дата — вверху страницы. Вопросы — через форму на главной странице или в Telegram [t.me/nikolayintuition](https://t.me/nikolayintuition)."]}
-  ]
- }
-}
 }
