@@ -1,6 +1,11 @@
 {
  "posts": [
   {
+   "slug": "how-to-quit-smoking",
+   "slug_ru": "kak-brosit-kurit",
+   "date": "2026-12-09"
+  },
+  {
    "slug": "how-to-trust-your-intuition",
    "slug_ru": "kak-doveryat-intuicii",
    "date": "2026-12-08"
