@@ -671,6 +671,23 @@ dialog::backdrop{background:rgba(20,30,70,.45)}
 
 /* "Contacts" link lands on the contact form, not on the Telegram panel above it */
 #contact{scroll-margin-top:96px}
+/* "My websites": NewsDot and MyLoveDay cards (home section and blog articles) */
+.sites{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px}
+.site{display:grid;grid-template-columns:64px minmax(0,1fr);gap:18px;align-items:start;background:var(--card);border:1px solid var(--line);border-radius:24px;padding:24px;box-shadow:var(--shadow)}
+.site .mk{width:64px;height:64px;border-radius:18px;display:grid;place-items:center;font:800 26px var(--display);color:#fff}
+.site.s-nd .mk{background:linear-gradient(140deg,#2C5BD8,#1B2B6E)}
+.site.s-ml .mk{background:linear-gradient(140deg,#F2617A,#B4235B)}
+.site .mk svg{width:32px;height:32px;fill:#fff}
+.site h3{margin:0;font:800 21px var(--body);color:var(--navy);display:flex;flex-wrap:wrap;align-items:center;gap:8px}
+.site .dom{margin:2px 0 8px;color:var(--muted);font-size:14px}
+.site p{margin:0 0 14px;min-width:0}
+.site .age{font:800 12px var(--body);color:#B4235B;border:1.5px solid #B4235B;border-radius:999px;padding:1px 8px;letter-spacing:.02em}
+.site .go{display:inline-flex;align-items:center;gap:8px;font-weight:800;color:var(--navy);text-decoration:none;border:2px solid var(--line);border-radius:999px;padding:8px 16px}
+.site .go:hover{border-color:var(--gold2)}
+.sites-art{margin:34px 0}
+.sites-art h2{font-size:clamp(22px,3vw,28px);margin-bottom:14px}
+[dir=rtl] .site .go span{display:inline-block;transform:scaleX(-1)}[dir=rtl] .site .dom{text-align:right}
+@media (max-width:760px){.sites{grid-template-columns:1fr}.site{padding:20px}}
 
 /* home: link to app page */
 .appc-a{display:flex;flex-wrap:wrap;align-items:center;gap:8px 14px}.more-app{font-size:14px}

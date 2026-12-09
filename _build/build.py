@@ -408,13 +408,15 @@ HOME_UI = _home_ui()
 
 
 def NAV_TXT(lang, k):
+    if k == "nav_sites":
+        return ST(lang, "nav")
     return HOME_UI.get(lang, {}).get(k) or HOME_UI.get("en", {}).get(k) or U(lang, k)
 
 
 def header(lang, alts, cur):
     # same menu as the home page: Home, Apps, Books, Courses, About me, Blog
     nav = [("nav_home", f"/{lang}/"), ("nav_apps", f"/{lang}/#apps"), ("nav_books", f"/{lang}/#books"),
-           ("nav_courses", f"/{lang}/#courses"), ("nav_me", f"/{lang}/#about"), ("nav_blog", f"/{lang}/blog/")]
+           ("nav_courses", f"/{lang}/#courses"), ("nav_me", f"/{lang}/#about"), ("nav_sites", f"/{lang}/#sites"), ("nav_blog", f"/{lang}/blog/")]
     navh = "".join(f'<a href="{u}"{" class=on" if k == cur else ""}>{esc(NAV_TXT(lang, k))}</a>' for k, u in nav)
     items = "".join(f'<a href="{p}" hreflang="{HREFLANG.get(l, l)}" lang="{l}"{" aria-current=true" if l == lang else ""}>{esc(lang_name(l))}</a>'
                     for l, p in sorted(alts.items(), key=lambda x: LANGS.index(x[0])))
@@ -439,6 +441,37 @@ def newsdot_link(lang):
     ed = NEWSDOT_LANG.get(lang, lang)
     url = f"https://newsdotglobal.com/{ed}?utm_source=nikolayshcherbakov.com&utm_medium=footer"
     return f'<a href="{url}" target="_blank" rel="noopener">NewsDot · {esc(NEWSDOT_LABEL.get(lang, "News"))}</a>'
+
+
+# "My websites": NewsDot and MyLoveDay (home section, header menu and a block in every blog article)
+SITES = json.load(open(os.path.join(B, "seo2", "sites.json"), encoding="utf-8"))
+
+
+def ST(lang, k):
+    return SITES.get(lang, {}).get(k) or SITES["en"][k]
+
+
+def sites_cards(lang, medium):
+    utm = f"utm_source=nikolayshcherbakov.com&utm_medium={medium}"
+    nd = f"https://newsdotglobal.com/{NEWSDOT_LANG.get(lang, lang)}?{utm}"
+    ml = f"https://myloveday.net/?{utm}"
+    heart = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7.5-4.6-9.6-9.3C.9 8.3 3 4.5 6.7 4.5c2.2 0 3.8 1.2 5.3 3 1.5-1.8 3.1-3 5.3-3 3.7 0 5.8 3.8 4.3 7.2C19.5 16.4 12 21 12 21z"/></svg>'
+    arrow = '<span aria-hidden="true">→</span>'
+    return (f'<div class="sites">'
+            f'<article class="site s-nd"><span class="mk" aria-hidden="true">N</span><div><h3>NewsDot</h3><p class="dom" dir="ltr">newsdotglobal.com</p><p>{esc(ST(lang, "nd"))}</p>'
+            f'<a class="go" href="{nd}" target="_blank" rel="noopener">{esc(ST(lang, "open"))} {arrow}</a></div></article>'
+            f'<article class="site s-ml"><span class="mk">{heart}</span><div><h3>MyLoveDay <span class="age" dir="ltr">18+</span></h3><p class="dom" dir="ltr">myloveday.net</p><p>{esc(ST(lang, "ml"))}</p>'
+            f'<a class="go" href="{ml}" target="_blank" rel="noopener">{esc(ST(lang, "open"))} {arrow}</a></div></article>'
+            f'</div>')
+
+
+def sites_home(lang):
+    return (f'<section class="block" id="sites"><div class="wrap"><div class="head"><div><h2>{esc(ST(lang, "h"))}</h2><p>{esc(ST(lang, "lead"))}</p></div></div>'
+            + sites_cards(lang, "home") + '</div></section>')
+
+
+def sites_article(lang):
+    return f'<section class="sites-art"><h2>{esc(ST(lang, "blog_h"))}</h2>' + sites_cards(lang, "blog") + '</section>'
 
 
 def footer(lang):
@@ -676,6 +709,7 @@ def build_blog():
 {cta}
 {faq_html(doc, lang)}
 {author_html(lang)}
+{sites_article(lang)}
 {related_html(lang, doc, "blog", i)}
 <p class="back"><a href="/{lang}/blog/">← {esc(U(lang, 'all_articles'))}</a></p>
 </article>
@@ -712,6 +746,8 @@ def build_home(blog_langs):
             body = must_replace(body, '<a href="#about" data-t="nav_me"></a>', f'<a href="#about" data-t="nav_me"></a>\n      <a href="/{lang}/blog/">{esc(U(lang, "nav_blog"))}</a>')
             body = must_replace(body, '<a href="#contact" data-t="nav_contact"></a>', f'<a href="#contact" data-t="nav_contact"></a><a href="/{lang}/blog/">{esc(U(lang, "nav_blog"))}</a>')
         body = must_replace(body, '<a href="#about" data-t="nav_about"></a><a href="#contact" data-t="nav_contact"></a>', '<a href="#about" data-t="nav_about"></a><a href="#contact" data-t="nav_contact"></a>' + newsdot_link(lang))
+        body = must_replace(body, '<!--SITES-->', sites_home(lang))
+        body = must_replace(body, '<a href="#about" data-t="nav_me"></a>', f'<a href="#about" data-t="nav_me"></a>\n      <a href="#sites">{esc(ST(lang, "nav"))}</a>')
         body = body.replace('<img src="/img/', '<img loading="lazy" decoding="async" src="/img/')
         # app and book pages are linked from the cards themselves; the footer keeps short section links only
         body = must_replace(body, '<button type="button" id="btn-privacy" data-t="privacy"></button>', f'<a id="btn-privacy" href="{legal_url(lang, "privacy")}">{esc(SEO2["privacy"][lang])}</a>')
