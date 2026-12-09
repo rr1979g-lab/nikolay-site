@@ -428,10 +428,23 @@ def header(lang, alts, cur):
 """
 
 
+# NewsDot (the owner's news site) link in footers: site language -> NewsDot edition
+NEWSDOT_LANG = {"pt": "pt-BR", "bn": "en", "mr": "hi", "te": "en", "ta": "en"}
+NEWSDOT_LABEL = {"en": "News", "ru": "Новости", "uk": "Новини", "ar": "الأخبار", "zh": "新闻", "fr": "Actualités", "de": "Nachrichten",
+                 "he": "חדשות", "hi": "समाचार", "id": "Berita", "it": "Notizie", "ja": "ニュース", "ko": "뉴스", "pt": "Notícias",
+                 "es": "Noticias", "tr": "Haberler", "bn": "News", "mr": "बातम्या", "te": "News", "ta": "News"}
+
+
+def newsdot_link(lang):
+    ed = NEWSDOT_LANG.get(lang, lang)
+    url = f"https://newsdotglobal.com/{ed}?utm_source=nikolayshcherbakov.com&utm_medium=footer"
+    return f'<a href="{url}" target="_blank" rel="noopener">NewsDot · {esc(NEWSDOT_LABEL.get(lang, "News"))}</a>'
+
+
 def footer(lang):
     return f"""<footer class="pg-foot"><div class="wrap">
 <a class="brand" href="/{lang}/">{LOGO}<span><b>Nikolay Shcherbakov</b><span>{esc(META["brand_sub"].get(lang, META["brand_sub"]["en"]))}</span></span></a>
-<nav aria-label="Footer"><a href="/{lang}/#apps">{esc(U(lang, 'nav_apps'))}</a><a href="/{lang}/#books">{esc(U(lang, 'nav_books'))}</a><a href="/{lang}/blog/">{esc(U(lang, 'nav_blog'))}</a><a href="https://t.me/nikolay_intuition" rel="noopener">Telegram</a></nav>
+<nav aria-label="Footer"><a href="/{lang}/#apps">{esc(U(lang, 'nav_apps'))}</a><a href="/{lang}/#books">{esc(U(lang, 'nav_books'))}</a><a href="/{lang}/blog/">{esc(U(lang, 'nav_blog'))}</a><a href="https://t.me/nikolay_intuition" rel="noopener">Telegram</a>""" + newsdot_link(lang) + f"""</nav>
 <nav class="social" aria-label="Social">""" + "".join(f'<a href="{u}" target="_blank" rel="noopener me">{esc(n)}</a>' for n, u in SOCIAL) + f"""</nav>
 <nav class="legal" aria-label="Legal">{"".join(f'<a href="{legal_url(lang, k)}">{esc(SEO2[k][lang])}</a>' for k in ("terms", "privacy", "safety", "help"))}</nav>
 <p class="copy">{esc(META["copy"].get(lang, META["copy"]["en"]))}</p>
@@ -698,6 +711,7 @@ def build_home(blog_langs):
         if lang in blog_langs:
             body = must_replace(body, '<a href="#about" data-t="nav_me"></a>', f'<a href="#about" data-t="nav_me"></a>\n      <a href="/{lang}/blog/">{esc(U(lang, "nav_blog"))}</a>')
             body = must_replace(body, '<a href="#contact" data-t="nav_contact"></a>', f'<a href="#contact" data-t="nav_contact"></a><a href="/{lang}/blog/">{esc(U(lang, "nav_blog"))}</a>')
+        body = must_replace(body, '<a href="#about" data-t="nav_about"></a><a href="#contact" data-t="nav_contact"></a>', '<a href="#about" data-t="nav_about"></a><a href="#contact" data-t="nav_contact"></a>' + newsdot_link(lang))
         body = body.replace('<img src="/img/', '<img loading="lazy" decoding="async" src="/img/')
         # app and book pages are linked from the cards themselves; the footer keeps short section links only
         body = must_replace(body, '<button type="button" id="btn-privacy" data-t="privacy"></button>', f'<a id="btn-privacy" href="{legal_url(lang, "privacy")}">{esc(SEO2["privacy"][lang])}</a>')
