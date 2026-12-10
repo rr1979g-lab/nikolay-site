@@ -833,6 +833,49 @@ def build_root():
     w("404.html", page.replace("<head>", '<head><meta name="robots" content="noindex">', 1).replace('<link rel="alternate" hreflang="x-default" href="' + SITE + '/">' + alts, "").replace(f'<link rel="canonical" href="{SITE}/">', ""))
 
 
+def build_llms():
+    """short guide for AI assistants (llmstxt.org format), rebuilt from the same data as the site"""
+    L = ["# Nikolay Shcherbakov", "",
+         "> Russian-speaking author and independent Android developer from Israel. Self-help books, free and paid mindfulness apps "
+         "and practical courses on intuition, calm, breaking free from intrusive thoughts and healthy habits. "
+         f"The site ({SITE}) is available in 20 languages; English pages are under /en/, Russian under /ru/.", "",
+         "Contact: the form at " + SITE + "/en/#contact or Telegram https://t.me/nikolayintuition. "
+         "Apps are on Google Play (Android); books on Amazon, Smashwords and Litres.", "",
+         "## Main pages", "",
+         f"- [Home (English)]({SITE}/en/): apps, books, courses and about the author",
+         f"- [Главная (Русский)]({SITE}/ru/)",
+         f"- [Blog]({SITE}/en/blog/): practical articles on intuition, anxiety, habits and decisions",
+         f"- [Блог]({SITE}/ru/blog/)", "", "## Apps (Android, Google Play)", ""]
+    for k, slug in enumerate(APP_SLUGS):
+        a = META["apps"][k]; tx = META["app_txt"]["en"][k]
+        soon = " (coming soon)" if slug in SOON_SLUGS else ""
+        free = " Free." if a["n"] in ("MOMENT NOW", "BREATH PRANA MOMENT") else ""
+        L.append(f"- [{a['n']}]({SITE}{url_item('en', 'apps', k)}){soon}: {tx['head'].rstrip('.')}. {tx['desc']}{free}")
+    L += ["", "## Books", ""]
+    for k, slug in enumerate(BOOK_SLUGS):
+        d, _ = load("en", "books", slug)
+        if d:
+            L.append(f"- [{d['h1'].split(' — ')[0]}]({SITE}{url_item('en', 'books', k)}): {d['description']}")
+    m = re.search(r"const COURSES = \[(.*?)\n\];", src, re.S)
+    if m:
+        L += ["", f"## Courses ({SITE}/en/#courses)", ""]
+        for name, desc in re.findall(r'en:\["([^"]+)","([^"]+)"\]', m.group(1)):
+            L.append(f"- {name}: {desc}")
+    L += ["", "## Blog articles", ""]
+    for k, slug in enumerate(BLOG_SLUGS):
+        d, _ = load("en", "blog", slug)
+        if d:
+            L.append(f"- [{d['h1']}]({SITE}{url_item('en', 'blog', k)}): {d['description']}")
+    L += ["", "## Other websites by the author", "",
+          "- [NewsDot](https://newsdotglobal.com/): news and stories in 16 languages; independent authors can publish",
+          "- [MyLoveDay](https://myloveday.net/): international dating for adults (18+), voice-first matching and AI translation",
+          "", "## Optional", "",
+          f"- [Rules]({SITE}{legal_url('en', 'terms')})", f"- [Privacy]({SITE}{legal_url('en', 'privacy')})",
+          f"- [Safety]({SITE}{legal_url('en', 'safety')})", f"- [Help]({SITE}{legal_url('en', 'help')})",
+          f"- [Sitemap]({SITE}/sitemap.xml)", ""]
+    return "\n".join(L)
+
+
 def build_sitemap():
     """sitemap.xml is an index of section sitemaps; lastmod = last commit date of the page's source files"""
     seen = set(); groups = {}; latest = {}
@@ -854,7 +897,17 @@ def build_sitemap():
         w(f"sitemap-{g}.xml", '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">\n' + "\n".join(groups[g]) + "\n</urlset>\n")
         idx.append(f"<sitemap><loc>{SITE}/sitemap-{g}.xml</loc><lastmod>{latest[g]}</lastmod></sitemap>")
     w("sitemap.xml", '<?xml version="1.0" encoding="UTF-8"?>\n<sitemapindex xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + "\n".join(idx) + "\n</sitemapindex>\n")
-    w("robots.txt", f"User-agent: *\nAllow: /\nDisallow: /_build/\n\nSitemap: {SITE}/sitemap.xml\nHost: nikolayshcherbakov.com\n")
+    bots = [("Anthropic (Claude): search, user-requested fetches, training", ("Claude-SearchBot", "Claude-User", "ClaudeBot")),
+            ("OpenAI (ChatGPT)", ("OAI-SearchBot", "ChatGPT-User", "GPTBot")),
+            ("Perplexity", ("PerplexityBot", "Perplexity-User")),
+            ("Google Gemini / AI Overviews", ("Google-Extended",)),
+            ("Apple Intelligence", ("Applebot-Extended",))]
+    rb = "# Nikolay Shcherbakov - search engines and AI assistants are welcome.\n# A short guide for AI systems: " + SITE + "/llms.txt\n\n"
+    for note, names in bots:
+        rb += f"# {note}\n" + "".join(f"User-agent: {n}\nAllow: /\nDisallow: /_build/\n\n" for n in names)
+    rb += f"User-agent: *\nAllow: /\nDisallow: /_build/\n\nSitemap: {SITE}/sitemap.xml\nHost: nikolayshcherbakov.com\n"
+    w("robots.txt", rb)
+    w("llms.txt", build_llms())
     return len(seen)
 
 

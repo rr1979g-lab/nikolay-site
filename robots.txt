@@ -1,3 +1,51 @@
+# Nikolay Shcherbakov - search engines and AI assistants are welcome.
+# A short guide for AI systems: https://nikolayshcherbakov.com/llms.txt
+
+# Anthropic (Claude): search, user-requested fetches, training
+User-agent: Claude-SearchBot
+Allow: /
+Disallow: /_build/
+
+User-agent: Claude-User
+Allow: /
+Disallow: /_build/
+
+User-agent: ClaudeBot
+Allow: /
+Disallow: /_build/
+
+# OpenAI (ChatGPT)
+User-agent: OAI-SearchBot
+Allow: /
+Disallow: /_build/
+
+User-agent: ChatGPT-User
+Allow: /
+Disallow: /_build/
+
+User-agent: GPTBot
+Allow: /
+Disallow: /_build/
+
+# Perplexity
+User-agent: PerplexityBot
+Allow: /
+Disallow: /_build/
+
+User-agent: Perplexity-User
+Allow: /
+Disallow: /_build/
+
+# Google Gemini / AI Overviews
+User-agent: Google-Extended
+Allow: /
+Disallow: /_build/
+
+# Apple Intelligence
+User-agent: Applebot-Extended
+Allow: /
+Disallow: /_build/
+
 User-agent: *
 Allow: /
 Disallow: /_build/
