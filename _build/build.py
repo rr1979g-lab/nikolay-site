@@ -782,7 +782,7 @@ def build_home(blog_langs):
         hero = META.get("hero_img", "")
         extra = f'<link rel="preload" as="image" href="{hero}" fetchpriority="high">' if hero else ""
         lds = [person_ld(lang), {"@context": "https://schema.org", "@type": "WebSite", "name": "Nikolay Shcherbakov", "url": SITE + path, "inLanguage": HREFLANG.get(lang, lang)}]
-        page = head(lang, U(lang, "home_title"), U(lang, "home_desc"), path, alts, "/img/og/home-v2.jpg", "website", lds, extra + '<meta name="business-profile-verification" content="rGx709TZ4vbnZExQP1psyIUPTyrdrfaa5I9KhcjiE6c">', xdef="/") + "<body>" + body + f'<script src="{JS_FILES[lang]}" defer></script>\n</body>\n</html>\n'
+        page = head(lang, U(lang, "home_title"), U(lang, "home_desc"), path, alts, "/img/og/home-v2.jpg", "website", lds, extra + '<meta name="business-profile-verification" content="cppUXfsBE0SK0XCYQue4DLxQIcIeZavtECGwT3g-6K0">', xdef="/") + "<body>" + body + f'<script src="{JS_FILES[lang]}" defer></script>\n</body>\n</html>\n'
         w(path + "index.html", page)
         SITEMAP.insert(0, (path, alts, "/", git_date(os.path.join(B, "source.html"), os.path.join(B, "content", lang, "ui.json")), "home"))
 
@@ -824,7 +824,7 @@ def build_root():
 <title>Nikolay Shcherbakov — self-help books and Android apps</title>
 <meta name="description" content="{esc(U('en', 'home_desc'))}">
 <link rel="canonical" href="{SITE}/">
-<meta name="business-profile-verification" content="rGx709TZ4vbnZExQP1psyIUPTyrdrfaa5I9KhcjiE6c">
+<meta name="business-profile-verification" content="cppUXfsBE0SK0XCYQue4DLxQIcIeZavtECGwT3g-6K0">
 <link rel="alternate" hreflang="x-default" href="{SITE}/">{alts}
 <meta property="og:title" content="Nikolay Shcherbakov — Books • Apps"><meta property="og:image" content="{SITE}/img/og/home-v2.jpg"><meta property="og:url" content="{SITE}/"><meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="/img/favicon.svg" type="image/svg+xml">
