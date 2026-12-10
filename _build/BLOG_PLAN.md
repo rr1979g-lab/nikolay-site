@@ -19,7 +19,7 @@ Nikolay may add, remove or reorder lines at any time.
 - [x] (2026-12-07) screen-time-for-kids-by-age | skolko-vremeni-rebenku-v-telefone | Сколько времени ребёнку можно проводить в телефоне | links: parent-lock
 - [x] (2026-12-08) how-to-trust-your-intuition | kak-doveryat-intuicii | Как отличить интуицию от страха | links: intuition-trainer, the-intuition-code
 - [x] (2026-12-09) how-to-quit-smoking | kak-brosit-kurit | Как бросить курить самостоятельно: первые 30 дней | links: free-again
-- [ ] digital-detox-weekend | cifrovoj-detoks-na-vyhodnye | Цифровой детокс на выходные: план на 2 дня | links: phone-detox, moment-now
+- [x] (2026-12-10) digital-detox-weekend | cifrovoj-detoks-na-vyhodnye | Цифровой детокс на выходные: план на 2 дня | links: phone-detox, moment-now
 - [ ] how-to-remember-to-take-pills | kak-ne-zabyvat-pit-tabletki | Как не забывать пить таблетки и витамины | links: pill-reminder
 - [ ] how-to-set-goals-that-work | kak-stavit-celi | Как ставить цели, которые действительно сбываются | links: life-compass, open-up-to-your-dreams, destiny-to-order
 - [ ] box-breathing | kvadratnoe-dyhanie | Квадратное дыхание: техника, которая помогает за 2 минуты | links: breath-prana-moment

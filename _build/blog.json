@@ -1,6 +1,11 @@
 {
  "posts": [
   {
+   "slug": "digital-detox-weekend",
+   "slug_ru": "cifrovoj-detoks-na-vyhodnye",
+   "date": "2026-12-10"
+  },
+  {
    "slug": "how-to-quit-smoking",
    "slug_ru": "kak-brosit-kurit",
    "date": "2026-12-09"
