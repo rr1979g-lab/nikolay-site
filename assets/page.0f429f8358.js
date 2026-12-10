@@ -1,3 +1,5 @@
+/* not inside other sites' frames (clickjacking) */
+(function(){try{if(window.top===window.self)return;}catch(e){}try{window.top.location.replace(window.location.href);}catch(e){}document.documentElement.style.display='none';})();
 /* App, book and blog pages: open Google Play in the Play Store app on Android; close the language menu on outside tap; count clicks */
 (function(){
   function gc(path,title){ try{ if(window.goatcounter&&window.goatcounter.count) window.goatcounter.count({path:path,title:title,event:true}); }catch(e){} }

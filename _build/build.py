@@ -69,7 +69,34 @@ def esc(s):
     return html.escape(str(s), quote=True)
 
 
+# Security policy for every page. GitHub Pages can't send headers, so it goes in a meta tag: scripts only from
+# this site and GoatCounter, plus the page's own inline snippets by hash; no plugins, no foreign <base>, forms
+# post only here. Framing by other sites is blocked in JS (FRAME_GUARD), since frame-ancestors needs a header.
+CSP_BASE = "script-src 'self' https://gc.zgo.at{hashes}; object-src 'none'; base-uri 'self'; form-action 'self'; upgrade-insecure-requests"
+FRAME_GUARD = "/* not inside other sites' frames (clickjacking) */\n(function(){try{if(window.top===window.self)return;}catch(e){}try{window.top.location.replace(window.location.href);}catch(e){}document.documentElement.style.display='none';})();\n"
+
+
+def _sha(s):
+    import base64
+    return "'sha256-" + base64.b64encode(hashlib.sha256(s.encode("utf-8")).digest()).decode() + "'"
+
+
+def secure_html(text):
+    if '<meta charset="utf-8">' not in text or 'http-equiv="Content-Security-Policy"' in text:
+        return text
+    inline = re.findall(r"<script(?![^>]*\bsrc=)(?![^>]*application/ld\+json)[^>]*>(.*?)</script>", text, re.S)
+    attrs = re.findall(r'\son[a-z]+="([^"]*)"', text)
+    hashes = sorted({_sha(s) for s in inline if s.strip()})
+    if attrs:
+        hashes = ["'unsafe-hashes'"] + sorted({_sha(html.unescape(a)) for a in attrs}) + hashes
+    csp = CSP_BASE.format(hashes="".join(" " + h for h in hashes))
+    tag = f'<meta http-equiv="Content-Security-Policy" content="{csp}"><meta name="referrer" content="strict-origin-when-cross-origin">'
+    return text.replace('<meta charset="utf-8">', '<meta charset="utf-8">' + tag, 1)
+
+
 def w(path, text):
+    if path.endswith(".html"):
+        text = secure_html(text)
     path = os.path.join(ROOT, path.lstrip("/"))
     os.makedirs(os.path.dirname(path), exist_ok=True)
     with open(path, "w", encoding="utf-8") as f:
@@ -220,7 +247,7 @@ for l in LANGS:
     for n, (name, data) in table_idx.items():
         keep = {k: v for k, v in data.items() if k in ("en", l)}
         out[n] = f"const {name}={json.dumps(keep, ensure_ascii=False)};"
-    code = "\n".join(out)
+    code = FRAME_GUARD + "\n".join(out)
     fn = f"assets/site.{l}.{h8(code)}.js"
     JS_FILES[l] = "/" + fn
     w(fn, code)
@@ -234,7 +261,7 @@ CSS_FILE = f"/assets/site.{h8(CSS)}.css"
 w(CSS_FILE, CSS)
 PAGE_CSS_FILE = f"/assets/page.{h8(CSS_EXTRA)}.css"
 w(PAGE_CSS_FILE, CSS_EXTRA)
-PAGE_JS = open(os.path.join(B, "page.js"), encoding="utf-8").read()
+PAGE_JS = FRAME_GUARD + open(os.path.join(B, "page.js"), encoding="utf-8").read()
 PAGE_JS_FILE = f"/assets/page.{h8(PAGE_JS)}.js"
 for f in glob.glob(os.path.join(ROOT, "assets", "page.*.js")):
     os.remove(f)
