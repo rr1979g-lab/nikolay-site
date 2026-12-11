@@ -1,0 +1,107 @@
+{
+ "slug": "how-to-remember-to-take-pills",
+ "date": "2026-12-11",
+ "title": "How to Remember to Take Your Pills and Vitamins",
+ "description": "Practical ways to stop forgetting your pills and vitamins: link them to a routine, use a pill organizer, set reminders and handle a missed dose safely.",
+ "h1": "How to remember to take your pills: simple methods that work",
+ "lead": "Forgetting a tablet is rarely about carelessness. It happens because small daily tasks live only in our head, and the head is busy. Here are practical ways to make taking pills and vitamins automatic, plus what to do when you are not sure whether you took them.",
+ "sections": [
+  {
+   "h2": "Why we forget pills even when they matter",
+   "p": [
+    "Taking a pill takes ten seconds, and that is exactly the problem. It is too small to feel like an event, so memory does not store it well. By evening it is hard to tell whether you took this morning's tablet or are remembering yesterday's.",
+    "Forgetting usually grows from a few common situations: a new medicine that is not yet part of the routine, several pills at different times, a change in schedule on weekends or trips, and long courses where attention fades after the first weeks. Knowing which of these applies to you helps choose the right method."
+   ]
+  },
+  {
+   "h2": "Tie the pill to something you already do",
+   "p": [
+    "The most reliable trick costs nothing: attach the pill to an action that happens every day anyway. Instead of \"take a vitamin in the morning\", the plan becomes \"after I pour my morning coffee, I take the vitamin\". The existing habit works as a trigger.",
+    "Good anchors are things you never skip: brushing your teeth, the first cup of tea, breakfast, putting your phone on charge at night. If a medicine must be taken with food or on an empty stomach, choose the anchor according to your doctor's or pharmacist's instructions. More on how this works in the article [how to build a habit and not give up after a week](blog:how-to-build-a-habit)."
+   ]
+  },
+  {
+   "h2": "Keep pills where you will see them",
+   "p": [
+    "What is out of sight is out of mind. A box in a drawer is easy to forget; the same box next to the kettle is hard to miss. Put the pills you take every day in a visible spot connected to your anchor, while following the storage conditions on the package and keeping medicines out of reach of children."
+   ],
+   "ul": [
+    "Morning pills: next to the toothbrush or the kettle, if storage conditions allow.",
+    "Pills with dinner: near the place where you eat.",
+    "Evening pills: on the bedside table or next to the charger.",
+    "A small spare supply in your bag if you often take pills away from home."
+   ]
+  },
+  {
+   "h2": "Use a weekly pill organizer",
+   "p": [
+    "A pill box with compartments for each day (or for morning, afternoon and evening) solves the main question: \"Did I take it today?\" One glance at the compartment gives the answer. Fill it once a week, for example on Sunday evening, and check that you have enough supply for the next week at the same time.",
+    "An organizer is especially useful when there are several medicines, when you help an older relative or when the course is long. Ask your pharmacist whether all your medicines can be stored outside their original packaging; some need to stay in it."
+   ]
+  },
+  {
+   "h2": "Set reminders on your phone",
+   "p": [
+    "An alarm or a reminder app takes the load off your memory. Set it once, and the phone reminds you at the right time. A few details make reminders actually work:",
+    "If you want a dedicated tool, my app [VOVREMYA](app:pill-reminder) is made for exactly this: you create schedules for pills, vitamins and other regular tasks and get reminders on time, with everything in one place. It is currently in closed testing and is coming soon to Google Play. Until then, the standard alarm or calendar on your phone will do the job."
+   ],
+   "ul": [
+    "Give each reminder a clear name: not just \"pills\" but the name of the medicine and the dose your doctor prescribed.",
+    "Match the time to your anchor: a reminder that rings while you are on the road is easy to dismiss and forget.",
+    "Do not swipe the reminder away until the pill is actually in your hand.",
+    "Allow notifications for the app and check that battery-saving settings do not block them."
+   ]
+  },
+  {
+   "h2": "Keep a simple log",
+   "p": [
+    "A tick in a calendar, a note on the fridge or a line in your notes app — any record removes the doubt \"did I or didn't I\". It also helps at a doctor's appointment: you can say honestly how regularly you took the medicine and when you missed doses.",
+    "A log turns taking pills into a small daily habit you can see. Seeing a row of ticks is motivating in itself; the same principle is used in the habit tracker [QUIT & BUILD](app:perennial), which is also coming soon to Google Play."
+   ]
+  },
+  {
+   "h2": "Weekends, trips and time zones",
+   "p": [
+    "Routines break most often when the day does not look like usual. Plan for this in advance:"
+   ],
+   "ul": [
+    "On weekends keep the same anchor even if you wake up later: \"after breakfast\" works on any day.",
+    "Before a trip, count your doses and take a little extra in case of delays; keep medicines in your hand luggage.",
+    "When you change time zones, ask your doctor or pharmacist how to shift the schedule for your specific medicine.",
+    "If you are a guest somewhere, put tomorrow's dose next to your phone in the evening."
+   ]
+  },
+  {
+   "h2": "Important safety note",
+   "p": [
+    "This article is about not forgetting, not about treatment. Which medicine to take, in what dose and when is decided by your doctor. What to do if you missed a dose depends on the specific medicine: read the leaflet or ask a pharmacist, and do not take a double dose without advice. A reminder app or an organizer is only a helper; it does not replace a doctor and does not give medical advice."
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "How can I remember to take my pills every day?",
+   "a": "Tie the pill to an action you never skip, such as brushing your teeth or breakfast, keep the package in a visible spot and set a reminder on your phone. A weekly pill organizer shows at a glance whether today's dose has been taken."
+  },
+  {
+   "q": "What should I do if I forgot to take my pill?",
+   "a": "It depends on the medicine. Check the leaflet or ask your pharmacist or doctor, and do not take a double dose on your own."
+  },
+  {
+   "q": "How can I tell if I already took my pill today?",
+   "a": "Use a pill organizer with compartments for each day or tick a box in a log right after taking the pill. Then you don't have to rely on memory."
+  },
+  {
+   "q": "Is there an app that reminds you to take pills?",
+   "a": "Yes, many phones have built-in alarms and reminders, and there are dedicated apps. VOVREMYA, an app for schedules and timely reminders, is coming soon to Google Play."
+  },
+  {
+   "q": "How can I help an elderly parent remember their medicine?",
+   "a": "Fill a weekly organizer together, link pills to meals or other fixed moments of the day and set reminders on their phone or yours. Keep the doctor's instructions written down in a visible place."
+  }
+ ],
+ "related": [
+  "pill-reminder",
+  "perennial"
+ ]
+}
