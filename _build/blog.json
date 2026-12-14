@@ -1,6 +1,11 @@
 {
  "posts": [
   {
+   "slug": "how-to-set-goals-that-work",
+   "slug_ru": "kak-stavit-celi",
+   "date": "2026-12-14"
+  },
+  {
    "slug": "how-to-remember-to-take-pills",
    "slug_ru": "kak-ne-zabyvat-pit-tabletki",
    "date": "2026-12-11"
