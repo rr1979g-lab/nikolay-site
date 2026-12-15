@@ -22,7 +22,7 @@ Nikolay may add, remove or reorder lines at any time.
 - [x] (2026-12-10) digital-detox-weekend | cifrovoj-detoks-na-vyhodnye | Цифровой детокс на выходные: план на 2 дня | links: phone-detox, moment-now
 - [x] (2026-12-11) how-to-remember-to-take-pills | kak-ne-zabyvat-pit-tabletki | Как не забывать пить таблетки и витамины | links: pill-reminder
 - [x] (2026-12-14) how-to-set-goals-that-work | kak-stavit-celi | Как ставить цели, которые действительно сбываются | links: life-compass, open-up-to-your-dreams, destiny-to-order
-- [ ] box-breathing | kvadratnoe-dyhanie | Квадратное дыхание: техника, которая помогает за 2 минуты | links: breath-prana-moment
+- [x] (2026-12-15) box-breathing | kvadratnoe-dyhanie | Квадратное дыхание: техника, которая помогает за 2 минуты | links: breath-prana-moment
 - [ ] why-cant-i-put-my-phone-down | pochemu-ne-mogu-otlozhit-telefon | Почему невозможно отложить телефон: как работает зависимость от ленты | links: phone-detox
 - [ ] how-to-make-kombucha | kak-sdelat-kombuchu | Чайный гриб (комбуча) дома: как вырастить и ухаживать | links: ferment-lab
 - [ ] how-to-understand-why-something-happens | kak-ponyat-prichinu | Как разобраться, почему это произошло: метод вопросов | links: figure-out-why, the-right-choice

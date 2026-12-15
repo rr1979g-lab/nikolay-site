@@ -1,6 +1,11 @@
 {
  "posts": [
   {
+   "slug": "box-breathing",
+   "slug_ru": "kvadratnoe-dyhanie",
+   "date": "2026-12-15"
+  },
+  {
    "slug": "how-to-set-goals-that-work",
    "slug_ru": "kak-stavit-celi",
    "date": "2026-12-14"
