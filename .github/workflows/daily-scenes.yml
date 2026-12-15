@@ -1,0 +1,53 @@
+name: Daily Gemini scenes
+# Every morning makes new background scenes (Gemini, 9:16, no faces) for social covers and videos
+# and publishes them on the site: https://nikolayshcherbakov.com/scenes/manifest.json
+# Publishing runs download them from the site, so they need no GitHub access.
+# Secret: GEMINI_API_KEY (repo Settings → Secrets and variables → Actions).
+
+on:
+  schedule:
+    - cron: "13 2 * * *"   # 04:13 Israel time (winter)
+  workflow_dispatch:
+    inputs:
+      per_day:
+        description: "How many themes to make (19 = all themes, for the first fill)"
+        required: false
+        default: "6"
+      themes:
+        description: "Optional: comma-separated theme names to make only these"
+        required: false
+        default: ""
+
+permissions:
+  contents: write
+
+concurrency:
+  group: daily-scenes
+  cancel-in-progress: false
+
+jobs:
+  scenes:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Image tools
+        run: command -v convert || (sudo apt-get update -q && sudo apt-get install -y -q imagemagick)
+      - name: Generate scenes
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          PER_DAY: ${{ inputs.per_day || '6' }}
+          THEMES: ${{ inputs.themes || '' }}
+        run: node _build/scenes/generate.mjs
+      - name: Commit
+        if: always()
+        run: |
+          git config user.name "daily-scenes"
+          git config user.email "daily-scenes@users.noreply.github.com"
+          git add scenes
+          if git diff --cached --quiet; then echo "nothing to commit"; exit 0; fi
+          git commit -qm "Daily scenes $(date -u +%F)"
+          for i in 1 2 3; do git pull -q --rebase origin main && git push -q origin HEAD:main && break; sleep 5; done

@@ -1,0 +1,24 @@
+{
+  "_note": "Themes for the daily Gemini background scenes (no faces). Each day the workflow takes the next 6 themes in this list (rotating) and makes one new scene per theme. Publishing runs pick a scene by theme from /scenes/manifest.json.",
+  "themes": {
+    "phone-detox": "a smartphone lying face down on a wooden table next to a cup of tea, soft morning window light, calm room",
+    "parent-lock": "a child's small hand and a parent's hand on a sofa, a tablet set aside, warm evening lamp light, cozy family living room",
+    "free-again": "a person seen from behind walking out of a dark tunnel into bright green fields at sunrise",
+    "breathing": "a calm lake at dawn with light mist, a silhouette sitting cross-legged on a wooden pier, seen from behind",
+    "moment-now": "hands holding a warm cup by a rainy window, city lights blurred outside, quiet evening",
+    "intuition": "a lone silhouette standing at a fork in a forest path, golden light coming through the trees",
+    "head-heart": "two paths splitting on a hill under a dramatic sky, one in sunlight, one in soft shade, a person seen from behind",
+    "life-compass": "an antique brass compass on an old map, a mountain landscape at sunrise softly blurred behind",
+    "affirmation": "a person seen from behind facing a large window with sunrise light filling the room, a notebook on the sill",
+    "habits": "a calendar on a desk with checkmarks, a running shoe and a glass of water, bright morning light",
+    "my-fridge": "an open fridge with fresh vegetables and jars, warm kitchen light, hands taking out a tomato",
+    "figure-out-why": "a notebook with two hand-drawn columns, a pen and a cup of coffee, soft desk lamp light at night",
+    "vovremya": "an alarm clock and sticky notes by the door next to keys, early morning hallway light",
+    "ferment-lab": "glass jars of sourdough starter and fermenting vegetables on a sunny kitchen windowsill",
+    "frame-ai": "hands holding a phone filming a sunset over the sea, cinematic warm light",
+    "books": "an open book and an e-reader on a cozy blanket with a cup of tea, warm reading lamp",
+    "myloveday-problem": "a silhouette alone at a window in the evening city, looking at a phone with an unanswered message",
+    "myloveday-distance": "two people far apart seen from behind on opposite ends of a long bridge at dusk, city lights",
+    "news": "a calm morning desk with a laptop, newspaper and coffee, world map softly blurred on the wall"
+  }
+}
