@@ -22,6 +22,7 @@ Work in the repo root (the folder that contains `_build/`). Never edit generated
 - Validate: every one of the 20 files exists and loads with `json.load`, and every `](app:` / `](book:` / `](blog:` link from the English file is present.
 
 ## 4. Register and build
+- The build takes `lastmod` / `dateModified` from git history: work in a full clone (no `--depth 1`; or run `git fetch --unshallow` first), otherwise every page gets today's date.
 - Add the post at the TOP of `_build/blog.json` → `posts`: `{"slug": "<english-slug>", "slug_ru": "<russian-slug>", "date": "<today>"}`.
 - Run: `python3 _build/build.py --no-node && node _build/prerender.js && python3 _build/check.py`
 - `check.py` must print `problems 0`. If not, fix the content and rebuild. If the build fails and you can't fix it, do NOT push; revert your changes (`git checkout -- . && git clean -fd _build/content`) and report.

@@ -699,8 +699,10 @@ def build_item(kind, i):
 </article>
 </main>
 """ + footer(lang)
-        w(path + "index.html", head(lang, doc["title"], doc["description"], path, alts, og, "website" if kind == "apps" else "book", lds, css=(CSS_FILE, PAGE_CSS_FILE)) + body)
-        SITEMAP.append((path, alts, None, git_date(os.path.join(B, "content", src_lang, kind, slug + ".json")), kind))
+        soon_page = kind == "apps" and slug in SOON_SLUGS  # closed testing: keep out of search until it is on Google Play
+        w(path + "index.html", head(lang, doc["title"], doc["description"], path, alts, og, "website" if kind == "apps" else "book", lds, extra='<meta name="robots" content="noindex, follow">' if soon_page else "", css=(CSS_FILE, PAGE_CSS_FILE)) + body)
+        if not soon_page:
+            SITEMAP.append((path, alts, None, git_date(os.path.join(B, "content", src_lang, kind, slug + ".json")), kind))
 
 
 def build_blog():
