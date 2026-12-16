@@ -1,6 +1,11 @@
 {
  "posts": [
   {
+   "slug": "why-cant-i-put-my-phone-down",
+   "slug_ru": "pochemu-ne-mogu-otlozhit-telefon",
+   "date": "2026-12-16"
+  },
+  {
    "slug": "box-breathing",
    "slug_ru": "kvadratnoe-dyhanie",
    "date": "2026-12-15"

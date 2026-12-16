@@ -5,61 +5,50 @@
 User-agent: Claude-SearchBot
 Allow: /
 Disallow: /_build/
-Disallow: /scenes/
 
 User-agent: Claude-User
 Allow: /
 Disallow: /_build/
-Disallow: /scenes/
 
 User-agent: ClaudeBot
 Allow: /
 Disallow: /_build/
-Disallow: /scenes/
 
 # OpenAI (ChatGPT)
 User-agent: OAI-SearchBot
 Allow: /
 Disallow: /_build/
-Disallow: /scenes/
 
 User-agent: ChatGPT-User
 Allow: /
 Disallow: /_build/
-Disallow: /scenes/
 
 User-agent: GPTBot
 Allow: /
 Disallow: /_build/
-Disallow: /scenes/
 
 # Perplexity
 User-agent: PerplexityBot
 Allow: /
 Disallow: /_build/
-Disallow: /scenes/
 
 User-agent: Perplexity-User
 Allow: /
 Disallow: /_build/
-Disallow: /scenes/
 
 # Google Gemini / AI Overviews
 User-agent: Google-Extended
 Allow: /
 Disallow: /_build/
-Disallow: /scenes/
 
 # Apple Intelligence
 User-agent: Applebot-Extended
 Allow: /
 Disallow: /_build/
-Disallow: /scenes/
 
 User-agent: *
 Allow: /
 Disallow: /_build/
-Disallow: /scenes/
 
 Sitemap: https://nikolayshcherbakov.com/sitemap.xml
 Host: nikolayshcherbakov.com
