@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-15T19:20:53.754Z",
+  "updated": "2026-12-16T13:26:07.729Z",
   "base": "https://nikolayshcherbakov.com/scenes/",
   "themes": {
     "parent-lock": [
@@ -19,6 +19,24 @@
     ],
     "head-heart": [
       "head-heart/2026-12-15.jpg"
+    ],
+    "life-compass": [
+      "life-compass/2026-12-16.jpg"
+    ],
+    "affirmation": [
+      "affirmation/2026-12-16.jpg"
+    ],
+    "habits": [
+      "habits/2026-12-16.jpg"
+    ],
+    "my-fridge": [
+      "my-fridge/2026-12-16.jpg"
+    ],
+    "figure-out-why": [
+      "figure-out-why/2026-12-16.jpg"
+    ],
+    "vovremya": [
+      "vovremya/2026-12-16.jpg"
     ]
   }
 }
