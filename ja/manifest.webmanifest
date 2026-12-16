@@ -1,0 +1,36 @@
+{
+ "name": "Nikolay Shcherbakov｜自己啓発の本とアプリ",
+ "short_name": "Nikolay Sh.",
+ "description": "アプリのようにワンタップで開き、ブログの新しい記事を通知で受け取れます。",
+ "id": "/",
+ "start_url": "/ja/?source=app",
+ "scope": "/",
+ "display": "standalone",
+ "lang": "ja",
+ "dir": "ltr",
+ "background_color": "#FBF7EE",
+ "theme_color": "#1B2B6E",
+ "categories": [
+  "books",
+  "lifestyle",
+  "health"
+ ],
+ "icons": [
+  {
+   "src": "/img/app/icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png"
+  },
+  {
+   "src": "/img/app/icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png"
+  },
+  {
+   "src": "/img/app/icon-maskable-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "maskable"
+  }
+ ]
+}

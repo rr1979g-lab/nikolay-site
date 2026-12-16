@@ -1,0 +1,36 @@
+{
+ "name": "Nikolay Shcherbakov — స్వయం సహాయ పుస్తకాలు, Android యాప్‌లు",
+ "short_name": "Nikolay Sh.",
+ "description": "యాప్‌లా ఒక్క ట్యాప్‌తో తెరవండి, బ్లాగ్‌లోని కొత్త వ్యాసాలను నోటిఫికేషన్‌గా పొందండి.",
+ "id": "/",
+ "start_url": "/te/?source=app",
+ "scope": "/",
+ "display": "standalone",
+ "lang": "te",
+ "dir": "ltr",
+ "background_color": "#FBF7EE",
+ "theme_color": "#1B2B6E",
+ "categories": [
+  "books",
+  "lifestyle",
+  "health"
+ ],
+ "icons": [
+  {
+   "src": "/img/app/icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png"
+  },
+  {
+   "src": "/img/app/icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png"
+  },
+  {
+   "src": "/img/app/icon-maskable-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "maskable"
+  }
+ ]
+}

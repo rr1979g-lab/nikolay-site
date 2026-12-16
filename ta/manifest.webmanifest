@@ -1,0 +1,36 @@
+{
+ "name": "Nikolay Shcherbakov — சுய முன்னேற்ற நூல்கள், Android செயலி",
+ "short_name": "Nikolay Sh.",
+ "description": "செயலி போல ஒரே தட்டலில் திறந்து, வலைப்பதிவின் புதிய கட்டுரைகளை அறிவிப்பாகப் பெறுங்கள்.",
+ "id": "/",
+ "start_url": "/ta/?source=app",
+ "scope": "/",
+ "display": "standalone",
+ "lang": "ta",
+ "dir": "ltr",
+ "background_color": "#FBF7EE",
+ "theme_color": "#1B2B6E",
+ "categories": [
+  "books",
+  "lifestyle",
+  "health"
+ ],
+ "icons": [
+  {
+   "src": "/img/app/icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png"
+  },
+  {
+   "src": "/img/app/icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png"
+  },
+  {
+   "src": "/img/app/icon-maskable-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "maskable"
+  }
+ ]
+}

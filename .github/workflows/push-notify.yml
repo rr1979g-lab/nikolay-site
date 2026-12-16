@@ -1,0 +1,41 @@
+name: Push — announce new article
+# When a new blog article changes push/latest.json, wait until GitHub Pages serves it, then ask the
+# site-push function (MyLoveDay's Supabase) to notify subscribers. The function itself sends each
+# article only once per language, so re-runs are harmless. Manual run = health check + send.
+on:
+  push:
+    branches: [main]
+    paths: ['push/latest.json']
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: push-notify
+  cancel-in-progress: false
+
+jobs:
+  notify:
+    runs-on: ubuntu-latest
+    env:
+      FN: https://gxlsxsoclftzjpywuevl.supabase.co/functions/v1/site-push
+    steps:
+      - uses: actions/checkout@v4
+      - name: Wait for GitHub Pages to publish push/latest.json
+        run: |
+          want=$(python3 -c 'import json;d=json.load(open("push/latest.json"));print(d.get("en",{}).get("id",""))')
+          for i in $(seq 1 40); do
+            live=$(curl -fsS "https://nikolayshcherbakov.com/push/latest.json?t=$(date +%s)" | python3 -c 'import sys,json;print(json.load(sys.stdin).get("en",{}).get("id",""))' || true)
+            if [ "$live" = "$want" ]; then echo "live: $live"; exit 0; fi
+            sleep 15
+          done
+          echo "::warning::latest.json not live after 10 minutes; sending anyway"
+      - name: Check the function
+        run: |
+          curl -fsS "$FN" | python3 -c 'import sys,json;k=json.load(sys.stdin).get("publicKey");print("public key:", "ok" if k else "MISSING")'
+          curl -sS -o /dev/null -D - -X OPTIONS -H 'Origin: https://nikolayshcherbakov.com' "$FN" | grep -i 'access-control-allow-origin' || true
+      - name: Announce
+        run: |
+          curl -fsS -X POST -H 'Content-Type: application/json' -d '{"action":"send"}' "$FN"
+          echo

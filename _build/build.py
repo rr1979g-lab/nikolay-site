@@ -73,6 +73,80 @@ def esc(s):
 # this site and GoatCounter, plus the page's own inline snippets by hash; no plugins, no foreign <base>, forms
 # post only here. Framing by other sites is blocked in JS (FRAME_GUARD), since frame-ancestors needs a header.
 CSP_BASE = "script-src 'self' https://gc.zgo.at{hashes}; object-src 'none'; base-uri 'self'; form-action 'self'; upgrade-insecure-requests"
+APP_JS = r"""
+/* install as an app + new-article push notifications (card #app-promo, filled here) */
+(function(){
+  var PUSH_API="https://gxlsxsoclftzjpywuevl.supabase.co/functions/v1/site-push";
+  var hasSW="serviceWorker" in navigator;
+  if(hasSW){navigator.serviceWorker.register("/sw.js").catch(function(){});}
+  var deferred=null;
+  window.addEventListener("beforeinstallprompt",function(e){e.preventDefault();deferred=e;render();});
+  window.addEventListener("appinstalled",function(){deferred=null;render();});
+  function standalone(){return (window.matchMedia&&matchMedia("(display-mode: standalone)").matches)||navigator.standalone===true;}
+  function ios(){return /iphone|ipad|ipod/i.test(navigator.userAgent)||(navigator.platform==="MacIntel"&&navigator.maxTouchPoints>1);}
+  function pushOk(){return hasSW&&"PushManager" in window&&"Notification" in window;}
+  function keyBytes(s){s=s.replace(/-/g,"+").replace(/_/g,"/");s+="===".slice((s.length+3)%4);var r=atob(s),a=new Uint8Array(r.length);for(var i=0;i<r.length;i++)a[i]=r.charCodeAt(i);return a;}
+  function b64(buf){var s="",a=new Uint8Array(buf);for(var i=0;i<a.length;i++)s+=String.fromCharCode(a[i]);return btoa(s).replace(/\+/g,"-").replace(/\//g,"_").replace(/=+$/,"");}
+  var box,T,lang,state="?",showHint=false;
+  function api(o){return fetch(PUSH_API,{method:"POST",headers:{"content-type":"application/json"},body:JSON.stringify(o)});}
+  function el(tag,cls,text){var e=document.createElement(tag);if(cls)e.className=cls;if(text!=null)e.textContent=text;return e;}
+  function render(){
+    if(!box)return;
+    var canInstall=!standalone()&&(!!deferred||ios());
+    if(!canInstall&&(state==="unsupported"))return void(box.hidden=true);
+    box.hidden=false;box.textContent="";
+    var head=el("div","ap-head"),ic=el("img","ap-ic");ic.src="/img/app/icon-192.png";ic.alt="";ic.width=44;ic.height=44;
+    var tx=el("div","ap-tx");tx.appendChild(el("b",null,T.title));tx.appendChild(el("span",null,T.text));
+    head.appendChild(ic);head.appendChild(tx);box.appendChild(head);
+    var row=el("div","ap-btns");
+    if(canInstall){var bi=el("button","btn gold sm",T.install);bi.type="button";bi.onclick=install;row.appendChild(bi);}
+    if(state==="off"||state==="busy"){var bp=el("button","btn sm",T.pushOn);bp.type="button";bp.disabled=state==="busy";bp.onclick=enable;row.appendChild(bp);}
+    if(state==="on"){var on=el("span","ap-on","\u2713 "+T.pushEnabled+" \u00b7 ");var off=el("button","ap-link",T.pushOff);off.type="button";off.onclick=disable;on.appendChild(off);row.appendChild(on);}
+    if(row.childNodes.length)box.appendChild(row);
+    if(showHint&&canInstall)box.appendChild(el("p","ap-note",T.iosHint));
+    var note=state==="denied"?T.pushDenied:state==="ios"?T.pushIosHint:state==="fail"?T.pushFailed:"";
+    if(note)box.appendChild(el("p","ap-note",note));
+  }
+  function install(){
+    if(deferred){var p=deferred;deferred=null;p.prompt();p.userChoice.finally(render);}
+    else if(ios()){showHint=true;render();}
+  }
+  function enable(){
+    state="busy";render();
+    Notification.requestPermission().then(function(p){
+      if(p!=="granted"){state=p==="denied"?"denied":"off";return render();}
+      return navigator.serviceWorker.ready.then(function(reg){
+        return fetch(PUSH_API).then(function(r){return r.json();}).then(function(k){
+          return reg.pushManager.subscribe({userVisibleOnly:true,applicationServerKey:keyBytes(k.publicKey)});
+        }).then(function(sub){
+          return api({action:"subscribe",endpoint:sub.endpoint,keys:{p256dh:b64(sub.getKey("p256dh")),auth:b64(sub.getKey("auth"))},language:lang}).then(function(r){
+            if(!r.ok)throw new Error("subscribe");
+            state="on";render();
+            reg.showNotification(T.welcomeTitle,{body:T.welcomeBody,icon:"/img/app/icon-192.png",badge:"/img/app/badge-96.png",tag:"ns-welcome"});
+          });
+        });
+      });
+    }).catch(function(){state="fail";render();});
+  }
+  function disable(){
+    navigator.serviceWorker.getRegistration().then(function(reg){return reg&&reg.pushManager.getSubscription();}).then(function(sub){
+      if(sub){api({action:"unsubscribe",endpoint:sub.endpoint}).catch(function(){});return sub.unsubscribe();}
+    }).catch(function(){}).then(function(){state="off";render();});
+  }
+  function init(){
+    box=document.getElementById("app-promo");if(!box)return;
+    try{T=JSON.parse(box.getAttribute("data-t"));}catch(e){return;}
+    lang=box.getAttribute("data-lang")||"en";
+    if(!pushOk()){state=ios()&&!standalone()?"ios":"unsupported";return render();}
+    if(Notification.permission==="denied"){state="denied";return render();}
+    navigator.serviceWorker.getRegistration().then(function(reg){return reg&&reg.pushManager.getSubscription();}).then(function(sub){
+      state=sub?"on":"off";render();
+      if(sub){var k="ns-push-lang";try{if(localStorage.getItem(k)!==lang){api({action:"subscribe",endpoint:sub.endpoint,keys:{p256dh:b64(sub.getKey("p256dh")),auth:b64(sub.getKey("auth"))},language:lang}).then(function(){localStorage.setItem(k,lang);}).catch(function(){});}}catch(e){}}
+    }).catch(function(){state="off";render();});
+  }
+  if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",init);else init();
+})();
+"""
 FRAME_GUARD = "/* not inside other sites' frames (clickjacking) */\n(function(){try{if(window.top===window.self)return;}catch(e){}try{window.top.location.replace(window.location.href);}catch(e){}document.documentElement.style.display='none';})();\n"
 
 
@@ -94,8 +168,30 @@ def secure_html(text):
     return text.replace('<meta charset="utf-8">', '<meta charset="utf-8">' + tag, 1)
 
 
+APP_TXT = json.load(open(os.path.join(B, "seo2", "app.json"), encoding="utf-8"))
+
+
+def app_head(text, path):
+    """installable-app tags: manifest of the page's language, icons, theme colour"""
+    if "<head>" not in text or 'rel="manifest"' in text:
+        return text
+    seg = path.strip("/").split("/")[0]
+    lang = seg if seg in LANGS else "en"
+    tags = (f'<link rel="manifest" href="/{lang}/manifest.webmanifest"><meta name="theme-color" content="#1B2B6E">'
+            '<link rel="apple-touch-icon" href="/img/app/apple-touch-icon.png"><meta name="apple-mobile-web-app-capable" content="yes">'
+            '<meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="Nikolay Sh.">')
+    return text.replace("</head>", tags + "</head>", 1)
+
+
+def app_promo(lang):
+    """placeholder of the "site on your phone" card; filled by APP_JS"""
+    t = APP_TXT.get(lang) or APP_TXT["en"]
+    return f'<div id="app-promo" class="app-promo" hidden data-lang="{lang}" data-t="{esc(json.dumps(t, ensure_ascii=False))}"></div>'
+
+
 def w(path, text):
     if path.endswith(".html"):
+        text = app_head(text, path)
         text = secure_html(text)
     path = os.path.join(ROOT, path.lstrip("/"))
     os.makedirs(os.path.dirname(path), exist_ok=True)
@@ -247,7 +343,7 @@ for l in LANGS:
     for n, (name, data) in table_idx.items():
         keep = {k: v for k, v in data.items() if k in ("en", l)}
         out[n] = f"const {name}={json.dumps(keep, ensure_ascii=False)};"
-    code = FRAME_GUARD + "\n".join(out)
+    code = FRAME_GUARD + "\n".join(out) + APP_JS
     fn = f"assets/site.{l}.{h8(code)}.js"
     JS_FILES[l] = "/" + fn
     w(fn, code)
@@ -261,7 +357,7 @@ CSS_FILE = f"/assets/site.{h8(CSS)}.css"
 w(CSS_FILE, CSS)
 PAGE_CSS_FILE = f"/assets/page.{h8(CSS_EXTRA)}.css"
 w(PAGE_CSS_FILE, CSS_EXTRA)
-PAGE_JS = FRAME_GUARD + open(os.path.join(B, "page.js"), encoding="utf-8").read()
+PAGE_JS = FRAME_GUARD + open(os.path.join(B, "page.js"), encoding="utf-8").read() + APP_JS
 PAGE_JS_FILE = f"/assets/page.{h8(PAGE_JS)}.js"
 for f in glob.glob(os.path.join(ROOT, "assets", "page.*.js")):
     os.remove(f)
@@ -503,6 +599,7 @@ def sites_article(lang):
 
 def footer(lang):
     return f"""<footer class="pg-foot"><div class="wrap">
+{app_promo(lang)}
 <a class="brand" href="/{lang}/">{LOGO}<span><b>Nikolay Shcherbakov</b><span>{esc(META["brand_sub"].get(lang, META["brand_sub"]["en"]))}</span></span></a>
 <nav aria-label="Footer"><a href="/{lang}/#apps">{esc(U(lang, 'nav_apps'))}</a><a href="/{lang}/#books">{esc(U(lang, 'nav_books'))}</a><a href="/{lang}/blog/">{esc(U(lang, 'nav_blog'))}</a><a href="https://t.me/nikolay_intuition" rel="noopener">Telegram</a>""" + newsdot_link(lang) + f"""</nav>
 <nav class="social" aria-label="Social">""" + "".join(f'<a href="{u}" target="_blank" rel="noopener me">{esc(n)}</a>' for n, u in SOCIAL) + f"""</nav>
@@ -776,6 +873,7 @@ def build_home(blog_langs):
             body = must_replace(body, '<a href="#contact" data-t="nav_contact"></a>', f'<a href="#contact" data-t="nav_contact"></a><a href="/{lang}/blog/">{esc(U(lang, "nav_blog"))}</a>')
         body = must_replace(body, '<a href="#about" data-t="nav_about"></a><a href="#contact" data-t="nav_contact"></a>', '<a href="#about" data-t="nav_about"></a><a href="#contact" data-t="nav_contact"></a>' + newsdot_link(lang))
         body = must_replace(body, '<!--SITES-->', sites_home(lang))
+        body = must_replace(body, '<!--APPPROMO-->', app_promo(lang))
         body = must_replace(body, '<a href="#about" data-t="nav_me"></a>', f'<a href="#about" data-t="nav_me"></a>\n      <a href="#sites">{esc(ST(lang, "nav"))}</a>')
         body = body.replace('<img src="/img/', '<img loading="lazy" decoding="async" src="/img/')
         # app and book pages are linked from the cards themselves; the footer keeps short section links only
@@ -905,6 +1003,35 @@ def build_llms():
     return "\n".join(L)
 
 
+def build_app_files():
+    """per-language web app manifests and /push/latest.json (newest blog article per language, read by site-push)"""
+    latest = {}
+    for lang in LANGS:
+        home = os.path.join(ROOT, lang, "index.html")
+        title = "Nikolay Shcherbakov"
+        if os.path.exists(home):
+            m = re.search(r"<title>([^<]+)</title>", open(home, encoding="utf-8").read())
+            if m:
+                title = html.unescape(m.group(1)).strip()
+        short = re.split(r"\s+[—|｜-]\s+|｜", title)[0].strip() or "Nikolay Shcherbakov"
+        man = {"name": title, "short_name": short if len(short) <= 18 else "Nikolay Sh.", "description": (APP_TXT.get(lang) or APP_TXT["en"])["text"],
+               "id": "/", "start_url": f"/{lang}/?source=app", "scope": "/", "display": "standalone", "lang": HREFLANG.get(lang, lang),
+               "dir": "rtl" if lang in RTL else "ltr", "background_color": "#FBF7EE", "theme_color": "#1B2B6E", "categories": ["books", "lifestyle", "health"],
+               "icons": [{"src": "/img/app/icon-192.png", "sizes": "192x192", "type": "image/png"},
+                         {"src": "/img/app/icon-512.png", "sizes": "512x512", "type": "image/png"},
+                         {"src": "/img/app/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable"}]}
+        w(f"{lang}/manifest.webmanifest", json.dumps(man, ensure_ascii=False, indent=1))
+        for k, slug in enumerate(BLOG_SLUGS):
+            d, got = load(lang, "blog", slug)
+            if not d or got != lang:
+                continue
+            og = next((f"/img/og/app-{r}.jpg" for r in d.get("related", []) if r in APP_SLUGS), "/img/og/home-v2.jpg")
+            latest[lang] = {"id": slug, "date": _BLOG[k].get("date") or d.get("date"), "title": d.get("h1") or d["title"],
+                            "body": d.get("description", ""), "url": url_item(lang, "blog", k), "image": SITE + og}
+            break
+    w("push/latest.json", json.dumps(latest, ensure_ascii=False, indent=1))
+
+
 def build_sitemap():
     """sitemap.xml is an index of section sitemaps; lastmod = last commit date of the page's source files"""
     seen = set(); groups = {}; latest = {}
@@ -936,6 +1063,7 @@ def build_sitemap():
         rb += f"# {note}\n" + "".join(f"User-agent: {n}\nAllow: /\nDisallow: /_build/\n\n" for n in names)
     rb += f"User-agent: *\nAllow: /\nDisallow: /_build/\n\nSitemap: {SITE}/sitemap.xml\nHost: nikolayshcherbakov.com\n"
     w("robots.txt", rb)
+    build_app_files()
     w("llms.txt", build_llms())
     return len(seen)
 

@@ -1,0 +1,36 @@
+{
+ "name": "Nikolay Shcherbakov — 자기계발 도서와 Android 앱",
+ "short_name": "Nikolay Sh.",
+ "description": "앱처럼 한 번에 열고, 새 블로그 글을 알림으로 받아 보세요.",
+ "id": "/",
+ "start_url": "/ko/?source=app",
+ "scope": "/",
+ "display": "standalone",
+ "lang": "ko",
+ "dir": "ltr",
+ "background_color": "#FBF7EE",
+ "theme_color": "#1B2B6E",
+ "categories": [
+  "books",
+  "lifestyle",
+  "health"
+ ],
+ "icons": [
+  {
+   "src": "/img/app/icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png"
+  },
+  {
+   "src": "/img/app/icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png"
+  },
+  {
+   "src": "/img/app/icon-maskable-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "maskable"
+  }
+ ]
+}
