@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T13:26:07.729Z",
+  "updated": "2026-12-17T08:22:20.497Z",
   "base": "https://nikolayshcherbakov.com/scenes/",
   "themes": {
     "parent-lock": [
@@ -37,6 +37,24 @@
     ],
     "vovremya": [
       "vovremya/2026-12-16.jpg"
+    ],
+    "ferment-lab": [
+      "ferment-lab/2026-12-17.jpg"
+    ],
+    "frame-ai": [
+      "frame-ai/2026-12-17.jpg"
+    ],
+    "books": [
+      "books/2026-12-17.jpg"
+    ],
+    "myloveday-problem": [
+      "myloveday-problem/2026-12-17.jpg"
+    ],
+    "myloveday-distance": [
+      "myloveday-distance/2026-12-17.jpg"
+    ],
+    "news": [
+      "news/2026-12-17.jpg"
     ]
   }
 }
