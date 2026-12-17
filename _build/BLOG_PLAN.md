@@ -24,7 +24,7 @@ Nikolay may add, remove or reorder lines at any time.
 - [x] (2026-12-14) how-to-set-goals-that-work | kak-stavit-celi | Как ставить цели, которые действительно сбываются | links: life-compass, open-up-to-your-dreams, destiny-to-order
 - [x] (2026-12-15) box-breathing | kvadratnoe-dyhanie | Квадратное дыхание: техника, которая помогает за 2 минуты | links: breath-prana-moment
 - [x] (2026-12-16) why-cant-i-put-my-phone-down | pochemu-ne-mogu-otlozhit-telefon | Почему невозможно отложить телефон: как работает зависимость от ленты | links: phone-detox
-- [ ] how-to-make-kombucha | kak-sdelat-kombuchu | Чайный гриб (комбуча) дома: как вырастить и ухаживать | links: ferment-lab
+- [x] (2026-12-17) how-to-make-kombucha | kak-sdelat-kombuchu | Чайный гриб (комбуча) дома: как вырастить и ухаживать | links: ferment-lab
 - [ ] how-to-understand-why-something-happens | kak-ponyat-prichinu | Как разобраться, почему это произошло: метод вопросов | links: figure-out-why, the-right-choice
 - [ ] how-to-lose-weight-without-diets | kak-pohudet-bez-diet | Как похудеть без жёстких диет: личная история и выводы | links: minus-25-kg, perennial
 - [ ] how-to-make-short-videos-for-reels | kak-delat-korotkie-video | Как делать короткие видео для Reels и Shorts на телефоне | links: frame-ai

@@ -1,6 +1,11 @@
 {
  "posts": [
   {
+   "slug": "how-to-make-kombucha",
+   "slug_ru": "kak-sdelat-kombuchu",
+   "date": "2026-12-17"
+  },
+  {
    "slug": "why-cant-i-put-my-phone-down",
    "slug_ru": "pochemu-ne-mogu-otlozhit-telefon",
    "date": "2026-12-16"
