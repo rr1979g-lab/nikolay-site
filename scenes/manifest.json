@@ -1,20 +1,28 @@
 {
-  "updated": "2026-12-17T08:22:20.497Z",
+  "updated": "2026-12-18T08:07:09.385Z",
   "base": "https://nikolayshcherbakov.com/scenes/",
   "themes": {
+    "phone-detox": [
+      "phone-detox/2026-12-18.jpg"
+    ],
     "parent-lock": [
+      "parent-lock/2026-12-18.jpg",
       "parent-lock/2026-12-15.jpg"
     ],
     "free-again": [
+      "free-again/2026-12-18.jpg",
       "free-again/2026-12-15.jpg"
     ],
     "breathing": [
+      "breathing/2026-12-18.jpg",
       "breathing/2026-12-15.jpg"
     ],
     "moment-now": [
+      "moment-now/2026-12-18.jpg",
       "moment-now/2026-12-15.jpg"
     ],
     "intuition": [
+      "intuition/2026-12-18.jpg",
       "intuition/2026-12-15.jpg"
     ],
     "head-heart": [
