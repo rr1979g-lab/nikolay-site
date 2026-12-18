@@ -1,0 +1,105 @@
+{
+ "slug": "how-to-understand-why-something-happens",
+ "date": "2026-12-18",
+ "title": "Como descobrir a causa real de um problema: pergunte por quê",
+ "description": "Como entender por que algo continua acontecendo: separe fatos de suposições, faça as perguntas certas, verifique as causas e escolha o próximo passo.",
+ "h1": "Como entender por que algo aconteceu: o método das perguntas",
+ "lead": "A mesma discussão, o mesmo prazo perdido, a mesma sensação de estar travado. Quando algo se repete, uma explicação rápida raramente ajuda. Veja uma forma calma, passo a passo, de chegar à causa real com perguntas simples.",
+ "sections": [
+  {
+   "h2": "Por que explicações rápidas não funcionam",
+   "p": [
+    "Quando algo dá errado, a mente quer uma resposta imediata. “Ele simplesmente não se importa.” “Eu sou ruim nisso.” “É o tempo, o chefe, o azar.” A primeira explicação traz alívio, porque a incerteza é desconfortável. Mas um veredito apressado costuma encerrar a questão antes que você a tenha realmente examinado, e a situação se repete.",
+    "Uma segunda armadilha é pensar em círculos. Você revive a mesma cena, discute consigo mesmo e se sente ocupado, mas nada de novo aparece. Se isso soa familiar, leia [como parar de pensar demais](blog:how-to-stop-overthinking): repassar os mesmos pensamentos não é o mesmo que analisá-los. Entender uma causa exige outra abordagem, mais lenta e mais estruturada."
+   ]
+  },
+  {
+   "h2": "Passo 1. Descreva o que aconteceu, não o que significa",
+   "p": [
+    "Comece escrevendo a situação em uma ou duas frases simples, como uma câmera registraria. Não “meu colega me ignora”, mas “enviei o relatório na segunda e não tive resposta até quinta”. Não “eu sempre fracasso”, mas “planejei terminar o projeto até o dia 10 e terminei no dia 18”.",
+    "Essa pequena mudança faz diferença. Uma descrição dos fatos pode ser verificada e discutida. Uma conclusão sobre o caráter, seu ou de outra pessoa, só pode ser aceita ou rejeitada, e raramente mostra o que fazer em seguida."
+   ]
+  },
+  {
+   "h2": "Passo 2. Separe fatos, suposições e perguntas",
+   "p": [
+    "Pegue uma folha de papel ou uma nota no celular e faça três colunas:"
+   ],
+   "ul": [
+    "Fatos: o que você sabe com certeza, o que viu, ouviu ou pode confirmar.",
+    "Suposições: o que você imagina, mas não verificou. “Ele provavelmente ficou ofendido”, “devem ter mudado as regras”.",
+    "Perguntas: o que ainda não está claro e o que você precisaria descobrir.",
+    "Mova os itens entre as colunas com honestidade. Uma suposição não vira fato só porque parece convincente.",
+    "Se a coluna de fatos estiver quase vazia, isso já é uma informação útil: o próximo passo é saber mais, não decidir."
+   ]
+  },
+  {
+   "h2": "Passo 3. Pergunte “por quê?” várias vezes",
+   "p": [
+    "Uma técnica simples e conhecida é perguntar “por quê?” em cadeia, geralmente umas cinco vezes, sempre sobre a resposta anterior. A primeira resposta costuma descrever a superfície; as mais profundas apontam para algo que você pode mudar.",
+    "Exemplo: “Por que o relatório atrasou? Porque comecei dois dias antes do prazo. Por que tão tarde? Porque estava esperando dados de outro departamento. Por que eles chegaram tarde? Porque só pedi na semana passada. Por que só na semana passada? Porque a tarefa não estava no meu planejamento, eu a guardava de cabeça.” Agora a causa não é mais “sou desorganizado”, mas uma falha específica: os pedidos de dados não são planejados com antecedência. Isso dá para corrigir.",
+    "Não se prenda a exatamente cinco passos. Pare quando chegar a uma causa que você consegue influenciar. E se a cadeia se dividir, siga cada ramo separadamente: problemas costumam ter mais de uma causa."
+   ]
+  },
+  {
+   "h2": "Passo 4. Liste várias causas possíveis",
+   "p": [
+    "Antes de ficar com uma única resposta, dê a si mesmo algumas alternativas. Perguntas úteis:"
+   ],
+   "ul": [
+    "O que mais poderia explicar os mesmos fatos?",
+    "O que mudou pouco antes de o problema começar?",
+    "Quando isso não acontece? O que é diferente nesses casos?",
+    "Que parte depende de mim, que parte dos outros e que parte das circunstâncias?",
+    "O que uma pessoa de fora, tranquila, perceberia e eu talvez não esteja vendo?"
+   ]
+  },
+  {
+   "h2": "Passo 5. Verifique as causas uma a uma",
+   "p": [
+    "Agora transforme as suposições em perguntas que você realmente consiga responder. Pergunte diretamente à pessoa em vez de adivinhar os motivos dela. Olhe sua agenda em vez de confiar na memória. Experimente uma pequena mudança e veja se o resultado também muda. Se você suspeita que o relatório atrasa porque os dados chegam tarde, peça os dados mais cedo da próxima vez e observe o que acontece.",
+    "Algumas causas não podem ser verificadas por completo, e isso é normal. Nesse caso, escolha a explicação mais provável que se encaixa nos fatos e continue aberto a mudar de ideia."
+   ]
+  },
+  {
+   "h2": "Passo 6. Escolha um próximo passo prático",
+   "p": [
+    "A análise só é útil quando leva à ação. Termine com um passo concreto para os próximos dias: uma pergunta a fazer, um lembrete a criar, uma conversa a ter, um hábito a testar por duas semanas. Se o próximo passo envolve uma escolha real entre opções, [Como tomar uma decisão difícil](blog:how-to-make-a-hard-decision) e o livro [The Right Choice](book:the-right-choice) podem ajudar nessa parte.",
+    "Em questões que envolvem saúde, dinheiro ou assuntos jurídicos, use este método para se preparar, não para substituir um especialista: anote seus fatos e perguntas e leve-os a um médico, advogado ou outro profissional."
+   ]
+  },
+  {
+   "h2": "Uma ferramenta para perguntas estruturadas",
+   "p": [
+    "Nikolay Shcherbakov está preparando o app [FIGURE OUT WHY](app:figure-out-why) justamente para esse tipo de trabalho. Ele ajuda você a estruturar as informações sobre uma situação, explorar possíveis causas, manter fatos, suposições e perguntas separados, preparar perguntas para pesquisar mais e chegar a próximos passos práticos. O app está em teste fechado e chega em breve ao Google Play. Até lá, um caderno e os passos acima funcionam igualmente bem."
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "Como encontrar a causa raiz de um problema?",
+   "a": "Descreva o que aconteceu com palavras neutras, separe fatos de suposições, pergunte “por quê?” várias vezes e verifique cada causa possível antes de decidir."
+  },
+  {
+   "q": "O que é o método dos 5 porquês?",
+   "a": "É uma técnica simples em que você pergunta “por quê?” sobre o problema e depois sobre cada resposta, geralmente umas cinco vezes, até chegar a uma causa que pode mudar."
+  },
+  {
+   "q": "Por que o mesmo problema sempre acontece comigo?",
+   "a": "Muitas vezes porque a explicação parou na superfície ou num julgamento como “eu sou assim mesmo”. Uma causa sobre a qual você pode agir costuma ser mais específica: uma etapa, um hábito ou um combinado que falta."
+  },
+  {
+   "q": "E se houver mais de uma causa?",
+   "a": "Isso é comum. Siga cada ramo separadamente e comece pela causa mais fácil de influenciar."
+  },
+  {
+   "q": "Como parar de pensar demais enquanto procuro a causa?",
+   "a": "Escreva as coisas, limite o tempo da análise e termine com um passo concreto. Pensar no papel faz avançar; pensar só na cabeça tende a andar em círculos."
+  }
+ ],
+ "related": [
+  "figure-out-why",
+  "the-right-choice",
+  "head-heart"
+ ]
+}

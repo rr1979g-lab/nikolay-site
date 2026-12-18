@@ -25,7 +25,7 @@ Nikolay may add, remove or reorder lines at any time.
 - [x] (2026-12-15) box-breathing | kvadratnoe-dyhanie | Квадратное дыхание: техника, которая помогает за 2 минуты | links: breath-prana-moment
 - [x] (2026-12-16) why-cant-i-put-my-phone-down | pochemu-ne-mogu-otlozhit-telefon | Почему невозможно отложить телефон: как работает зависимость от ленты | links: phone-detox
 - [x] (2026-12-17) how-to-make-kombucha | kak-sdelat-kombuchu | Чайный гриб (комбуча) дома: как вырастить и ухаживать | links: ferment-lab
-- [ ] how-to-understand-why-something-happens | kak-ponyat-prichinu | Как разобраться, почему это произошло: метод вопросов | links: figure-out-why, the-right-choice
+- [x] (2026-12-18) how-to-understand-why-something-happens | kak-ponyat-prichinu | Как разобраться, почему это произошло: метод вопросов | links: figure-out-why, the-right-choice
 - [ ] how-to-lose-weight-without-diets | kak-pohudet-bez-diet | Как похудеть без жёстких диет: личная история и выводы | links: minus-25-kg, perennial
 - [ ] how-to-make-short-videos-for-reels | kak-delat-korotkie-video | Как делать короткие видео для Reels и Shorts на телефоне | links: frame-ai
 - [ ] evening-reflection-journal | vechernij-dnevnik | Вечерний дневник: 3 вопроса, которые меняют жизнь | links: life-compass, moment-now

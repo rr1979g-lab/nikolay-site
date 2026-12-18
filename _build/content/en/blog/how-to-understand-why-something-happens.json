@@ -1,0 +1,105 @@
+{
+ "slug": "how-to-understand-why-something-happens",
+ "date": "2026-12-18",
+ "title": "How to Find the Real Cause of a Problem: Ask Why",
+ "description": "How to understand why something keeps happening: separate facts from guesses, ask the right questions, check causes one by one and choose a next step.",
+ "h1": "How to understand why something happened: the question method",
+ "lead": "The same argument, the same missed deadline, the same feeling of being stuck. When something keeps repeating, a quick explanation rarely helps. Here is a calm, step-by-step way to get to the real cause with simple questions.",
+ "sections": [
+  {
+   "h2": "Why quick explanations don’t work",
+   "p": [
+    "When something goes wrong, the mind wants an answer immediately. “He just doesn’t care.” “I’m bad at this.” “It’s the weather, the boss, bad luck.” The first explanation feels like relief, because uncertainty is uncomfortable. But a fast verdict usually closes the question before you have actually looked at it, and the situation happens again.",
+    "A second trap is thinking in circles. You replay the same scene, argue with yourself and feel busy, but nothing new appears. If that sounds familiar, read [how to stop overthinking](blog:how-to-stop-overthinking): going over the same thoughts is not the same as analysing them. Understanding a cause needs a different approach, slower and more structured."
+   ]
+  },
+  {
+   "h2": "Step 1. Describe what happened, not what it means",
+   "p": [
+    "Start by writing the situation down in one or two plain sentences, as a camera would record it. Not “my colleague ignores me”, but “I sent the report on Monday and got no reply by Thursday”. Not “I always fail”, but “I planned to finish the project by the 10th and finished on the 18th”.",
+    "This small change matters. A description of events can be checked and discussed. A conclusion about character, yours or someone else’s, can only be accepted or rejected, and it rarely shows what to do next."
+   ]
+  },
+  {
+   "h2": "Step 2. Separate facts, guesses and questions",
+   "p": [
+    "Take a sheet of paper or a note on your phone and make three columns:"
+   ],
+   "ul": [
+    "Facts: what you know for sure, what you saw, heard or can confirm.",
+    "Guesses: what you assume but have not checked. “He was probably offended”, “they must have changed the rules”.",
+    "Questions: what is still unclear and what you would need to find out.",
+    "Keep moving items between the columns honestly. A guess does not become a fact because it feels convincing.",
+    "If the facts column is almost empty, that is useful information in itself: the next step is to learn more, not to decide."
+   ]
+  },
+  {
+   "h2": "Step 3. Ask “why?” several times",
+   "p": [
+    "A simple and well-known technique is to ask “why?” in a chain, often about five times, each time about the previous answer. The first answer usually describes the surface; the deeper ones point to something you can change.",
+    "Example: “Why was the report late? Because I started it two days before the deadline. Why so late? Because I was waiting for data from another department. Why did it arrive late? Because I asked for it only last week. Why only last week? Because the task was not in my plan, I kept it in my head.” Now the cause is no longer “I’m disorganised”, but a specific gap: requests for data are not planned in advance. That can be fixed.",
+    "Don’t aim for exactly five steps. Stop when you reach a cause you can influence. And if the chain splits, follow each branch separately: problems often have more than one cause."
+   ]
+  },
+  {
+   "h2": "Step 4. List several possible causes",
+   "p": [
+    "Before settling on one answer, give yourself a few alternatives. Useful questions:"
+   ],
+   "ul": [
+    "What else could explain the same facts?",
+    "What changed just before the problem started?",
+    "When does it not happen? What is different in those cases?",
+    "What part depends on me, what on other people, and what on circumstances?",
+    "What would a calm outsider notice that I might be missing?"
+   ]
+  },
+  {
+   "h2": "Step 5. Check the causes one by one",
+   "p": [
+    "Now turn the guesses into questions you can actually answer. Ask the person directly instead of guessing their motives. Look at your calendar instead of relying on memory. Try a small change and see whether the result changes too. If you suspect the report is late because data comes late, request the data earlier next time and watch what happens.",
+    "Some causes cannot be checked fully, and that is normal. In that case choose the most likely explanation that fits the facts and stay open to changing your mind."
+   ]
+  },
+  {
+   "h2": "Step 6. Choose one practical next step",
+   "p": [
+    "Analysis is useful only when it leads to action. Finish with one concrete step for the coming days: a question to ask, a reminder to set, a conversation to have, a habit to try for two weeks. If the next step involves a real choice between options, [How to make a hard decision](blog:how-to-make-a-hard-decision) and the book [The Right Choice](book:the-right-choice) can help with that part.",
+    "For questions that touch health, money or legal matters, use this method to prepare, not to replace a specialist: write down your facts and questions and take them to a doctor, lawyer or other professional."
+   ]
+  },
+  {
+   "h2": "A tool for structured questions",
+   "p": [
+    "Nikolay Shcherbakov is preparing the app [FIGURE OUT WHY](app:figure-out-why) for exactly this kind of work. It helps you structure information about a situation, explore possible causes, keep facts, assumptions and questions apart, prepare questions for further research and arrive at practical next steps. The app is currently in closed testing and is coming soon to Google Play. Until then, a notebook and the steps above work just as well."
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "How do I find the root cause of a problem?",
+   "a": "Describe what happened in neutral words, separate facts from guesses, ask “why?” several times and check each possible cause before you decide."
+  },
+  {
+   "q": "What is the 5 Whys method?",
+   "a": "It is a simple technique where you ask “why?” about the problem, then about each answer, usually around five times, until you reach a cause you can change."
+  },
+  {
+   "q": "Why does the same problem keep happening to me?",
+   "a": "Often because the explanation stopped at the surface or at a judgment like “I’m just like that”. A cause you can act on is usually more specific: a step, a habit or a missing agreement."
+  },
+  {
+   "q": "What if there is more than one cause?",
+   "a": "That is common. Follow each branch separately and start with the cause that is easiest to influence."
+  },
+  {
+   "q": "How do I stop overthinking while looking for the cause?",
+   "a": "Write things down, limit the analysis in time and finish with one concrete next step. Thinking on paper moves forward; thinking in your head tends to go in circles."
+  }
+ ],
+ "related": [
+  "figure-out-why",
+  "the-right-choice",
+  "head-heart"
+ ]
+}

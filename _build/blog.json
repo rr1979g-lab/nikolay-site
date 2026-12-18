@@ -1,6 +1,11 @@
 {
  "posts": [
   {
+   "slug": "how-to-understand-why-something-happens",
+   "slug_ru": "kak-ponyat-prichinu",
+   "date": "2026-12-18"
+  },
+  {
    "slug": "how-to-make-kombucha",
    "slug_ru": "kak-sdelat-kombuchu",
    "date": "2026-12-17"
