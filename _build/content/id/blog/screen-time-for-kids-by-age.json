@@ -75,14 +75,14 @@
     "Tulis aturannya dan tempel di tempat yang terlihat, agar tidak bergantung pada suasana hati siapa pun.",
     "Beri peringatan sepuluh menit sebelum screen time berakhir.",
     "Rencanakan kegiatan berikutnya: jalan-jalan, permainan, makan malam, buku.",
-    "Jadilah contoh: jika Anda sendiri perlu mengurangi scrolling, [PHONE DETOX](app:phone-detox) bisa membantu.",
+    "Jadilah contoh: jika Anda sendiri perlu mengurangi scrolling, [Phone Detox](app:phone-detox) bisa membantu.",
     "Tinjau ulang aturan setiap beberapa bulan seiring anak bertambah besar."
    ]
   },
   {
    "h2": "Peran aplikasi kontrol orang tua",
    "p": [
-    "Aturan lebih mudah dijalankan jika HP itu sendiri mendukungnya. Di [PARENT LOCK](app:parent-lock) Anda dapat membuat aturan penggunaan HP, memilih aplikasi yang diizinkan, dan mengatur waktu istirahat, misalnya untuk jam mengerjakan PR dan malam sebelum tidur. Dengan begitu, yang mengakhiri screen time adalah aturan yang sudah disepakati, bukan orang tua yang lelah dan mengulang perdebatan yang sama.",
+    "Aturan lebih mudah dijalankan jika HP itu sendiri mendukungnya. Di [Parent Lock](app:parent-lock) Anda dapat membuat aturan penggunaan HP, memilih aplikasi yang diizinkan, dan mengatur waktu istirahat, misalnya untuk jam mengerjakan PR dan malam sebelum tidur. Dengan begitu, yang mengakhiri screen time adalah aturan yang sudah disepakati, bukan orang tua yang lelah dan mengulang perdebatan yang sama.",
     "Mulailah dengan percakapan, bukan dengan pengaturan: jelaskan kepada anak apa yang Anda terapkan dan mengapa. Untuk ide pengaturan langkah demi langkah, lihat panduan kami tentang [kontrol orang tua di Android](blog:parental-controls-android)."
    ]
   },
@@ -112,7 +112,7 @@
   },
   {
    "q": "Bagaimana cara membatasi waktu main HP anak di Android?",
-   "a": "Sepakati aturannya dulu, lalu gunakan aplikasi kontrol orang tua. PARENT LOCK memungkinkan Anda membuat aturan penggunaan HP, memilih aplikasi yang diizinkan, dan mengatur waktu istirahat."
+   "a": "Sepakati aturannya dulu, lalu gunakan aplikasi kontrol orang tua. Parent Lock memungkinkan Anda membuat aturan penggunaan HP, memilih aplikasi yang diizinkan, dan mengatur waktu istirahat."
   }
  ],
  "related": [

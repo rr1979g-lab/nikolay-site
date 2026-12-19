@@ -75,14 +75,14 @@
     "Écrivez les règles et affichez-les bien en vue, pour qu’elles ne dépendent pas de l’humeur de chacun.",
     "Prévenez dix minutes avant la fin du temps d’écran.",
     "Prévoyez la suite : une promenade, un jeu, le dîner, un livre.",
-    "Montrez l’exemple : si vous devez vous-même moins scroller, [PHONE DETOX](app:phone-detox) peut vous aider.",
+    "Montrez l’exemple : si vous devez vous-même moins scroller, [Phone Detox](app:phone-detox) peut vous aider.",
     "Revoyez les règles tous les quelques mois, à mesure que votre enfant grandit."
    ]
   },
   {
    "h2": "Le rôle d’une application de contrôle parental",
    "p": [
-    "Une règle est plus facile à tenir quand le téléphone lui-même la soutient. Dans [PARENT LOCK](app:parent-lock), vous pouvez définir des règles d’utilisation du téléphone, choisir les applications autorisées et fixer des temps de repos, par exemple pendant les devoirs et le soir avant le coucher. C’est alors la règle convenue qui met fin au temps d’écran, et non un parent épuisé qui refait la même dispute.",
+    "Une règle est plus facile à tenir quand le téléphone lui-même la soutient. Dans [Parent Lock](app:parent-lock), vous pouvez définir des règles d’utilisation du téléphone, choisir les applications autorisées et fixer des temps de repos, par exemple pendant les devoirs et le soir avant le coucher. C’est alors la règle convenue qui met fin au temps d’écran, et non un parent épuisé qui refait la même dispute.",
     "Commencez par une discussion, pas par les réglages : expliquez à votre enfant ce que vous mettez en place et pourquoi. Pour des idées de configuration pas à pas, consultez notre guide du [contrôle parental sur Android](blog:parental-controls-android)."
    ]
   },
@@ -112,7 +112,7 @@
   },
   {
    "q": "Comment limiter le temps de téléphone de mon enfant sur Android ?",
-   "a": "Mettez-vous d’abord d’accord sur les règles, puis utilisez une application de contrôle parental. PARENT LOCK permet de définir des règles d’utilisation du téléphone, de choisir les applications autorisées et de fixer des temps de repos."
+   "a": "Mettez-vous d’abord d’accord sur les règles, puis utilisez une application de contrôle parental. Parent Lock permet de définir des règles d’utilisation du téléphone, de choisir les applications autorisées et de fixer des temps de repos."
   }
  ],
  "related": [

@@ -63,7 +63,7 @@
    "h2": "Passo 5: monitora il percorso, non solo la bilancia",
    "p": [
     "Il peso corporeo sale e scende di giorno in giorno per molti motivi, e pesarsi ogni giorno può facilmente diventare una fonte d’ansia. È molto più utile annotare ciò che fai davvero: una cena senza telefono, una passeggiata, un pasto cucinato a casa invece di uno spuntino a caso. Così vedi i progressi reali anche quando il numero sulla bilancia resta fermo.",
-    "Proprio per questo tipo di monitoraggio sereno, Nikolay Shcherbakov sta realizzando l’habit tracker [Quit & Build](app:perennial): crei le abitudini, segni ogni giorno e vedi crescere i tuoi risultati. Al momento è in fase di test chiuso e arriverà presto su Google Play. Per i principi generali su come mantenere una nuova routine, leggi la nostra guida [su come creare un'abitudine che duri](blog:how-to-build-a-habit)."
+    "Proprio per questo tipo di monitoraggio sereno, Nikolay Shcherbakov sta realizzando l’habit tracker [Habit Tracker](app:perennial): crei le abitudini, segni ogni giorno e vedi crescere i tuoi risultati. Al momento è in fase di test chiuso e arriverà presto su Google Play. Per i principi generali su come mantenere una nuova routine, leggi la nostra guida [su come creare un'abitudine che duri](blog:how-to-build-a-habit)."
    ]
   },
   {
@@ -100,7 +100,7 @@
   },
   {
    "q": "Esiste un’app per monitorare le abitudini sane?",
-   "a": "Nikolay Shcherbakov sta realizzando Quit & Build, un habit tracker per Android. Al momento è in fase di test chiuso e arriverà presto su Google Play."
+   "a": "Nikolay Shcherbakov sta realizzando Habit Tracker, un habit tracker per Android. Al momento è in fase di test chiuso e arriverà presto su Google Play."
   }
  ],
  "related": [

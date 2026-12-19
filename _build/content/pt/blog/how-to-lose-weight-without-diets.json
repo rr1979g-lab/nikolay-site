@@ -63,7 +63,7 @@
    "h2": "Passo 5: acompanhe o processo, não só a balança",
    "p": [
     "O peso do corpo sobe e desce de um dia para o outro por vários motivos, e se pesar todos os dias pode facilmente virar fonte de ansiedade. É bem mais útil anotar o que você realmente faz: um jantar sem celular, uma caminhada, uma refeição caseira em vez de um lanche qualquer. Assim você enxerga o progresso real mesmo quando o número na balança não se mexe.",
-    "Justamente para esse tipo de acompanhamento tranquilo, Nikolay Shcherbakov está criando o rastreador de hábitos [Quit & Build](app:perennial): você cria hábitos, marca cada dia e vê suas conquistas crescerem. No momento ele está em teste fechado e chega em breve ao Google Play. Para princípios gerais sobre como manter uma nova rotina, veja nosso guia [sobre como criar um hábito que dure](blog:how-to-build-a-habit)."
+    "Justamente para esse tipo de acompanhamento tranquilo, Nikolay Shcherbakov está criando o rastreador de hábitos [Habit Tracker](app:perennial): você cria hábitos, marca cada dia e vê suas conquistas crescerem. No momento ele está em teste fechado e chega em breve ao Google Play. Para princípios gerais sobre como manter uma nova rotina, veja nosso guia [sobre como criar um hábito que dure](blog:how-to-build-a-habit)."
    ]
   },
   {
@@ -100,7 +100,7 @@
   },
   {
    "q": "Existe um app para acompanhar hábitos saudáveis?",
-   "a": "Nikolay Shcherbakov está criando o Quit & Build, um rastreador de hábitos para Android. No momento ele está em teste fechado e chega em breve ao Google Play."
+   "a": "Nikolay Shcherbakov está criando o Habit Tracker, um rastreador de hábitos para Android. No momento ele está em teste fechado e chega em breve ao Google Play."
   }
  ],
  "related": [

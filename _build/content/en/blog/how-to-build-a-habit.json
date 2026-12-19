@@ -67,7 +67,7 @@
    "h2": "Apps that help you stay on track",
    "p": [
     "For more than 20 years Nikolay Shcherbakov has seen in his own life how small daily actions gradually change things — including more than 15 years of changing how he eats. He also noticed that we can feel inspired, learn something useful, and a few days later slip back into old patterns. That is why he builds apps that help new habits survive that moment.",
-    "[Quit & Build](app:perennial) is a habit tracker for Android: you create the habits you want to build, mark your progress every day and watch your achievements grow. [Life Compass](app:life-compass) suggests one small step each day in an important area of life — mind, relationships, finances, health — and shows how many days you have taken steps. Both apps are currently in closed testing and are coming soon to Google Play. Until then, a simple paper calendar in a visible place works perfectly well for marking your days."
+    "[Habit Tracker](app:perennial) is a habit tracker for Android: you create the habits you want to build, mark your progress every day and watch your achievements grow. [Life Compass](app:life-compass) suggests one small step each day in an important area of life — mind, relationships, finances, health — and shows how many days you have taken steps. Both apps are currently in closed testing and are coming soon to Google Play. Until then, a simple paper calendar in a visible place works perfectly well for marking your days."
    ]
   },
   {
@@ -96,7 +96,7 @@
   },
   {
    "q": "Do I need a habit tracker app?",
-   "a": "Not necessarily, but marking progress clearly helps you keep going. A paper calendar works, or an app like Quit & Build, which is coming soon to Google Play."
+   "a": "Not necessarily, but marking progress clearly helps you keep going. A paper calendar works, or an app like Habit Tracker, which is coming soon to Google Play."
   }
  ],
  "related": [

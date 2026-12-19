@@ -67,7 +67,7 @@
    "h2": "Yolda kalmanıza yardım eden uygulamalar",
    "p": [
     "Nikolay Shcherbakov 20 yılı aşkın süredir kendi hayatında küçük günlük adımların her şeyi nasıl yavaş yavaş değiştirdiğini görüyor; buna 15 yılı aşkın süredir beslenme biçimini değiştirmesi de dahil. Ayrıca ilham alabildiğimizi, faydalı bir şey öğrenebildiğimizi ve birkaç gün sonra yeniden eski kalıplara dönebildiğimizi fark etti. Bu yüzden yeni alışkanlıkların o anı atlatmasına yardım eden uygulamalar geliştiriyor.",
-    "[Quit & Build](app:perennial), Android için bir alışkanlık takip uygulamasıdır: kazanmak istediğiniz alışkanlıkları oluşturur, her gün ilerlemenizi işaretler ve başarılarınızın büyüdüğünü görürsünüz. [Life Compass](app:life-compass) her gün hayatın önemli bir alanında — zihin, ilişkiler, finans, sağlık — küçük bir adım önerir ve kaç gün adım attığınızı gösterir. İki uygulama da şu anda kapalı testte ve yakında Google Play’de olacak. O zamana kadar, görünür bir yere asılmış basit bir kâğıt takvim de günlerinizi işaretlemek için gayet iyi iş görür."
+    "[Habit Tracker](app:perennial), Android için bir alışkanlık takip uygulamasıdır: kazanmak istediğiniz alışkanlıkları oluşturur, her gün ilerlemenizi işaretler ve başarılarınızın büyüdüğünü görürsünüz. [Life Compass](app:life-compass) her gün hayatın önemli bir alanında — zihin, ilişkiler, finans, sağlık — küçük bir adım önerir ve kaç gün adım attığınızı gösterir. İki uygulama da şu anda kapalı testte ve yakında Google Play’de olacak. O zamana kadar, görünür bir yere asılmış basit bir kâğıt takvim de günlerinizi işaretlemek için gayet iyi iş görür."
    ]
   },
   {
@@ -96,7 +96,7 @@
   },
   {
    "q": "Alışkanlık takip uygulamasına ihtiyacım var mı?",
-   "a": "Şart değil, ama ilerlemeyi açıkça işaretlemek devam etmenize yardım eder. Kâğıt bir takvim de olur, yakında Google Play’de olacak Quit & Build gibi bir uygulama da."
+   "a": "Şart değil, ama ilerlemeyi açıkça işaretlemek devam etmenize yardım eder. Kâğıt bir takvim de olur, yakında Google Play’de olacak Habit Tracker gibi bir uygulama da."
   }
  ],
  "related": [

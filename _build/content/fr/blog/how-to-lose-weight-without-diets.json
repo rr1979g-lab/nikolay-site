@@ -63,7 +63,7 @@
    "h2": "Étape 5 : suivre le processus, pas seulement la balance",
    "p": [
     "Le poids varie d’un jour à l’autre pour de nombreuses raisons, et se peser chaque jour peut vite devenir une source d’anxiété. Il est bien plus utile de noter ce que vous faites réellement : un dîner sans téléphone, une promenade, un repas maison au lieu d’un grignotage au hasard. Ainsi, vous voyez de vrais progrès même quand le chiffre sur la balance ne bouge pas.",
-    "C’est précisément pour ce suivi serein que Nikolay Shcherbakov développe le suivi d’habitudes [Quit & Build](app:perennial) : vous y créez des habitudes, cochez chaque jour et voyez vos réussites s’accumuler. L’application est actuellement en test fermé et arrive bientôt sur Google Play. Pour les grands principes qui aident à tenir une nouvelle routine, consultez notre guide [comment prendre une habitude](blog:how-to-build-a-habit)."
+    "C’est précisément pour ce suivi serein que Nikolay Shcherbakov développe le suivi d’habitudes [Habit Tracker](app:perennial) : vous y créez des habitudes, cochez chaque jour et voyez vos réussites s’accumuler. L’application est actuellement en test fermé et arrive bientôt sur Google Play. Pour les grands principes qui aident à tenir une nouvelle routine, consultez notre guide [comment prendre une habitude](blog:how-to-build-a-habit)."
    ]
   },
   {
@@ -100,7 +100,7 @@
   },
   {
    "q": "Existe-t-il une application pour suivre ses bonnes habitudes ?",
-   "a": "Nikolay Shcherbakov développe Quit & Build, un suivi d’habitudes pour Android. L’application est actuellement en test fermé et arrive bientôt sur Google Play."
+   "a": "Nikolay Shcherbakov développe Habit Tracker, un suivi d’habitudes pour Android. L’application est actuellement en test fermé et arrive bientôt sur Google Play."
   }
  ],
  "related": [

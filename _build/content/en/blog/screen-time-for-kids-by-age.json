@@ -75,14 +75,14 @@
     "Write the rules down and put them somewhere visible, so they don’t depend on anyone’s mood.",
     "Give a warning ten minutes before screen time ends.",
     "Plan what comes next: a walk, a game, dinner, a book.",
-    "Be an example: if you need to cut down your own scrolling, [PHONE DETOX](app:phone-detox) can help.",
+    "Be an example: if you need to cut down your own scrolling, [Phone Detox](app:phone-detox) can help.",
     "Review the rules every few months as your child grows."
    ]
   },
   {
    "h2": "Where a parental control app fits in",
    "p": [
-    "A rule is easier to keep when the phone itself supports it. In [PARENT LOCK](app:parent-lock) you can set rules for phone use, choose which apps are allowed and set rest time, for example for homework hours and the evening before sleep. Then it is the agreed rule that ends screen time, not a tired parent having the same argument again.",
+    "A rule is easier to keep when the phone itself supports it. In [Parent Lock](app:parent-lock) you can set rules for phone use, choose which apps are allowed and set rest time, for example for homework hours and the evening before sleep. Then it is the agreed rule that ends screen time, not a tired parent having the same argument again.",
     "Start with a conversation, not the settings: explain to your child what you are introducing and why. For step-by-step setup ideas, see our guide to [parental controls on Android](blog:parental-controls-android)."
    ]
   },
@@ -112,7 +112,7 @@
   },
   {
    "q": "How can I limit my child’s phone time on Android?",
-   "a": "Agree on the rules first, then use a parental control app. PARENT LOCK lets you set rules for phone use, choose allowed apps and set rest time."
+   "a": "Agree on the rules first, then use a parental control app. Parent Lock lets you set rules for phone use, choose allowed apps and set rest time."
   }
  ],
  "related": [

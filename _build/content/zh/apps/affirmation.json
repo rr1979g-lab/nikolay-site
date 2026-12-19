@@ -1,15 +1,15 @@
 {
  "slug": "affirmation",
- "title": "每日积极暗示应用，提升自信：Affirmation",
- "description": "想改变消极的自我对话？Affirmation 提供积极语句和主题练习，帮助你增强自信与动力。可在 Android 上获取。",
- "h1": "Affirmation——帮你建立自信的每日积极暗示",
- "lead": "Affirmation 是 Nikolay Shcherbakov 开发的 Android 应用，内含积极语句和主题练习，帮助你建立自信、保持动力，更有觉知地面对自己的目标。",
+ "title": "每日积极暗示应用，提升自信：Daily Affirmations",
+ "description": "想改变消极的自我对话？Daily Affirmations 提供积极语句和主题练习，帮助你增强自信与动力。可在 Android 上获取。",
+ "h1": "Daily Affirmations——帮你建立自信的每日积极暗示",
+ "lead": "Daily Affirmations 是 Nikolay Shcherbakov 开发的 Android 应用，内含积极语句和主题练习，帮助你建立自信、保持动力，更有觉知地面对自己的目标。",
  "sections": [
   {
    "h2": "如何每天练习积极暗示",
    "p": [
     "脑海里的声音并不总是站在你这一边。“我做不到”“我不够好”“这不会成功”——这些话重复得太多，就开始像事实一样。积极暗示提供了一种简单的平衡：经常把注意力放在鼓舞人心的话语上，你所练习的想法就会慢慢改变。",
-    "关键在于“经常”。只读一遍某句话，作用很小；每天坚持一小段练习、一次次回到它，才能塑造你的思维习惯。Affirmation 应用就是为了让这种每日回归变得轻松而设计的。"
+    "关键在于“经常”。只读一遍某句话，作用很小；每天坚持一小段练习、一次次回到它，才能塑造你的思维习惯。Daily Affirmations 应用就是为了让这种每日回归变得轻松而设计的。"
    ]
   },
   {
@@ -31,7 +31,7 @@
   {
    "h2": "如何开始积极暗示练习",
    "ul": [
-    "在你的 Android 手机上从 Google Play 安装 Affirmation。",
+    "在你的 Android 手机上从 Google Play 安装 Daily Affirmations。",
     "选一个你当下最看重的主题，比如自信或动力。",
     "慢慢朗读这些语句，留意自己的感受。",
     "每天在固定的时间回到练习，例如早晨。",
@@ -43,7 +43,7 @@
    "p": [
     "多年来，积极暗示一直是 Nikolay Shcherbakov 个人练习的一部分，与冥想、呼吸练习和注意力技巧并行。他在著作 [Destiny by Design](book:destiny-to-order) 中讲述了这些经验，书中谈到每日意图的力量、对目标的专注，以及有意识地塑造思维习惯，并包含一个 30 天积极暗示计划。",
     "他发现，书里带来的灵感几天后就会淡去，除非练习融入日常生活。这款应用就是让积极暗示触手可及的方式，每天只需几分钟就能练习。",
-    "想让新习惯坚持下去，可以试试习惯追踪应用 [Quit & Build](app:perennial)；想以平静的心态开启一天，可以再加上 [Moment Now](app:moment-now) 中的短练习。"
+    "想让新习惯坚持下去，可以试试习惯追踪应用 [Habit Tracker](app:perennial)；想以平静的心态开启一天，可以再加上 [Moment Now](app:moment-now) 中的短练习。"
    ]
   }
  ],

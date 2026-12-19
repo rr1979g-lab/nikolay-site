@@ -75,14 +75,14 @@
     "Kuralları yazın ve görünür bir yere asın; böylece kimsenin ruh hâline bağlı kalmazlar.",
     "Ekran süresi bitmeden on dakika önce haber verin.",
     "Sonrasını planlayın: bir yürüyüş, bir oyun, akşam yemeği, bir kitap.",
-    "Örnek olun: kendi kaydırma alışkanlığınızı azaltmanız gerekiyorsa [PHONE DETOX](app:phone-detox) yardımcı olabilir.",
+    "Örnek olun: kendi kaydırma alışkanlığınızı azaltmanız gerekiyorsa [Phone Detox](app:phone-detox) yardımcı olabilir.",
     "Çocuğunuz büyüdükçe kuralları birkaç ayda bir gözden geçirin."
    ]
   },
   {
    "h2": "Ebeveyn denetimi uygulaması nerede devreye girer",
    "p": [
-    "Telefonun kendisi destek olduğunda kurala uymak daha kolaydır. [PARENT LOCK](app:parent-lock) ile telefon kullanımı için kurallar koyabilir, hangi uygulamalara izin verildiğini seçebilir ve örneğin ödev saatleri ve uyku öncesi akşam için dinlenme zamanı ayarlayabilirsiniz. Böylece ekran süresini, aynı tartışmayı yeniden yaşayan yorgun bir ebeveyn değil, birlikte kararlaştırılan kural bitirir.",
+    "Telefonun kendisi destek olduğunda kurala uymak daha kolaydır. [Parent Lock](app:parent-lock) ile telefon kullanımı için kurallar koyabilir, hangi uygulamalara izin verildiğini seçebilir ve örneğin ödev saatleri ve uyku öncesi akşam için dinlenme zamanı ayarlayabilirsiniz. Böylece ekran süresini, aynı tartışmayı yeniden yaşayan yorgun bir ebeveyn değil, birlikte kararlaştırılan kural bitirir.",
     "Ayarlarla değil, bir sohbetle başlayın: çocuğunuza neyi ve neden getirdiğinizi anlatın. Adım adım kurulum fikirleri için [Android’de ebeveyn denetimi](blog:parental-controls-android) rehberimize göz atın."
    ]
   },
@@ -112,7 +112,7 @@
   },
   {
    "q": "Android’de çocuğumun telefon süresini nasıl sınırlarım?",
-   "a": "Önce kurallarda anlaşın, sonra bir ebeveyn denetimi uygulaması kullanın. PARENT LOCK, telefon kullanımı için kurallar koymanızı, izin verilen uygulamaları seçmenizi ve dinlenme zamanı ayarlamanızı sağlar."
+   "a": "Önce kurallarda anlaşın, sonra bir ebeveyn denetimi uygulaması kullanın. Parent Lock, telefon kullanımı için kurallar koymanızı, izin verilen uygulamaları seçmenizi ve dinlenme zamanı ayarlamanızı sağlar."
   }
  ],
  "related": [

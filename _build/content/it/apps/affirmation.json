@@ -1,15 +1,15 @@
 {
  "slug": "affirmation",
- "title": "App di affermazioni positive per l'autostima: Affirmation",
- "description": "Vuoi sostituire il dialogo interiore negativo? Affirmation offre frasi positive e pratiche a tema per fiducia e motivazione. Scaricala su Android.",
- "h1": "Affirmation — affermazioni quotidiane per la fiducia in te stesso",
- "lead": "Affirmation è un'app Android di Nikolay Shcherbakov con frasi positive e pratiche a tema. Ti aiuta a costruire fiducia, a restare motivato e ad affrontare i tuoi obiettivi con più consapevolezza.",
+ "title": "App di affermazioni positive per l'autostima: Daily Affirmations",
+ "description": "Vuoi sostituire il dialogo interiore negativo? Daily Affirmations offre frasi positive e pratiche a tema per fiducia e motivazione. Scaricala su Android.",
+ "h1": "Daily Affirmations — affermazioni quotidiane per la fiducia in te stesso",
+ "lead": "Daily Affirmations è un'app Android di Nikolay Shcherbakov con frasi positive e pratiche a tema. Ti aiuta a costruire fiducia, a restare motivato e ad affrontare i tuoi obiettivi con più consapevolezza.",
  "sections": [
   {
    "h2": "Come usare le affermazioni ogni giorno",
    "p": [
     "La voce nella tua testa non è sempre dalla tua parte. Non ci riesco, non sono abbastanza, non funzionerà: queste frasi si ripetono così spesso che iniziano a sembrare fatti. Le affermazioni offrono un semplice contrappeso. Dedicando regolarmente attenzione a frasi incoraggianti, cambi a poco a poco i pensieri che alleni.",
-    "La parola chiave è regolarmente. Una sola affermazione letta una volta cambia poco. Una breve pratica quotidiana, ripresa ancora e ancora, è ciò che plasma le tue abitudini di pensiero. L'app Affirmation è pensata per rendere facile questo ritorno quotidiano."
+    "La parola chiave è regolarmente. Una sola affermazione letta una volta cambia poco. Una breve pratica quotidiana, ripresa ancora e ancora, è ciò che plasma le tue abitudini di pensiero. L'app Daily Affirmations è pensata per rendere facile questo ritorno quotidiano."
    ]
   },
   {
@@ -31,7 +31,7 @@
   {
    "h2": "Come iniziare una pratica di affermazioni",
    "ul": [
-    "Installa Affirmation da Google Play sul tuo telefono Android.",
+    "Installa Daily Affirmations da Google Play sul tuo telefono Android.",
     "Scegli un tema importante per te in questo momento, come la fiducia o la motivazione.",
     "Leggi le frasi lentamente e osserva come ti fanno sentire.",
     "Torna alla tua pratica alla stessa ora ogni giorno, per esempio al mattino.",
@@ -43,7 +43,7 @@
    "p": [
     "Le affermazioni fanno parte della pratica di Nikolay Shcherbakov da molti anni, insieme a meditazione, respirazione e tecniche di attenzione. Racconta questa esperienza nel libro [Destiny by Design](book:destiny-to-order), che parla del potere delle intenzioni quotidiane, dell'attenzione ai propri obiettivi e del modellare consapevolmente le proprie abitudini di pensiero, e include un programma di affermazioni di 30 giorni.",
     "Ha notato che l'ispirazione di un libro svanisce dopo pochi giorni se la pratica non entra nella vita di tutti i giorni. L'app è il suo modo di tenere le affermazioni a portata di mano, così che qualche minuto di pratica trovi posto in qualsiasi giornata.",
-    "Per mantenere la nuova routine, prova il tracker di abitudini [Quit & Build](app:perennial) e, per iniziare la giornata con la mente calma, aggiungi una breve pratica di [Moment Now](app:moment-now)."
+    "Per mantenere la nuova routine, prova il tracker di abitudini [Habit Tracker](app:perennial) e, per iniziare la giornata con la mente calma, aggiungi una breve pratica di [Moment Now](app:moment-now)."
    ]
   }
  ],

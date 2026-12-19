@@ -2,7 +2,7 @@
  "slug": "how-to-wean-a-child-off-the-phone",
  "date": "2026-11-25",
  "title": "Çocuğu Telefondan Uzaklaştırma: Yaşa Göre İpuçları",
- "description": "Çocuğunuzu her gün kavga etmeden telefondan nasıl uzaklaştırırsınız: küçük çocuklar, öğrenciler ve gençler için ne işe yarar, aile kuralları ve PARENT LOCK.",
+ "description": "Çocuğunuzu her gün kavga etmeden telefondan nasıl uzaklaştırırsınız: küçük çocuklar, öğrenciler ve gençler için ne işe yarar, aile kuralları ve Parent Lock.",
  "h1": "Çocuğu telefondan uzaklaştırmak: yaşa göre bir plan",
  "lead": "Telefonu elinden almak kolaydır. Çocuğun telefona kendiliğinden daha az uzanmasını sağlamak ise çok daha zordur. Bu yazıda çocukların ekrana neden bu kadar bağlandığını, farklı yaşlarda neyin işe yaradığını ve her akşam kavga etmeden nasıl kural koyabileceğinizi bulacaksınız.",
  "sections": [
@@ -17,7 +17,7 @@
    "h2": "İşe kendi alışkanlıklarınıza bakarak başlayın",
    "p": [
     "Çocuklar sözleri değil, davranışları taklit eder. Yetişkinler yemekte telefona bakıyor ve elinde telefonla uyuyakalıyorsa \"bırak artık şu ekranı\" kuralı boş kalır. Çocuğunuza sınır koymadan önce birkaç gün boyunca kendi telefon alışkanlıklarınızı dürüstçe gözlemleyin.",
-    "Tüm aile için kurallar üzerinde anlaşmak işe yarar: sofrada telefon yok, telefonlar gece yatak odasının dışında şarj olur, her gün herkes için ortak bir ekransız saat. Kendi telefonunuzu bırakmakta zorlanıyorsanız [PHONE DETOX](app:phone-detox) yardımcı olabilir: dikkat dağıtıcıları azaltmak, önemli şeylere zaman ayırmak ve ne kadar zaman kazandığınızı göstermek için tasarlandı."
+    "Tüm aile için kurallar üzerinde anlaşmak işe yarar: sofrada telefon yok, telefonlar gece yatak odasının dışında şarj olur, her gün herkes için ortak bir ekransız saat. Kendi telefonunuzu bırakmakta zorlanıyorsanız [Phone Detox](app:phone-detox) yardımcı olabilir: dikkat dağıtıcıları azaltmak, önemli şeylere zaman ayırmak ve ne kadar zaman kazandığınızı göstermek için tasarlandı."
    ]
   },
   {
@@ -38,7 +38,7 @@
    "h2": "İlkokul çağındaki çocuklar (7–11 yaş): net kurallar ve dinlenme zamanı",
    "p": [
     "Çocuğa ilk telefonu genellikle bu dönemde alınır ve kurallar üzerinde anlaşmak için en iyi zaman da budur. Yerleşmiş alışkanlıkları sonradan değiştirmek çok daha zordur. Birlikte oturun ve telefonun ne zaman kullanılabileceğine, ne zaman kenarda duracağına karar verin: ödev yaparken, yemekte, yatmadan bir saat önce ve gece boyunca. Hangi uygulamalara izin verildiğini ve yeni bir uygulamanın nasıl isteneceğini de kararlaştırın.",
-    "Kurallar yetişkinlerin keyfine göre değil, her gün aynı olmalı. Bir ebeveyn denetimi uygulaması bunları korumanıza yardımcı olabilir. [PARENT LOCK](app:parent-lock) ile telefon kullanım kuralları belirleyebilir, izin verilen uygulamaları seçebilir ve örneğin ödev ve uyku için dinlenme zamanı ayarlayabilirsiniz. Böylece \"sert\" olan anne ya da baba değil, yapılan anlaşma olur. Kurulum ayrıntıları için [Android'de ebeveyn denetimi](blog:parental-controls-android) rehberimize göz atın."
+    "Kurallar yetişkinlerin keyfine göre değil, her gün aynı olmalı. Bir ebeveyn denetimi uygulaması bunları korumanıza yardımcı olabilir. [Parent Lock](app:parent-lock) ile telefon kullanım kuralları belirleyebilir, izin verilen uygulamaları seçebilir ve örneğin ödev ve uyku için dinlenme zamanı ayarlayabilirsiniz. Böylece \"sert\" olan anne ya da baba değil, yapılan anlaşma olur. Kurulum ayrıntıları için [Android'de ebeveyn denetimi](blog:parental-controls-android) rehberimize göz atın."
    ]
   },
   {
@@ -108,7 +108,7 @@
   },
   {
    "q": "Ebeveyn denetimi uygulaması nasıl yardımcı olur?",
-   "a": "Kararlaştırdığınız kuralları destekler: PARENT LOCK ile telefon kullanım kuralları belirleyebilir, izin verilen uygulamaları seçebilir ve dinlenme zamanı ayarlayabilirsiniz. Ama işe ayarlarla değil, bir konuşmayla başlayın."
+   "a": "Kararlaştırdığınız kuralları destekler: Parent Lock ile telefon kullanım kuralları belirleyebilir, izin verilen uygulamaları seçebilir ve dinlenme zamanı ayarlayabilirsiniz. Ama işe ayarlarla değil, bir konuşmayla başlayın."
   },
   {
    "q": "Çocuğa kaç yaşında telefon alınmalı?",

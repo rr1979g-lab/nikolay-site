@@ -63,7 +63,7 @@
    "h2": "Step 5: track the process, not just the scale",
    "p": [
     "Body weight goes up and down from day to day for many reasons, and weighing yourself daily can easily become a source of anxiety. It is far more useful to note what you actually do: a dinner without your phone, a walk, a home-cooked meal instead of a random snack. That way you see real progress even when the number on the scale stands still.",
-    "For exactly this kind of calm tracking, Nikolay Shcherbakov is making the habit tracker [Quit & Build](app:perennial): you create habits, mark each day and watch your achievements grow. It is currently in closed testing and is coming soon to Google Play. For general principles on sticking with a new routine, see our guide on [how to build a habit](blog:how-to-build-a-habit)."
+    "For exactly this kind of calm tracking, Nikolay Shcherbakov is making the habit tracker [Habit Tracker](app:perennial): you create habits, mark each day and watch your achievements grow. It is currently in closed testing and is coming soon to Google Play. For general principles on sticking with a new routine, see our guide on [how to build a habit](blog:how-to-build-a-habit)."
    ]
   },
   {
@@ -100,7 +100,7 @@
   },
   {
    "q": "Is there an app for tracking healthy habits?",
-   "a": "Nikolay Shcherbakov is making Quit & Build, a habit tracker for Android. It is currently in closed testing and is coming soon to Google Play."
+   "a": "Nikolay Shcherbakov is making Habit Tracker, a habit tracker for Android. It is currently in closed testing and is coming soon to Google Play."
   }
  ],
  "related": [

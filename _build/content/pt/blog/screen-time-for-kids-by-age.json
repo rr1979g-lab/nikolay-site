@@ -75,14 +75,14 @@
     "Escreva as regras e coloque-as em um lugar visível, para que não dependam do humor de ninguém.",
     "Avise dez minutos antes de o tempo de tela acabar.",
     "Planeje o que vem depois: um passeio, um jogo, o jantar, um livro.",
-    "Dê o exemplo: se você precisa diminuir a própria rolagem de tela, o [PHONE DETOX](app:phone-detox) pode ajudar.",
+    "Dê o exemplo: se você precisa diminuir a própria rolagem de tela, o [Phone Detox](app:phone-detox) pode ajudar.",
     "Revise as regras a cada poucos meses, conforme seu filho cresce."
    ]
   },
   {
    "h2": "Onde entra um app de controle parental",
    "p": [
-    "Uma regra é mais fácil de cumprir quando o próprio celular ajuda. No [PARENT LOCK](app:parent-lock) você pode definir regras de uso do celular, escolher quais apps são permitidos e definir horários de descanso, por exemplo para a hora da lição de casa e a noite antes de dormir. Assim, quem encerra o tempo de tela é a regra combinada, não um pai ou uma mãe cansados repetindo a mesma discussão.",
+    "Uma regra é mais fácil de cumprir quando o próprio celular ajuda. No [Parent Lock](app:parent-lock) você pode definir regras de uso do celular, escolher quais apps são permitidos e definir horários de descanso, por exemplo para a hora da lição de casa e a noite antes de dormir. Assim, quem encerra o tempo de tela é a regra combinada, não um pai ou uma mãe cansados repetindo a mesma discussão.",
     "Comece com uma conversa, não pelas configurações: explique ao seu filho o que você está introduzindo e por quê. Para ideias de configuração passo a passo, veja nosso guia de [controle parental no Android](blog:parental-controls-android)."
    ]
   },
@@ -112,7 +112,7 @@
   },
   {
    "q": "Como limitar o tempo de celular do meu filho no Android?",
-   "a": "Primeiro combinem as regras, depois use um app de controle parental. O PARENT LOCK permite definir regras de uso do celular, escolher os apps permitidos e definir horários de descanso."
+   "a": "Primeiro combinem as regras, depois use um app de controle parental. O Parent Lock permite definir regras de uso do celular, escolher os apps permitidos e definir horários de descanso."
   }
  ],
  "related": [

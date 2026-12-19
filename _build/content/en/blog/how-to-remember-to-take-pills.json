@@ -43,7 +43,7 @@
    "h2": "Set reminders on your phone",
    "p": [
     "An alarm or a reminder app takes the load off your memory. Set it once, and the phone reminds you at the right time. A few details make reminders actually work:",
-    "If you want a dedicated tool, my app [VOVREMYA](app:pill-reminder) is made for exactly this: you create schedules for pills, vitamins and other regular tasks and get reminders on time, with everything in one place. It is currently in closed testing and is coming soon to Google Play. Until then, the standard alarm or calendar on your phone will do the job."
+    "If you want a dedicated tool, my app [Vovremya](app:pill-reminder) is made for exactly this: you create schedules for pills, vitamins and other regular tasks and get reminders on time, with everything in one place. It is currently in closed testing and is coming soon to Google Play. Until then, the standard alarm or calendar on your phone will do the job."
    ],
    "ul": [
     "Give each reminder a clear name: not just \"pills\" but the name of the medicine and the dose your doctor prescribed.",
@@ -56,7 +56,7 @@
    "h2": "Keep a simple log",
    "p": [
     "A tick in a calendar, a note on the fridge or a line in your notes app — any record removes the doubt \"did I or didn't I\". It also helps at a doctor's appointment: you can say honestly how regularly you took the medicine and when you missed doses.",
-    "A log turns taking pills into a small daily habit you can see. Seeing a row of ticks is motivating in itself; the same principle is used in the habit tracker [QUIT & BUILD](app:perennial), which is also coming soon to Google Play."
+    "A log turns taking pills into a small daily habit you can see. Seeing a row of ticks is motivating in itself; the same principle is used in the habit tracker [Habit Tracker](app:perennial), which is also coming soon to Google Play."
    ]
   },
   {
@@ -93,7 +93,7 @@
   },
   {
    "q": "Is there an app that reminds you to take pills?",
-   "a": "Yes, many phones have built-in alarms and reminders, and there are dedicated apps. VOVREMYA, an app for schedules and timely reminders, is coming soon to Google Play."
+   "a": "Yes, many phones have built-in alarms and reminders, and there are dedicated apps. Vovremya, an app for schedules and timely reminders, is coming soon to Google Play."
   },
   {
    "q": "How can I help an elderly parent remember their medicine?",

@@ -43,7 +43,7 @@
    "h2": "Programmez des rappels sur votre téléphone",
    "p": [
     "Une alarme ou une application de rappel soulage votre mémoire. Vous la réglez une fois, et le téléphone vous prévient au bon moment. Quelques détails font que les rappels fonctionnent vraiment :",
-    "Si vous voulez un outil dédié, mon application [VOVREMYA](app:pill-reminder) est faite exactement pour cela : vous créez des plannings pour vos médicaments, vitamines et autres tâches régulières et recevez vos rappels à l'heure, le tout au même endroit. Elle est actuellement en test fermé et arrive bientôt sur Google Play. En attendant, l'alarme ou le calendrier de votre téléphone feront très bien l'affaire."
+    "Si vous voulez un outil dédié, mon application [Vovremya](app:pill-reminder) est faite exactement pour cela : vous créez des plannings pour vos médicaments, vitamines et autres tâches régulières et recevez vos rappels à l'heure, le tout au même endroit. Elle est actuellement en test fermé et arrive bientôt sur Google Play. En attendant, l'alarme ou le calendrier de votre téléphone feront très bien l'affaire."
    ],
    "ul": [
     "Donnez à chaque rappel un nom clair : pas seulement « médicaments », mais le nom du médicament et la dose prescrite par votre médecin.",
@@ -56,7 +56,7 @@
    "h2": "Tenez un petit journal de prise",
    "p": [
     "Une coche dans un calendrier, un mot sur le frigo ou une ligne dans votre application de notes : n'importe quelle trace lève le doute « l'ai-je pris ou non ? ». C'est aussi utile chez le médecin : vous pouvez dire honnêtement à quelle régularité vous avez pris le traitement et quand vous avez oublié des prises.",
-    "Un journal transforme la prise de médicaments en une petite habitude quotidienne visible. Voir une série de coches motive en soi ; c'est le même principe que celui du suivi d'habitudes [QUIT & BUILD](app:perennial), qui arrive lui aussi bientôt sur Google Play."
+    "Un journal transforme la prise de médicaments en une petite habitude quotidienne visible. Voir une série de coches motive en soi ; c'est le même principe que celui du suivi d'habitudes [Habit Tracker](app:perennial), qui arrive lui aussi bientôt sur Google Play."
    ]
   },
   {
@@ -93,7 +93,7 @@
   },
   {
    "q": "Existe-t-il une application pour penser à prendre ses médicaments ?",
-   "a": "Oui, la plupart des téléphones ont des alarmes et rappels intégrés, et il existe des applications dédiées. VOVREMYA, une application de plannings et de rappels à l'heure, arrive bientôt sur Google Play."
+   "a": "Oui, la plupart des téléphones ont des alarmes et rappels intégrés, et il existe des applications dédiées. Vovremya, une application de plannings et de rappels à l'heure, arrive bientôt sur Google Play."
   },
   {
    "q": "Comment aider un parent âgé à ne pas oublier ses médicaments ?",

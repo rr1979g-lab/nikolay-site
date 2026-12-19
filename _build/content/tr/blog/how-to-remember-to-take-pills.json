@@ -43,7 +43,7 @@
    "h2": "Telefonunuza hatırlatıcı kurun",
    "p": [
     "Bir alarm ya da hatırlatma uygulaması hafızanızın yükünü alır. Bir kez ayarlarsınız, telefon doğru zamanda size hatırlatır. Birkaç ayrıntı hatırlatıcıların gerçekten işe yaramasını sağlar:",
-    "Özel bir araç isterseniz, uygulamam [VOVREMYA](app:pill-reminder) tam olarak bunun için tasarlandı: ilaçlar, vitaminler ve diğer düzenli işler için programlar oluşturur, hatırlatmaları zamanında alırsınız; her şey tek bir yerde. Şu anda kapalı testte ve yakında Google Play'de olacak. O zamana kadar telefonunuzdaki standart alarm ya da takvim de işinizi görür."
+    "Özel bir araç isterseniz, uygulamam [Vovremya](app:pill-reminder) tam olarak bunun için tasarlandı: ilaçlar, vitaminler ve diğer düzenli işler için programlar oluşturur, hatırlatmaları zamanında alırsınız; her şey tek bir yerde. Şu anda kapalı testte ve yakında Google Play'de olacak. O zamana kadar telefonunuzdaki standart alarm ya da takvim de işinizi görür."
    ],
    "ul": [
     "Her hatırlatıcıya net bir ad verin: sadece \"ilaç\" değil, ilacın adını ve doktorunuzun yazdığı dozu yazın.",
@@ -56,7 +56,7 @@
    "h2": "Basit bir kayıt tutun",
    "p": [
     "Takvimde bir işaret, buzdolabında bir not ya da not uygulamanızda bir satır: her türlü kayıt \"içtim mi, içmedim mi\" şüphesini ortadan kaldırır. Doktor randevusunda da işe yarar: ilacı ne kadar düzenli aldığınızı ve hangi dozları atladığınızı dürüstçe söyleyebilirsiniz.",
-    "Kayıt, ilaç almayı görebildiğiniz küçük bir günlük alışkanlığa dönüştürür. Art arda dizilmiş işaretleri görmek başlı başına motive edicidir; aynı ilke, yine yakında Google Play'de olacak alışkanlık takip uygulaması [QUIT & BUILD](app:perennial) içinde de kullanılıyor."
+    "Kayıt, ilaç almayı görebildiğiniz küçük bir günlük alışkanlığa dönüştürür. Art arda dizilmiş işaretleri görmek başlı başına motive edicidir; aynı ilke, yine yakında Google Play'de olacak alışkanlık takip uygulaması [Habit Tracker](app:perennial) içinde de kullanılıyor."
    ]
   },
   {
@@ -93,7 +93,7 @@
   },
   {
    "q": "İlaç hatırlatan bir uygulama var mı?",
-   "a": "Evet, birçok telefonda yerleşik alarm ve hatırlatıcılar var, ayrıca bu işe özel uygulamalar da bulunuyor. Programlar ve zamanında hatırlatmalar için bir uygulama olan VOVREMYA yakında Google Play'de olacak."
+   "a": "Evet, birçok telefonda yerleşik alarm ve hatırlatıcılar var, ayrıca bu işe özel uygulamalar da bulunuyor. Programlar ve zamanında hatırlatmalar için bir uygulama olan Vovremya yakında Google Play'de olacak."
   },
   {
    "q": "Yaşlı annemin ya da babamın ilaçlarını hatırlamasına nasıl yardım edebilirim?",

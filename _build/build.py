@@ -29,13 +29,10 @@ BLOG_SLUGS = [p["slug"] for p in _BLOG]
 BLOG_SLUGS_RU = [p["slug_ru"] for p in _BLOG]
 APP_CAT = ["EducationalApplication", "HealthApplication", "HealthApplication", "LifestyleApplication", "LifestyleApplication", "LifestyleApplication", "LifestyleApplication",
            "EducationalApplication", "HealthApplication", "HealthApplication", "LifestyleApplication", "LifestyleApplication", "LifestyleApplication", "LifestyleApplication", "MultimediaApplication", "LifestyleApplication"]
-FULL_NAMES = ["Intuition Trainer: Grow Your Mind", "MOMENT NOW: Mindfulness", "BREATH PRANA MOMENT", "Head & Heart: Decision Helper",
-              "PHONE DETOX", "Habit Tracker: Quit & Build", "Affirmation Daily Affirmations", "Figure out why? AI explainer",
-              "FreeAgain: Quit Vape & Habits", "Vovremya Reminders", "Parent Lock: Parental Control", "FERMENT LAB: Fermentation",
-              "My Fridge: Smart Recipes", "Life Compass: Self Improvement", "Frame AI: Video Editor"]
+FULL_NAMES = ["Intuition Trainer: Psychic ESP", "Moment Now: Mindfulness Bell", "Breathing Exercises – Prana", "Decision Maker: Head & Heart", "Phone Detox: Block Apps, Focus", "Habit Tracker: Quit Bad Habits", "Daily Affirmations: Positive", "Why? AI Contract Checker", "FreeAgain: Quit Vape & Smoking", "Vovremya: Daily Reminders App", "Parent Lock: Parental Control", "FERMENT LAB: Sourdough Starter", "My Fridge: Leftover Recipes", "Life Compass: Personal Growth", "Frame AI: Video Editor & Maker", "Soul Code: Astrology Horoscope"]
 SOON_SLUGS = set()  # all apps are live on Google Play (2026-12-19); add a slug here while an app is in closed testing
 SOON_TXT = json.load(open(os.path.join(B, "soon.json"), encoding="utf-8"))
-FREE_APPS = {1, 2}  # MOMENT NOW, BREATH PRANA MOMENT (as on the site)
+FREE_APPS = {1, 2}  # Moment Now, Breathing Exercises – Prana (as on the site)
 
 SEO2 = json.load(open(os.path.join(B, "seo2", "strings.json"), encoding="utf-8"))
 LEGAL = json.load(open(os.path.join(B, "seo2", "legal.json"), encoding="utf-8"))
@@ -976,7 +973,7 @@ def build_llms():
     for k, slug in enumerate(APP_SLUGS):
         a = META["apps"][k]; tx = META["app_txt"]["en"][k]
         soon = " (coming soon)" if slug in SOON_SLUGS else ""
-        free = " Free." if a["n"] in ("MOMENT NOW", "BREATH PRANA MOMENT") else ""
+        free = " Free." if k in FREE_APPS else ""
         L.append(f"- [{a['n']}]({SITE}{url_item('en', 'apps', k)}){soon}: {tx['head'].rstrip('.')}. {tx['desc']}{free}")
     L += ["", "## Books", ""]
     for k, slug in enumerate(BOOK_SLUGS):

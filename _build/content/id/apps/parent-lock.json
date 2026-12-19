@@ -1,19 +1,19 @@
 {
  "slug": "parent-lock",
- "title": "Aplikasi Kontrol Orang Tua untuk Android — PARENT LOCK",
- "description": "PARENT LOCK, aplikasi kontrol orang tua untuk Android: atur aturan ponsel anak, pilih aplikasi yang diizinkan, dan jadwalkan waktu istirahat. Di Google Play.",
- "h1": "PARENT LOCK — kontrol orang tua untuk ponsel Android anak Anda",
- "lead": "Khawatir anak terlalu lama di depan layar? PARENT LOCK membantu Anda membuat aturan yang jelas untuk pemakaian ponsel, menentukan aplikasi yang diizinkan, dan menyediakan waktu untuk beristirahat.",
+ "title": "Aplikasi Kontrol Orang Tua untuk Android — Parent Lock",
+ "description": "Parent Lock, aplikasi kontrol orang tua untuk Android: atur aturan ponsel anak, pilih aplikasi yang diizinkan, dan jadwalkan waktu istirahat. Di Google Play.",
+ "h1": "Parent Lock — kontrol orang tua untuk ponsel Android anak Anda",
+ "lead": "Khawatir anak terlalu lama di depan layar? Parent Lock membantu Anda membuat aturan yang jelas untuk pemakaian ponsel, menentukan aplikasi yang diizinkan, dan menyediakan waktu untuk beristirahat.",
  "sections": [
   {
    "h2": "Apa yang seharusnya dilakukan aplikasi kontrol orang tua di Android",
    "p": [
     "Ponsel pintar memberi anak banyak hal: gim, video, obrolan, tugas sekolah, dan arus notifikasi yang tak putus. Tanpa aturan apa pun, beberapa menit mudah berubah menjadi satu malam penuh, dan obrolan keluarga tentang hal itu bisa cepat berubah menjadi pertengkaran.",
-    "PARENT LOCK dibuat untuk orang tua yang menginginkan aturan sederhana dan dapat diprediksi, bukan pertengkaran setiap hari. Idenya bukan merampas ponsel, melainkan menyepakati cara memakainya dan membiarkan aplikasi membantu Anda menjaga kesepakatan itu."
+    "Parent Lock dibuat untuk orang tua yang menginginkan aturan sederhana dan dapat diprediksi, bukan pertengkaran setiap hari. Idenya bukan merampas ponsel, melainkan menyepakati cara memakainya dan membiarkan aplikasi membantu Anda menjaga kesepakatan itu."
    ]
   },
   {
-   "h2": "Fitur utama PARENT LOCK",
+   "h2": "Fitur utama Parent Lock",
    "p": [
     "Aplikasi ini berfokus pada tiga hal yang paling sering diminta orang tua:"
    ],
@@ -27,14 +27,14 @@
   {
    "h2": "Cocok untuk siapa",
    "p": [
-    "PARENT LOCK untuk orang tua dari anak yang sudah punya ponsel Android sendiri atau memakai perangkat keluarga. Cocok bagi keluarga yang ingin membatasi waktu layar anak dengan lembut, selangkah demi selangkah, dan lebih menyukai pengaturan yang tenang dan jelas daripada dasbor yang rumit.",
+    "Parent Lock untuk orang tua dari anak yang sudah punya ponsel Android sendiri atau memakai perangkat keluarga. Cocok bagi keluarga yang ingin membatasi waktu layar anak dengan lembut, selangkah demi selangkah, dan lebih menyukai pengaturan yang tenang dan jelas daripada dasbor yang rumit.",
     "Aplikasi ini juga berguna ketika anak mendapat ponsel pertamanya: jauh lebih mudah menyepakati aturan di awal daripada mengubah kebiasaan belakangan."
    ]
   },
   {
-   "h2": "Cara mengatur kontrol orang tua di Android dengan PARENT LOCK",
+   "h2": "Cara mengatur kontrol orang tua di Android dengan Parent Lock",
    "ul": [
-    "Pasang PARENT LOCK dari Google Play di ponsel yang dipakai anak Anda.",
+    "Pasang Parent Lock dari Google Play di ponsel yang dipakai anak Anda.",
     "Bicaralah dulu dengan anak: jelaskan aturan apa yang Anda terapkan dan mengapa.",
     "Pilih aplikasi yang diizinkan dan tentukan bagaimana aplikasi lainnya ditangani.",
     "Atur waktu istirahat yang sesuai dengan keseharian keluarga Anda — misalnya malam hari sebelum tidur atau jam mengerjakan PR.",
@@ -45,32 +45,32 @@
    "h2": "Beberapa tips membatasi waktu layar",
    "p": [
     "Aturan paling efektif bila jelas dan sama setiap hari. Jelaskan sebelumnya, tepati kata-kata Anda, dan jadilah teladan: anak-anak juga memperhatikan cara orang dewasa memakai ponselnya.",
-    "Jika Anda ingin mengurangi gangguan dari ponsel Anda sendiri, coba [PHONE DETOX](app:phone-detox), dan baca panduan kami tentang [kontrol orang tua di Android](blog:parental-controls-android) untuk ide lainnya."
+    "Jika Anda ingin mengurangi gangguan dari ponsel Anda sendiri, coba [Phone Detox](app:phone-detox), dan baca panduan kami tentang [kontrol orang tua di Android](blog:parental-controls-android) untuk ide lainnya."
    ]
   },
   {
-   "h2": "Mengapa saya membuat PARENT LOCK",
+   "h2": "Mengapa saya membuat Parent Lock",
    "p": [
-    "Saya Nikolay Shcherbakov. Selama lebih dari 20 tahun saya menjalani meditasi, teknik perhatian, dan pengamatan diri, dan saya telah melihat betapa kuat ponsel menarik perhatian dari kehidupan nyata. Aplikasi-aplikasi saya dimaksudkan untuk mengubah gagasan yang berguna menjadi langkah sehari-hari yang sederhana. PARENT LOCK lahir dari prinsip yang sama: aturan kecil yang konsisten membantu anak menjaga keseimbangan yang lebih sehat dengan layar."
+    "Saya Nikolay Shcherbakov. Selama lebih dari 20 tahun saya menjalani meditasi, teknik perhatian, dan pengamatan diri, dan saya telah melihat betapa kuat ponsel menarik perhatian dari kehidupan nyata. Aplikasi-aplikasi saya dimaksudkan untuk mengubah gagasan yang berguna menjadi langkah sehari-hari yang sederhana. Parent Lock lahir dari prinsip yang sama: aturan kecil yang konsisten membantu anak menjaga keseimbangan yang lebih sehat dengan layar."
    ]
   }
  ],
  "faq": [
   {
    "q": "Bagaimana cara mengatur kontrol orang tua di ponsel Android?",
-   "a": "Pasang PARENT LOCK dari Google Play di ponsel anak Anda, pilih aplikasi yang diizinkan, dan atur waktu istirahat. Lalu jelaskan aturannya kepada anak dan sesuaikan dari waktu ke waktu."
+   "a": "Pasang Parent Lock dari Google Play di ponsel anak Anda, pilih aplikasi yang diizinkan, dan atur waktu istirahat. Lalu jelaskan aturannya kepada anak dan sesuaikan dari waktu ke waktu."
   },
   {
    "q": "Bisakah saya memilih aplikasi mana yang boleh dipakai anak saya?",
-   "a": "Bisa. PARENT LOCK memungkinkan Anda memilih aplikasi yang diizinkan dan mengatur akses ke aplikasi di ponsel anak Anda."
+   "a": "Bisa. Parent Lock memungkinkan Anda memilih aplikasi yang diizinkan dan mengatur akses ke aplikasi di ponsel anak Anda."
   },
   {
    "q": "Bagaimana cara membatasi waktu layar anak saya?",
-   "a": "Atur waktu istirahat di PARENT LOCK untuk jam-jam ketika ponsel tidak boleh dipakai, seperti sebelum tidur atau saat mengerjakan PR. Aturan yang konsisten lebih berhasil daripada larangan sesekali."
+   "a": "Atur waktu istirahat di Parent Lock untuk jam-jam ketika ponsel tidak boleh dipakai, seperti sebelum tidur atau saat mengerjakan PR. Aturan yang konsisten lebih berhasil daripada larangan sesekali."
   },
   {
-   "q": "PARENT LOCK bekerja di perangkat apa saja?",
-   "a": "PARENT LOCK adalah aplikasi Android yang tersedia di Google Play."
+   "q": "Parent Lock bekerja di perangkat apa saja?",
+   "a": "Parent Lock adalah aplikasi Android yang tersedia di Google Play."
   },
   {
    "q": "Pada usia berapa sebaiknya mulai memakai kontrol orang tua?",

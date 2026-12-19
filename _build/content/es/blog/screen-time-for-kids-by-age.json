@@ -75,14 +75,14 @@
     "Escribe las normas y ponlas a la vista, para que no dependan del humor de nadie.",
     "Avisa diez minutos antes de que termine el tiempo de pantalla.",
     "Planifica lo que viene después: un paseo, un juego, la cena, un libro.",
-    "Da ejemplo: si necesitas reducir tu propio scroll, [PHONE DETOX](app:phone-detox) puede ayudarte.",
+    "Da ejemplo: si necesitas reducir tu propio scroll, [Phone Detox](app:phone-detox) puede ayudarte.",
     "Revisa las normas cada pocos meses a medida que tu hijo crece."
    ]
   },
   {
    "h2": "Qué papel tiene una app de control parental",
    "p": [
-    "Una norma es más fácil de cumplir cuando el propio móvil la respalda. En [PARENT LOCK](app:parent-lock) puedes fijar reglas de uso del teléfono, elegir qué apps están permitidas y establecer tiempo de descanso, por ejemplo para las horas de deberes y la noche antes de dormir. Así es la norma pactada la que termina el tiempo de pantalla, y no un padre o una madre agotados repitiendo la misma discusión.",
+    "Una norma es más fácil de cumplir cuando el propio móvil la respalda. En [Parent Lock](app:parent-lock) puedes fijar reglas de uso del teléfono, elegir qué apps están permitidas y establecer tiempo de descanso, por ejemplo para las horas de deberes y la noche antes de dormir. Así es la norma pactada la que termina el tiempo de pantalla, y no un padre o una madre agotados repitiendo la misma discusión.",
     "Empieza con una conversación, no con los ajustes: explícale a tu hijo qué vas a introducir y por qué. Para ideas de configuración paso a paso, consulta nuestra guía sobre [control parental en Android](blog:parental-controls-android)."
    ]
   },
@@ -112,7 +112,7 @@
   },
   {
    "q": "¿Cómo limitar el tiempo de móvil de mi hijo en Android?",
-   "a": "Primero pactad las normas y después usa una app de control parental. PARENT LOCK te permite fijar reglas de uso del teléfono, elegir las apps permitidas y establecer tiempo de descanso."
+   "a": "Primero pactad las normas y después usa una app de control parental. Parent Lock te permite fijar reglas de uso del teléfono, elegir las apps permitidas y establecer tiempo de descanso."
   }
  ],
  "related": [

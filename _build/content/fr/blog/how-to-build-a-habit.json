@@ -67,7 +67,7 @@
    "h2": "Des applications pour garder le cap",
    "p": [
     "Depuis plus de 20 ans, Nikolay Shcherbakov constate dans sa propre vie comment de petites actions quotidiennes changent peu à peu les choses — y compris plus de 15 ans à transformer sa façon de manger. Il a aussi remarqué qu’on peut se sentir inspiré, apprendre quelque chose d’utile, puis retomber quelques jours plus tard dans ses vieilles habitudes. C’est pourquoi il crée des applications qui aident les nouvelles habitudes à passer ce cap.",
-    "[Quit & Build](app:perennial) est une application de suivi d’habitudes pour Android : vous créez les habitudes que vous voulez prendre, vous notez vos progrès chaque jour et vous voyez vos réussites s’accumuler. [Life Compass](app:life-compass) propose chaque jour un petit pas dans un domaine important de la vie — esprit, relations, finances, santé — et montre depuis combien de jours vous avancez. Les deux applications sont actuellement en test fermé et arrivent bientôt sur Google Play. En attendant, un simple calendrier papier bien en vue fait parfaitement l’affaire pour cocher vos jours."
+    "[Habit Tracker](app:perennial) est une application de suivi d’habitudes pour Android : vous créez les habitudes que vous voulez prendre, vous notez vos progrès chaque jour et vous voyez vos réussites s’accumuler. [Life Compass](app:life-compass) propose chaque jour un petit pas dans un domaine important de la vie — esprit, relations, finances, santé — et montre depuis combien de jours vous avancez. Les deux applications sont actuellement en test fermé et arrivent bientôt sur Google Play. En attendant, un simple calendrier papier bien en vue fait parfaitement l’affaire pour cocher vos jours."
    ]
   },
   {
@@ -96,7 +96,7 @@
   },
   {
    "q": "Faut-il une application de suivi d’habitudes ?",
-   "a": "Pas forcément, mais noter clairement vos progrès vous aide à continuer. Un calendrier papier suffit, ou une application comme Quit & Build, qui arrive bientôt sur Google Play."
+   "a": "Pas forcément, mais noter clairement vos progrès vous aide à continuer. Un calendrier papier suffit, ou une application comme Habit Tracker, qui arrive bientôt sur Google Play."
   }
  ],
  "related": [

@@ -63,7 +63,7 @@
    "h2": "5. adım: sadece tartıyı değil, süreci takip edin",
    "p": [
     "Vücut ağırlığı pek çok nedenle günden güne iner çıkar ve her gün tartılmak kolayca bir kaygı kaynağına dönüşebilir. Gerçekte ne yaptığınızı not etmek çok daha faydalıdır: telefonsuz bir akşam yemeği, bir yürüyüş, rastgele bir atıştırmalık yerine ev yemeği. Böylece tartıdaki sayı yerinde saysa bile gerçek ilerlemeyi görürsünüz.",
-    "Tam da bu tür sakin bir takip için Nikolay Shcherbakov, [Quit & Build](app:perennial) alışkanlık takip uygulamasını geliştiriyor: alışkanlıklar oluşturur, her günü işaretler ve başarılarınızın büyüdüğünü görürsünüz. Uygulama şu anda kapalı testte ve yakında Google Play’de olacak. Yeni bir düzeni sürdürmenin genel ilkeleri için [nasıl alışkanlık edinilir](blog:how-to-build-a-habit) rehberimize göz atın."
+    "Tam da bu tür sakin bir takip için Nikolay Shcherbakov, [Habit Tracker](app:perennial) alışkanlık takip uygulamasını geliştiriyor: alışkanlıklar oluşturur, her günü işaretler ve başarılarınızın büyüdüğünü görürsünüz. Uygulama şu anda kapalı testte ve yakında Google Play’de olacak. Yeni bir düzeni sürdürmenin genel ilkeleri için [nasıl alışkanlık edinilir](blog:how-to-build-a-habit) rehberimize göz atın."
    ]
   },
   {
@@ -100,7 +100,7 @@
   },
   {
    "q": "Sağlıklı alışkanlıkları takip etmek için bir uygulama var mı?",
-   "a": "Nikolay Shcherbakov, Android için bir alışkanlık takip uygulaması olan Quit & Build’i geliştiriyor. Şu anda kapalı testte ve yakında Google Play’de olacak."
+   "a": "Nikolay Shcherbakov, Android için bir alışkanlık takip uygulaması olan Habit Tracker’i geliştiriyor. Şu anda kapalı testte ve yakında Google Play’de olacak."
   }
  ],
  "related": [

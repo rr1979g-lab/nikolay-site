@@ -1,15 +1,15 @@
 {
  "slug": "affirmation",
- "title": "Özgüven İçin Günlük Olumlama Uygulaması: Affirmation",
- "description": "Olumsuz iç sesi değiştirmek mi istiyorsunuz? Affirmation, özgüven ve motivasyon için olumlu cümleler ve temalı pratikler sunar. Android'de indirin.",
- "h1": "Affirmation — özgüven için günlük olumlamalar",
- "lead": "Affirmation, Nikolay Shcherbakov'un olumlu cümleler ve temalı pratikler içeren Android uygulamasıdır. Özgüven kazanmanıza, motive kalmanıza ve hedeflerinize daha bilinçli yaklaşmanıza yardımcı olur.",
+ "title": "Özgüven İçin Günlük Olumlama Uygulaması: Daily Affirmations",
+ "description": "Olumsuz iç sesi değiştirmek mi istiyorsunuz? Daily Affirmations, özgüven ve motivasyon için olumlu cümleler ve temalı pratikler sunar. Android'de indirin.",
+ "h1": "Daily Affirmations — özgüven için günlük olumlamalar",
+ "lead": "Daily Affirmations, Nikolay Shcherbakov'un olumlu cümleler ve temalı pratikler içeren Android uygulamasıdır. Özgüven kazanmanıza, motive kalmanıza ve hedeflerinize daha bilinçli yaklaşmanıza yardımcı olur.",
  "sections": [
   {
    "h2": "Olumlamalar her gün nasıl kullanılır?",
    "p": [
     "Zihnimizdeki ses her zaman bizden yana olmaz. Yapamam, yeterince iyi değilim, olmayacak: Bu cümleler o kadar sık tekrarlanır ki zamanla birer gerçek gibi gelmeye başlar. Olumlamalar basit bir denge unsuru sunar. Cesaret verici cümlelere düzenli olarak dikkat verdikçe, zihninizde alıştığınız düşünceleri de yavaş yavaş değiştirirsiniz.",
-    "Buradaki anahtar kelime düzenlilik. Bir kez okunan tek bir olumlama pek bir şey değiştirmez. Düşünce alışkanlıklarınızı şekillendiren şey, tekrar tekrar dönülen kısa bir günlük pratiktir. Affirmation uygulaması, bu günlük dönüşü kolaylaştırmak için tasarlandı."
+    "Buradaki anahtar kelime düzenlilik. Bir kez okunan tek bir olumlama pek bir şey değiştirmez. Düşünce alışkanlıklarınızı şekillendiren şey, tekrar tekrar dönülen kısa bir günlük pratiktir. Daily Affirmations uygulaması, bu günlük dönüşü kolaylaştırmak için tasarlandı."
    ]
   },
   {
@@ -31,7 +31,7 @@
   {
    "h2": "Olumlama pratiğine nasıl başlanır?",
    "ul": [
-    "Affirmation uygulamasını Google Play'den Android telefonunuza yükleyin.",
+    "Daily Affirmations uygulamasını Google Play'den Android telefonunuza yükleyin.",
     "Şu an sizin için önemli olan bir tema seçin; örneğin özgüven ya da motivasyon.",
     "Cümleleri yavaş yavaş okuyun ve size nasıl hissettirdiklerine dikkat edin.",
     "Pratiğinize her gün aynı saatte, örneğin sabahları geri dönün.",
@@ -43,7 +43,7 @@
    "p": [
     "Olumlamalar, Nikolay Shcherbakov'un uzun yıllardır meditasyon, nefes çalışmaları ve dikkat teknikleriyle birlikte sürdürdüğü pratiğin bir parçası. Bu deneyimi, günlük niyetlerin gücünü, hedeflere dikkat vermeyi ve düşünce alışkanlıklarını bilinçli biçimde şekillendirmeyi ele alan ve 30 günlük bir olumlama programı da içeren [Destiny by Design](book:destiny-to-order) kitabında anlatıyor.",
     "Bir kitaptan alınan ilhamın, pratik gündelik hayatın parçası olmazsa birkaç gün içinde sönüp gittiğini fark etti. Uygulama, olumlamaları hep elinizin altında tutmanın yolu; böylece birkaç dakikalık pratik her güne sığabilir.",
-    "Yeni rutininizi sürdürmek için [Quit & Build](app:perennial) alışkanlık takipçisini deneyin; güne sakin bir zihinle başlamak için de [Moment Now](app:moment-now)'dan kısa bir pratik ekleyin."
+    "Yeni rutininizi sürdürmek için [Habit Tracker](app:perennial) alışkanlık takipçisini deneyin; güne sakin bir zihinle başlamak için de [Moment Now](app:moment-now)'dan kısa bir pratik ekleyin."
    ]
   }
  ],

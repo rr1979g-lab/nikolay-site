@@ -1,15 +1,15 @@
 {
  "slug": "figure-out-why",
- "title": "Ursache eines Problems finden – FIGURE OUT WHY App",
- "description": "FIGURE OUT WHY hilft, mögliche Ursachen zu erkunden, Gedanken zu ordnen und praktische nächste Schritte zu planen, wenn sich ein Problem wiederholt. Für Android.",
- "h1": "FIGURE OUT WHY – den Grund hinter dem Problem finden",
- "lead": "Sie wundern sich, warum immer wieder dasselbe passiert? FIGURE OUT WHY ist ein Werkzeug zur strukturierten Analyse einer Situation: Informationen, Fragen und mögliche Ursachen an einem Ort.",
+ "title": "Ursache eines Problems finden – Why? App",
+ "description": "Why? hilft, mögliche Ursachen zu erkunden, Gedanken zu ordnen und praktische nächste Schritte zu planen, wenn sich ein Problem wiederholt. Für Android.",
+ "h1": "Why? – den Grund hinter dem Problem finden",
+ "lead": "Sie wundern sich, warum immer wieder dasselbe passiert? Why? ist ein Werkzeug zur strukturierten Analyse einer Situation: Informationen, Fragen und mögliche Ursachen an einem Ort.",
  "sections": [
   {
    "h2": "Warum passiert immer wieder dasselbe Problem?",
    "p": [
     "Manche Situationen wiederholen sich: derselbe Konflikt, dieselbe Verzögerung, derselbe Fehler. Wenn wir sie im Kopf durchdenken wollen, drehen sich die Gedanken im Kreis, Fakten vermischen sich mit Vermutungen, und es ist schwer zu sehen, wo man anfangen soll.",
-    "FIGURE OUT WHY hilft Ihnen, langsamer zu werden und die Situation Schritt für Schritt zu betrachten. Statt eines schnellen Urteils arbeiten Sie die vorhandenen Informationen durch, die Fragen, die noch offen sind, und die Ursachen, die dahinterstecken könnten."
+    "Why? hilft Ihnen, langsamer zu werden und die Situation Schritt für Schritt zu betrachten. Statt eines schnellen Urteils arbeiten Sie die vorhandenen Informationen durch, die Fragen, die noch offen sind, und die Ursachen, die dahinterstecken könnten."
    ]
   },
   {
@@ -31,7 +31,7 @@
   {
    "h2": "So fangen Sie an",
    "ul": [
-    "Installieren Sie FIGURE OUT WHY aus Google Play.",
+    "Installieren Sie Why? aus Google Play.",
     "Beschreiben Sie die Situation, die Sie verstehen möchten, in wenigen einfachen Worten.",
     "Notieren Sie, was Sie bereits wissen und was noch unklar ist.",
     "Gehen Sie die möglichen Ursachen einzeln durch, ohne voreilig zu urteilen.",
@@ -41,23 +41,23 @@
   {
    "h2": "Strukturiert denken, besser entscheiden",
    "p": [
-    "Die Ursache zu verstehen ist oft schon die halbe Lösung. Sobald Sie die Situation klar sehen, fällt die nächste Entscheidung leichter. Wenn Sie an einem Punkt der Wahl stehen, hilft [HEAD & HEART](app:head-heart), Argumente abzuwägen, und das Buch [The Right Choice](book:the-right-choice) zeigt, wie Angst und Zweifel Entscheidungen im Weg stehen."
+    "Die Ursache zu verstehen ist oft schon die halbe Lösung. Sobald Sie die Situation klar sehen, fällt die nächste Entscheidung leichter. Wenn Sie an einem Punkt der Wahl stehen, hilft [Head & Heart](app:head-heart), Argumente abzuwägen, und das Buch [The Right Choice](book:the-right-choice) zeigt, wie Angst und Zweifel Entscheidungen im Weg stehen."
    ]
   },
   {
    "h2": "Warum ich diese App entwickelt habe",
    "p": [
-    "Ich bin Nikolay Shcherbakov. Seit mehr als 20 Jahren praktiziere ich Selbstbeobachtung und Aufmerksamkeitstechniken, und mich hat immer interessiert, warum manche Gedanken uns voranbringen, während andere uns im Zweifel festhalten. Bei der Theorie möchte ich nicht stehen bleiben: Ich probiere Ideen lieber aus, bemerke Fehler und finde heraus, was funktioniert. FIGURE OUT WHY macht diese Gewohnheit des sorgfältigen Fragens zu einem einfachen Werkzeug für jeden Tag."
+    "Ich bin Nikolay Shcherbakov. Seit mehr als 20 Jahren praktiziere ich Selbstbeobachtung und Aufmerksamkeitstechniken, und mich hat immer interessiert, warum manche Gedanken uns voranbringen, während andere uns im Zweifel festhalten. Bei der Theorie möchte ich nicht stehen bleiben: Ich probiere Ideen lieber aus, bemerke Fehler und finde heraus, was funktioniert. Why? macht diese Gewohnheit des sorgfältigen Fragens zu einem einfachen Werkzeug für jeden Tag."
    ]
   }
  ],
  "faq": [
   {
    "q": "Wie finde ich die Ursache eines Problems?",
-   "a": "Trennen Sie Fakten von Annahmen, listen Sie die möglichen Ursachen auf und prüfen Sie sie nacheinander. FIGURE OUT WHY gibt Ihnen dafür eine Struktur."
+   "a": "Trennen Sie Fakten von Annahmen, listen Sie die möglichen Ursachen auf und prüfen Sie sie nacheinander. Why? gibt Ihnen dafür eine Struktur."
   },
   {
-   "q": "Wofür wird FIGURE OUT WHY verwendet?",
+   "q": "Wofür wird Why? verwendet?",
    "a": "Es ist ein Werkzeug zur strukturierten Analyse von Informationen, Fragen und möglichen Ursachen. Es hilft Ihnen, eine Situation zu verstehen und Fragen für die weitere Klärung vorzubereiten."
   },
   {
@@ -65,7 +65,7 @@
    "a": "Nein. Sie können sie für jede Situation nutzen, die Sie verstehen möchten: Arbeit, Studium, Projekte, Alltag oder persönliche Muster."
   },
   {
-   "q": "Wo kann ich FIGURE OUT WHY laden?",
+   "q": "Wo kann ich Why? laden?",
    "a": "Die App ist für Android bei Google Play erhältlich."
   }
  ],

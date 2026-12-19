@@ -43,7 +43,7 @@
    "h2": "Configure lembretes no celular",
    "p": [
     "Um alarme ou um app de lembretes tira o peso da sua memória. Configure uma vez, e o celular avisa na hora certa. Alguns detalhes fazem os lembretes funcionarem de verdade:",
-    "Se você quer uma ferramenta específica, meu app [VOVREMYA](app:pill-reminder) foi feito exatamente para isso: você cria horários para remédios, vitaminas e outras tarefas regulares e recebe lembretes na hora certa, com tudo em um só lugar. Ele está em teste fechado e chega em breve ao Google Play. Até lá, o alarme ou o calendário padrão do seu celular dão conta do recado."
+    "Se você quer uma ferramenta específica, meu app [Vovremya](app:pill-reminder) foi feito exatamente para isso: você cria horários para remédios, vitaminas e outras tarefas regulares e recebe lembretes na hora certa, com tudo em um só lugar. Ele está em teste fechado e chega em breve ao Google Play. Até lá, o alarme ou o calendário padrão do seu celular dão conta do recado."
    ],
    "ul": [
     "Dê a cada lembrete um nome claro: não só “remédio”, mas o nome do medicamento e a dose que o médico receitou.",
@@ -56,7 +56,7 @@
    "h2": "Mantenha um registro simples",
    "p": [
     "Um tique no calendário, um bilhete na geladeira ou uma linha no app de notas — qualquer registro acaba com a dúvida “tomei ou não tomei”. Também ajuda na consulta médica: você pode dizer com sinceridade com que regularidade tomou o remédio e quando esqueceu doses.",
-    "Um registro transforma tomar remédio em um pequeno hábito diário que você consegue ver. Ver uma sequência de tiques já motiva; o mesmo princípio é usado no rastreador de hábitos [QUIT & BUILD](app:perennial), que também chega em breve ao Google Play."
+    "Um registro transforma tomar remédio em um pequeno hábito diário que você consegue ver. Ver uma sequência de tiques já motiva; o mesmo princípio é usado no rastreador de hábitos [Habit Tracker](app:perennial), que também chega em breve ao Google Play."
    ]
   },
   {
@@ -93,7 +93,7 @@
   },
   {
    "q": "Existe app que lembra de tomar remédio?",
-   "a": "Sim, muitos celulares têm alarmes e lembretes integrados, e existem apps específicos. O VOVREMYA, um app para horários e lembretes na hora certa, chega em breve ao Google Play."
+   "a": "Sim, muitos celulares têm alarmes e lembretes integrados, e existem apps específicos. O Vovremya, um app para horários e lembretes na hora certa, chega em breve ao Google Play."
   },
   {
    "q": "Como ajudar pais idosos a lembrar dos remédios?",
