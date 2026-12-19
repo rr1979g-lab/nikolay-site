@@ -20,7 +20,7 @@ OG_LOCALE = {"en": "en_US", "ru": "ru_RU", "uk": "uk_UA", "ar": "ar_AR", "zh": "
 RTL = {"ar", "he"}
 
 APP_SLUGS = ["intuition-trainer", "moment-now", "breath-prana-moment", "head-heart", "phone-detox", "perennial", "affirmation",
-             "figure-out-why", "free-again", "pill-reminder", "parent-lock", "ferment-lab", "fridge", "life-compass", "frame-ai"]
+             "figure-out-why", "free-again", "pill-reminder", "parent-lock", "ferment-lab", "fridge", "life-compass", "frame-ai", "soul-code"]
 BOOK_SLUGS = ["thoughts-in-circles", "what-if-everything-turns-out-well", "destiny-to-order", "the-intuition-code", "the-right-choice", "minus-25-kg", "open-up-to-your-dreams"]
 BOOK_SLUGS_RU = ["mysli-po-krugu", "a-chto-esli-vse-budet-horosho", "sudba-po-zakazu", "kod-intuicii", "pravilnyj-vybor", "minus-25-kg", "otkrojsya-svoim-mechtam"]
 # blog posts, newest first: _build/blog.json
@@ -28,12 +28,12 @@ _BLOG = json.load(open(os.path.join(B, "blog.json"), encoding="utf-8"))["posts"]
 BLOG_SLUGS = [p["slug"] for p in _BLOG]
 BLOG_SLUGS_RU = [p["slug_ru"] for p in _BLOG]
 APP_CAT = ["EducationalApplication", "HealthApplication", "HealthApplication", "LifestyleApplication", "LifestyleApplication", "LifestyleApplication", "LifestyleApplication",
-           "EducationalApplication", "HealthApplication", "HealthApplication", "LifestyleApplication", "LifestyleApplication", "LifestyleApplication", "LifestyleApplication", "MultimediaApplication"]
+           "EducationalApplication", "HealthApplication", "HealthApplication", "LifestyleApplication", "LifestyleApplication", "LifestyleApplication", "LifestyleApplication", "MultimediaApplication", "LifestyleApplication"]
 FULL_NAMES = ["Intuition Trainer: Grow Your Mind", "MOMENT NOW: Mindfulness", "BREATH PRANA MOMENT", "Head & Heart: Decision Helper",
               "PHONE DETOX", "Habit Tracker: Quit & Build", "Affirmation Daily Affirmations", "Figure out why? AI explainer",
               "FreeAgain: Quit Vape & Habits", "Vovremya Reminders", "Parent Lock: Parental Control", "FERMENT LAB: Fermentation",
               "My Fridge: Smart Recipes", "Life Compass: Self Improvement", "Frame AI: Video Editor"]
-SOON_SLUGS = {"figure-out-why", "free-again", "pill-reminder", "perennial", "affirmation", "ferment-lab", "fridge", "life-compass", "frame-ai"}  # closed testing in Google Play
+SOON_SLUGS = set()  # all apps are live on Google Play (2026-12-19); add a slug here while an app is in closed testing
 SOON_TXT = json.load(open(os.path.join(B, "soon.json"), encoding="utf-8"))
 FREE_APPS = {1, 2}  # MOMENT NOW, BREATH PRANA MOMENT (as on the site)
 

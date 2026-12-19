@@ -1,0 +1,65 @@
+{
+ "slug": "soul-code",
+ "title": "Soul Code — burç yorumu, doğum haritası, tarot ve numeroloji",
+ "description": "Soul Code: doğum tarihi ve saatine göre kişisel burç yorumu, doğum haritası, günlük astroloji uyarıları, tarot, numeroloji ve yapay zekâ astroloğu. 16 dil.",
+ "h1": "Soul Code — kendinizi daha iyi tanımak için astroloji ve tarot",
+ "lead": "Kendinizi daha iyi anlamak ve yıldızların ne söylediğini öğrenmek ister misiniz? Soul Code, doğum tarihiniz ve saatinize göre kişisel bir burç yorumu hazırlar; doğum haritası, günlük astroloji uyarıları, tarot açılımları, numeroloji ve kişisel bir yapay zekâ astroloğunu tek uygulamada, 16 dilde sunar.",
+ "sections": [
+  {
+   "h2": "Soul Code neler yapar",
+   "ul": [
+    "Doğum tarihi, saati ve yerine göre kişisel burç yorumu.",
+    "Doğum haritası: burçlarda ve evlerde Güneş, Ay, Yükselen ve gezegenler, açıklamalarıyla.",
+    "Günlük astroloji uyarıları: günün neyi desteklediği ve nelere dikkat etmek gerektiği.",
+    "Aşk, iş ve seçimlerle ilgili sorular için tarot açılımları.",
+    "Numeroloji: adınızdaki ve doğum tarihinizdeki sayıların anlamı.",
+    "Haritanızla ilgili sorularınızı yanıtlayan kişisel bir yapay zekâ astroloğu."
+   ]
+  },
+  {
+   "h2": "Tüm burç için değil, sizin için bir yorum",
+   "p": [
+    "Sıradan burç yorumları aynı anda milyonlarca kişi için yazılır. Soul Code sizin kesin doğum bilgilerinizden yola çıkar; böylece tahmin ve harita sizin gökyüzü düzeninizi anlatır. Doğum saatinizi bilmiyorsanız uygulama yine çalışır ve bunun neyi değiştirdiğini dürüstçe söyler."
+   ]
+  },
+  {
+   "h2": "Ücretsiz ve Premium",
+   "p": [
+    "Soul Code'u ücretsiz yükleyip temel özellikleri ücretsiz kullanabilirsiniz. Ayrıntılı yorumlar ve bazı özellikler Premium'a dahildir. Abonelik dürüsttür: bitmeden bir gün önce hatırlatmalı ücretsiz deneme ve Google Play'de tek dokunuşla iptal."
+   ]
+  },
+  {
+   "h2": "Astrolojiye aklıselim yaklaşım",
+   "p": [
+    "Gezegenlerin konumları astronomik olarak hesaplanır. Astrolojik yorumlar geleneksel bir sembolik sistemdir, geleceği tahmin etmenin bilimsel olarak kanıtlanmış bir yolu değildir. Soul Code'u kendinizi tanımak, ilham almak ve eğlenmek için kullanın; önemli kararları kendiniz verin."
+   ]
+  },
+  {
+   "h2": "Nasıl başlanır",
+   "ol": [
+    "Soul Code'u Google Play'den yükleyin ve dilinizi seçin.",
+    "Doğum tarihinizi, saatinizi ve şehrinizi girin.",
+    "Haritanızı, günün tahminini, bir tarot açılımını açın ya da yapay zekâ astroloğuna soru sorun."
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "Soul Code ücretsiz mi?",
+   "a": "Evet, uygulama ve temel özellikler ücretsizdir. Ayrıntılı yorumlar ücretsiz denemesi olan Premium'a dahildir."
+  },
+  {
+   "q": "Doğum saatimi bilmiyorsam ne olur?",
+   "a": "“Doğum saatimi bilmiyorum” seçeneğini açın. Burç yorumu çalışır; evler ve Yükselen, kesin saate bağlı oldukları için gizlenir."
+  },
+  {
+   "q": "Hangi dillerde kullanılabilir?",
+   "a": "Soul Code, Türkçe, İngilizce, İspanyolca, Almanca ve Arapça dahil 16 dilde kullanılabilir."
+  }
+ ],
+ "related": [
+  "intuition-trainer",
+  "life-compass",
+  "head-heart"
+ ]
+}

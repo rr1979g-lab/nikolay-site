@@ -1,0 +1,65 @@
+{
+ "slug": "soul-code",
+ "title": "Soul Code — horoscope, thème astral, tarot et numérologie",
+ "description": "Soul Code : horoscope personnel selon votre date et heure de naissance, thème astral, alertes astrologiques quotidiennes, tarot, numérologie et astrologue IA. 16 langues.",
+ "h1": "Soul Code — astrologie et tarot pour mieux vous connaître",
+ "lead": "Envie de mieux vous comprendre et de savoir ce que disent les étoiles ? Soul Code établit un horoscope personnel à partir de votre date et heure de naissance et réunit thème astral, alertes astrologiques quotidiennes, tirages de tarot, numérologie et un astrologue IA personnel dans une seule appli, en 16 langues.",
+ "sections": [
+  {
+   "h2": "Ce que fait Soul Code",
+   "ul": [
+    "Horoscope personnel selon la date, l'heure et le lieu de naissance.",
+    "Thème astral : Soleil, Lune, Ascendant et planètes en signes et en maisons, avec explications.",
+    "Alertes astrologiques quotidiennes : ce que la journée favorise et ce à quoi faire attention.",
+    "Tirages de tarot pour vos questions d'amour, de travail et de choix.",
+    "Numérologie : la signification des nombres de votre nom et de votre date de naissance.",
+    "Un astrologue IA personnel qui répond à vos questions sur votre thème."
+   ]
+  },
+  {
+   "h2": "Un horoscope pour vous, pas pour tout un signe",
+   "p": [
+    "Les horoscopes habituels s'adressent à des millions de personnes à la fois. Soul Code part de vos données de naissance exactes : la prévision et le thème décrivent votre propre configuration du ciel. Si vous ne connaissez pas votre heure de naissance, l'appli fonctionne quand même et vous dit honnêtement ce que cela change."
+   ]
+  },
+  {
+   "h2": "Gratuit et Premium",
+   "p": [
+    "Vous pouvez installer Soul Code et utiliser les fonctions de base gratuitement. Les lectures détaillées et certaines fonctions font partie de Premium. L'abonnement est honnête : essai gratuit avec un rappel la veille de la fin, et résiliation en un geste dans Google Play."
+   ]
+  },
+  {
+   "h2": "L'astrologie, la tête froide",
+   "p": [
+    "Les positions des planètes sont calculées astronomiquement. Les interprétations astrologiques sont un système symbolique traditionnel, pas une méthode scientifiquement prouvée pour prédire l'avenir. Utilisez Soul Code pour la réflexion personnelle, l'inspiration et le divertissement, et prenez vos décisions importantes vous-même."
+   ]
+  },
+  {
+   "h2": "Pour commencer",
+   "ol": [
+    "Installez Soul Code depuis Google Play et choisissez votre langue.",
+    "Indiquez votre date, votre heure et votre ville de naissance.",
+    "Ouvrez votre thème, la prévision du jour, un tirage de tarot ou posez une question à l'astrologue IA."
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "Soul Code est-il gratuit ?",
+   "a": "Oui, l'appli et les fonctions de base sont gratuites. Les lectures détaillées font partie de Premium, avec un essai gratuit."
+  },
+  {
+   "q": "Et si je ne connais pas mon heure de naissance ?",
+   "a": "Activez « Je ne connais pas mon heure de naissance ». L'horoscope fonctionne ; les maisons et l'Ascendant sont masqués car ils dépendent de l'heure exacte."
+  },
+  {
+   "q": "Quelles langues sont disponibles ?",
+   "a": "Soul Code est disponible en 16 langues, dont le français, l'anglais, l'espagnol, l'allemand et l'arabe."
+  }
+ ],
+ "related": [
+  "intuition-trainer",
+  "life-compass",
+  "head-heart"
+ ]
+}

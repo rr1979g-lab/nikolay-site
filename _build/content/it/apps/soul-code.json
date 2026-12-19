@@ -1,0 +1,65 @@
+{
+ "slug": "soul-code",
+ "title": "Soul Code — oroscopo, tema natale, tarocchi e numerologia",
+ "description": "Soul Code: oroscopo personale per data e ora di nascita, tema natale, avvisi astrologici quotidiani, tarocchi, numerologia e astrologo con IA. 16 lingue.",
+ "h1": "Soul Code — astrologia e tarocchi per conoscerti meglio",
+ "lead": "Vuoi capirti meglio e sapere cosa dicono le stelle? Soul Code crea un oroscopo personale dalla tua data e ora di nascita e riunisce in un'unica app tema natale, avvisi astrologici quotidiani, stese di tarocchi, numerologia e un astrologo personale con IA, in 16 lingue.",
+ "sections": [
+  {
+   "h2": "Cosa fa Soul Code",
+   "ul": [
+    "Oroscopo personale per data, ora e luogo di nascita.",
+    "Tema natale: Sole, Luna, Ascendente e pianeti nei segni e nelle case, con spiegazioni.",
+    "Avvisi astrologici quotidiani: cosa favorisce la giornata e a cosa fare attenzione.",
+    "Stese di tarocchi per domande su amore, lavoro e scelte.",
+    "Numerologia: il significato dei numeri del tuo nome e della data di nascita.",
+    "Un astrologo personale con IA che risponde alle domande sul tuo tema."
+   ]
+  },
+  {
+   "h2": "Un oroscopo per te, non per un intero segno",
+   "p": [
+    "Gli oroscopi comuni sono scritti per milioni di persone insieme. Soul Code parte dai tuoi dati di nascita esatti, quindi previsione e tema descrivono la tua configurazione del cielo. Se non conosci l'ora di nascita, l'app funziona comunque e ti dice con onestà cosa cambia."
+   ]
+  },
+  {
+   "h2": "Gratis e Premium",
+   "p": [
+    "Puoi installare Soul Code e usare le funzioni di base gratis. Le letture approfondite e alcune funzioni fanno parte di Premium. L'abbonamento è onesto: prova gratuita con promemoria il giorno prima della fine e disdetta con un tocco in Google Play."
+   ]
+  },
+  {
+   "h2": "Astrologia con la testa sulle spalle",
+   "p": [
+    "Le posizioni dei pianeti sono calcolate astronomicamente. Le interpretazioni astrologiche sono un sistema simbolico tradizionale, non un metodo scientificamente provato per prevedere il futuro. Usa Soul Code per riflettere su di te, per ispirazione e svago, e prendi da solo le decisioni importanti."
+   ]
+  },
+  {
+   "h2": "Come iniziare",
+   "ol": [
+    "Installa Soul Code da Google Play e scegli la lingua.",
+    "Inserisci data, ora e città di nascita.",
+    "Apri il tuo tema, la previsione di oggi, una stesa di tarocchi o fai una domanda all'astrologo con IA."
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "Soul Code è gratis?",
+   "a": "Sì, l'app e le funzioni di base sono gratuite. Le letture approfondite fanno parte di Premium, con prova gratuita."
+  },
+  {
+   "q": "E se non conosco l'ora di nascita?",
+   "a": "Attiva «Non conosco l'ora esatta di nascita». L'oroscopo funziona; case e Ascendente vengono nascosti perché dipendono dall'ora esatta."
+  },
+  {
+   "q": "In quali lingue è disponibile?",
+   "a": "Soul Code è disponibile in 16 lingue, tra cui italiano, inglese, spagnolo, tedesco e arabo."
+  }
+ ],
+ "related": [
+  "intuition-trainer",
+  "life-compass",
+  "head-heart"
+ ]
+}
