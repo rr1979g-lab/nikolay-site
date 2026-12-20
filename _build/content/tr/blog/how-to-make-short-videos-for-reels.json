@@ -1,0 +1,127 @@
+{
+ "slug": "how-to-make-short-videos-for-reels",
+ "date": "2026-12-20",
+ "title": "Telefonda Reels ve Shorts için Kısa Video Nasıl Yapılır?",
+ "description": "Telefonda Reels, Shorts ve TikTok için dikey kısa video nasıl yapılır: kanca, çekim, kurgu, altyazı ve basit bir rutin. Adım adım rehber.",
+ "h1": "Telefonda Reels ve Shorts için kısa video nasıl yapılır?",
+ "lead": "İyi bir kısa video çekmek için kameraya, stüdyoya ya da bilgisayara ihtiyacınız yok. Bir telefon, net bir fikir ve basit bir rutin yeterli. İşte videonun ilk saniyesinden dışa aktarmaya kadar pratik, adım adım bir rehber.",
+ "sections": [
+  {
+   "h2": "Kamerayla değil, tek bir fikirle başlayın",
+   "p": [
+    "Kısa videoların tutmamasının en yaygın nedeni düşük kalite değil, belirsiz bir fikirdir. Kayda basmadan önce şu cümleyi tamamlayın: “İzledikten sonra izleyici şunu bilecek / hissedecek / deneyecek…”. Bunu tek satırda tamamlayamıyorsanız video çok fazla şey anlatmaya çalışıyor demektir.",
+    "Bir video, bir düşünce. “Çay demlerken yapılan üç hata”, “haftamı beş dakikada nasıl planlıyorum”, “balkon temizliği öncesi ve sonrası” iyi formatlardır, çünkü mesaj daha başlıktan anlaşılır. Büyük bir konuyu tek bir videoya sıkıştırmaktansa kısa bir seriye bölmek daha kolaydır."
+   ]
+  },
+  {
+   "h2": "Her şeyi ilk saniyeler belirler",
+   "p": [
+    "Akışta insanlar izlemeye devam edip etmeyeceğine neredeyse anında karar verir. Bu yüzden girişi değil, en ilginç kısmı en başa koyun. “Herkese merhaba, bugün size … anlatacağım” kısmını atlayın."
+   ],
+   "ul": [
+    "Sonuçla başlayın: hazır yemeği, toplanmış odayı, son kareyi gösterin, ardından oraya nasıl vardığınızı anlatın.",
+    "İzleyicinin kendine sorduğu bir soruyu sorun: “Telefonunuzun şarjı neden akşama kadar bitiyor?”",
+    "Somut bir fayda söyleyin: “Daha net bir fotoğraf için 30 saniyelik bir püf noktası”.",
+    "İlk karede ekrana kısa bir metin satırı ekleyin ki mesaj sessizde bile anlaşılsın."
+   ]
+  },
+  {
+   "h2": "Telefonla nasıl çekilir: ışık, ses, sabitlik",
+   "p": [
+    "Telefonu dikey tutun: Reels, Shorts ve TikTok 9:16 formatında izlenir ve dikey görüntü tüm ekranı doldurur. Lensi silin; camdaki bir parmak izi, ucuz bir telefondan daha çok çekimi bozar."
+   ],
+   "ul": [
+    "Işık: pencereye sırtınızı değil, yüzünüzü dönün. Yumuşak gün ışığı her tavan lambasından iyidir.",
+    "Ses: kameraya konuşuyorsanız sessiz bir odada çekin ve telefonu daha yakın tutun. Eşyalı bir oda, boş bir odadan daha az yankı yapar.",
+    "Sabitlik: telefonu kitaplara ya da bir kupaya dayayın veya basit bir tripod kullanın. Yumuşak ve yavaş hareketler, titrek olanlardan daha iyi görünür.",
+    "İhtiyacınızdan fazlasını çekin: birkaç tekrar ve her hareketin öncesinde ve sonrasında birkaç saniye fazlası kurguyu çok kolaylaştırır."
+   ]
+  },
+  {
+   "h2": "Kurgu: kısa klipler ve hızlı tempo",
+   "p": [
+    "Kısa videolar kısa planlardan oluşur. Hiçbir şeyin olmadığı her yeri kesin: konuşmaya başlamadan önceki duraksamaları, tekrarlanan cümleleri, kameraya doğru uzun yürüyüşleri. Bir plan çıkarıldığında anlam değişmiyorsa onu çıkarın.",
+    "Süre konusunda dürüst olun: video, fikir ne kadar gerektiriyorsa tam o kadar uzun olmalı. İzleyiciyi bekletmektense birkaç saniye erken bitirmek daha iyidir. Sonunda basit bir sonraki adım ekleyin: “unutmamak için kaydedin”, “bu akşam deneyin”, “ikinci bölüm yarın”."
+   ]
+  },
+  {
+   "h2": "Altyazı, seslendirme ve müzik",
+   "p": [
+    "Kısa videolar çoğu zaman sessiz izlenir: otobüste, işte, gece geç saatte. Altyazılar videonuzun sessizde de işe yaramasını sağlar ve iyi duyamayan kişilere de yardımcı olur. Konuşmanızla eşleşen bir ila üç kelimelik kısa satırlar, küçük ekranda uzun paragraflardan daha kolay okunur.",
+    "Kameraya konuşmak istemiyorsanız seslendirme kaydedin ya da metinden sese özelliğini kullanın. Havaya uygun bir müzik seçin ve sesini konuşmanızdan kısık tutun. Yalnızca kullanma hakkınız olan müzikleri kullanın; platformların kendi kütüphaneleri en güvenli seçenektir."
+   ]
+  },
+  {
+   "h2": "Frame AI telefonda video yapmaya nasıl yardımcı olur?",
+   "p": [
+    "Nikolay Shcherbakov, Android uygulaması [Frame AI](app:frame-ai)'yı tam da bu tür hızlı işler için geliştirdi ve kendi uygulamalarının reklam videolarını da onunla hazırlıyor. İşte sizin yerinize yapabildikleri:"
+   ],
+   "ul": [
+    "Otomatik kurgu: fotoğraf ve videoları seçin, uygulama tempoyu, geçişleri, hareketi ve rengi kendisi belirlesin; başlık ekleyebilir ve en-boy oranı seçebilirsiniz: 9:16, 16:9, 1:1, 4:5 veya 3:4.",
+    "Otomatik altyazı: video ve sesteki konuşmayı tanır, altyazıları hassas biçimde zamanlar; 1, 2 veya 3 kelime ya da tam bir cümle gösterebilir, istediğiniz satırı düzeltebilirsiniz.",
+    "Metinden sese: yapay zekâ sesleri ve gerçek seslendirme sanatçıları, 3000 karaktere kadar.",
+    "Ses temizleme gürültüyü, rüzgârı ve müziği kaldırır; otomatik iyileştirme ise parlaklığı, rengi ve beyaz dengesini tek dokunuşla düzeltir.",
+    "Fotoğraftan videoya: hareketi tarif edin, uygulama sesli 8 saniyelik bir video oluştursun; harika bir fotoğrafınız olup görüntünüz olmadığında çok işe yarar. Bunu [fotoğrafı videoya dönüştürme](blog:how-to-turn-a-photo-into-a-video) rehberimizde ayrıntılı anlattık."
+   ]
+  },
+  {
+   "h2": "Düzenli video için basit bir rutin",
+   "p": [
+    "Ayda bir video az pratik demektir; istikrarlı bir tempo her kurstan daha hızlı öğretir. Gerçekten sürdürebileceğiniz bir tempo seçin, örneğin haftada iki video, ve işi aşamalara bölün:"
+   ],
+   "ol": [
+    "Haftada bir, notlarınıza her biri tek satır olmak üzere beş ila on fikir yazın.",
+    "Işık ve düzen hazırken birkaç videoyu tek seferde çekin.",
+    "Kurguyu ve altyazıyı taze bir gözle ayrı bir günde yapın.",
+    "Yayınlamadan önce videoyu bir kez sessiz izleyin: mesaj anlaşılıyor mu?",
+    "Bir hafta sonra hangi videoların sonuna kadar izlendiğine bakın ve onlara benzer daha fazla video yapın."
+   ]
+  },
+  {
+   "h2": "Yeni başlayanların sık yaptığı hatalar",
+   "ul": [
+    "Asıl konuya gelmeden önce uzun bir giriş.",
+    "Üstte ve altta siyah bantlar olan yatay görüntü.",
+    "Yüzün görünmediği karanlık ya da ters ışıklı çekimler.",
+    "Sesten yüksek müzik ya da hiç altyazı olmaması.",
+    "Mükemmeliyetçilik: bir ay taslaklarda bekleyen video size hiçbir şey öğretmez. Yayınlayın, öğrenin, bir sonrakini daha iyi yapın."
+   ],
+   "p": [
+    "Neredeyse herkes aynı hatalarla başlar ve hepsini düzeltmek kolaydır:"
+   ]
+  },
+  {
+   "h2": "Akışta kaybolmadan video yapın",
+   "p": [
+    "İçerik üretirken “araştırma için” akışta saatler geçirip hiç video çekmeden günü bitirmek çok kolaydır. Aklınızda somut bir soruyla birkaç örnek izleyin (içerik üreticisi nasıl başlıyor, nerede kesiyor), sonra uygulamayı kapatıp çekime geçin. [Telefonda sürekli gezinmeyi bırakma](blog:how-to-stop-scrolling-your-phone) hakkındaki yazımızda ekran süresini kontrol altında tutmak için pratik ipuçları bulabilirsiniz."
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "Telefonda Reels videosu nasıl yapılır?",
+   "a": "Bir fikir seçin, iyi ışıkta 9:16 dikey çekin, duraksamaları kesin, altyazı ve müzik ekleyip dışa aktarın. Frame AI gibi bir mobil editör kurguyu ve altyazıları otomatik yapabilir."
+  },
+  {
+   "q": "Kısa video kaç saniye olmalı?",
+   "a": "Fikir ne kadar gerektiriyorsa o kadar, fazlası değil. Ana mesajı ilk saniyelere koyun ve söyler söylemez bitirin."
+  },
+  {
+   "q": "Videoya otomatik altyazı nasıl eklenir?",
+   "a": "Otomatik altyazı özelliği olan bir uygulama kullanın: konuşmayı tanır ve metni zamanlar. Frame AI'da 1, 2 veya 3 kelime ya da tam bir cümle gösterebilir ve istediğiniz satırı düzeltebilirsiniz."
+  },
+  {
+   "q": "Yüzümü göstermek istemezsem ne yapmalıyım?",
+   "a": "Ellerinizi, süreci ya da sonucu çekin ve seslendirme veya metinden sese ekleyin. Fotoğrafları canlandırabilir ya da otomatik kurguyla birleştirip video yapabilirsiniz."
+  },
+  {
+   "q": "Bilgisayarsız video yapılabilir mi?",
+   "a": "Evet. Çekim, kurgu, altyazı ve seslendirme eklemeyi ve dışa aktarmayı tamamen bir Android telefonda yapabilirsiniz."
+  }
+ ],
+ "related": [
+  "frame-ai",
+  "phone-detox",
+  "moment-now"
+ ]
+}

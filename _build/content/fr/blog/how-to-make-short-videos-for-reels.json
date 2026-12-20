@@ -1,0 +1,127 @@
+{
+ "slug": "how-to-make-short-videos-for-reels",
+ "date": "2026-12-20",
+ "title": "Créer des vidéos courtes pour Reels et Shorts sur mobile",
+ "description": "Comment créer des vidéos verticales courtes pour Reels, Shorts et TikTok sur votre téléphone : accroche, tournage, montage, sous-titres et routine simple.",
+ "h1": "Comment créer des vidéos courtes pour Reels et Shorts sur votre téléphone",
+ "lead": "Pas besoin de caméra, de studio ni d'ordinateur pour réussir une vidéo courte. Un téléphone, une idée claire et une routine simple suffisent. Voici un guide pratique, étape par étape, de la première seconde du clip jusqu'à l'export.",
+ "sections": [
+  {
+   "h2": "Partez d'une idée, pas de la caméra",
+   "p": [
+    "Si une vidéo courte ne fonctionne pas, c'est rarement à cause de la qualité : le plus souvent, l'idée est floue. Avant d'appuyer sur « enregistrer », complétez cette phrase : « Après avoir regardé, le spectateur saura / ressentira / essaiera… ». Si vous n'y arrivez pas en une ligne, la vidéo veut dire trop de choses.",
+    "Une vidéo, une idée. « Trois erreurs quand on prépare le thé », « comment je planifie ma semaine en cinq minutes », « le balcon avant et après le rangement » : ces formats marchent justement parce que l'essentiel se comprend dès le titre. Un grand sujet se découpe plus facilement en courte série qu'il ne se tasse dans un seul clip."
+   ]
+  },
+  {
+   "h2": "Tout se joue dans les premières secondes",
+   "p": [
+    "Dans un fil, on décide presque instantanément de continuer à regarder ou non. Placez donc le plus intéressant tout au début, pas l'introduction. Oubliez le « salut tout le monde, aujourd'hui je vais vous parler de… »."
+   ],
+   "ul": [
+    "Commencez par le résultat : montrez le plat prêt, la pièce rangée, le plan final, puis comment vous y êtes arrivé.",
+    "Posez une question que le spectateur s'est déjà posée : « Pourquoi votre téléphone est-il à plat dès le soir ? »",
+    "Annoncez un bénéfice concret : « Une astuce de 30 secondes pour une photo plus nette ».",
+    "Ajoutez une courte ligne de texte dès la première image, pour que l'essentiel soit clair même sans le son."
+   ]
+  },
+  {
+   "h2": "Filmer avec son téléphone : lumière, son, stabilité",
+   "p": [
+    "Tenez le téléphone à la verticale : Reels, Shorts et TikTok se regardent au format 9:16, et une vidéo verticale occupe tout l'écran. Essuyez l'objectif : une trace de doigt sur la lentille gâche plus de plans qu'un téléphone bon marché."
+   ],
+   "ul": [
+    "Lumière : placez-vous face à une fenêtre, pas dos à elle. Une lumière du jour douce vaut mieux que n'importe quel plafonnier.",
+    "Son : si vous parlez face caméra, filmez dans une pièce calme et rapprochez le téléphone. Une pièce meublée résonne moins qu'une pièce vide.",
+    "Stabilité : calez le téléphone contre des livres ou une tasse, ou utilisez un trépied simple. Des mouvements lents et fluides rendent mieux que des images tremblantes.",
+    "Filmez plus que nécessaire : plusieurs prises et quelques secondes de marge avant et après chaque action facilitent beaucoup le montage."
+   ]
+  },
+  {
+   "h2": "Montage : plans courts et rythme rapide",
+   "p": [
+    "Une vidéo courte se construit avec des plans courts. Coupez tout ce où il ne se passe rien : les silences avant la première phrase, les répétitions, les longues approches vers la caméra. Si un plan peut être retiré sans perdre le sens, retirez-le.",
+    "Restez honnête sur la durée : la vidéo doit durer exactement le temps dont l'idée a besoin. Mieux vaut finir quelques secondes plus tôt que faire attendre le spectateur. À la fin, proposez une étape simple : « enregistrez-la pour ne pas oublier », « essayez ce soir », « la suite demain »."
+   ]
+  },
+  {
+   "h2": "Sous-titres, voix off et musique",
+   "p": [
+    "Les vidéos courtes se regardent souvent sans le son : dans le bus, au travail, tard le soir. Les sous-titres permettent à votre vidéo de fonctionner en silence et aident aussi les personnes malentendantes. Des lignes courtes d'un à trois mots, calées sur la parole, se lisent plus facilement sur un petit écran que de longs paragraphes.",
+    "Si vous ne voulez pas parler face caméra, enregistrez une voix off ou utilisez la synthèse vocale. Choisissez une musique adaptée à l'ambiance et gardez-la plus basse que la voix. N'utilisez que des musiques dont vous avez les droits : les bibliothèques intégrées aux plateformes restent l'option la plus sûre."
+   ]
+  },
+  {
+   "h2": "Comment Frame AI aide à créer une vidéo sur votre téléphone",
+   "p": [
+    "Nikolay Shcherbakov a créé l'application Android [Frame AI](app:frame-ai) précisément pour ce genre de travail rapide, et il l'utilise lui-même pour réaliser les vidéos publicitaires de ses applications. Voici ce qu'elle peut faire à votre place :"
+   ],
+   "ul": [
+    "Montage automatique : sélectionnez photos et vidéos, l'application choisit elle-même le rythme, les transitions, le mouvement et les couleurs ; vous pouvez ajouter un titre et choisir un format : 9:16, 16:9, 1:1, 4:5 ou 3:4.",
+    "Sous-titres automatiques : elle reconnaît la parole dans la vidéo et l'audio et synchronise précisément les sous-titres ; affichez 1, 2 ou 3 mots ou une phrase entière, et corrigez n'importe quelle ligne.",
+    "Synthèse vocale : voix IA et vrais comédiens de doublage, jusqu'à 3000 caractères.",
+    "Le nettoyage de la voix supprime le bruit, le vent et la musique, et l'amélioration automatique corrige la luminosité, les couleurs et la balance des blancs en un geste.",
+    "Photo en vidéo : décrivez le mouvement et l'application crée une vidéo de 8 secondes avec du son, pratique quand vous avez une belle photo mais aucune séquence filmée. Nous l'expliquons en détail dans notre guide [comment transformer une photo en vidéo](blog:how-to-turn-a-photo-into-a-video)."
+   ]
+  },
+  {
+   "h2": "Une routine simple pour publier régulièrement",
+   "p": [
+    "Une vidéo par mois, c'est peu de pratique ; un rythme régulier apprend plus vite que n'importe quelle formation. Choisissez un rythme que vous pouvez vraiment tenir, par exemple deux vidéos par semaine, et découpez le travail en étapes :"
+   ],
+   "ol": [
+    "Une fois par semaine, notez cinq à dix idées, une ligne chacune.",
+    "Tournez plusieurs vidéos d'un coup, tant que la lumière et le décor sont en place.",
+    "Montez et ajoutez les sous-titres un autre jour, avec un regard neuf.",
+    "Avant de publier, regardez la vidéo une fois sans le son : l'essentiel est-il clair ?",
+    "Au bout d'une semaine, regardez quelles vidéos ont été vues jusqu'au bout et faites-en d'autres dans le même esprit."
+   ]
+  },
+  {
+   "h2": "Les erreurs fréquentes des débutants",
+   "p": [
+    "Presque tout le monde commence par les mêmes erreurs, et toutes se corrigent facilement :"
+   ],
+   "ul": [
+    "Une longue introduction avant d'en venir au fait.",
+    "Une vidéo horizontale avec des bandes noires en haut et en bas.",
+    "Des plans sombres ou à contre-jour où l'on ne voit pas le visage.",
+    "Une musique plus forte que la voix, ou pas de sous-titres du tout.",
+    "La quête de perfection : une vidéo restée un mois dans les brouillons ne vous apprend rien. Publiez, tirez-en des leçons, faites mieux la suivante."
+   ]
+  },
+  {
+   "h2": "Créer des vidéos sans se perdre dans le fil",
+   "p": [
+    "Quand on crée du contenu, on peut facilement passer des heures dans le fil « pour s'inspirer » sans jamais tourner une seule vidéo. Regardez quelques exemples avec une question précise en tête (comment l'auteur commence-t-il, où coupe-t-il ?), puis fermez l'application et filmez. Notre article [comment arrêter de scroller sur son téléphone](blog:how-to-stop-scrolling-your-phone) donne des conseils pratiques pour garder le temps d'écran sous contrôle."
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "Comment faire un Reels sur son téléphone ?",
+   "a": "Choisissez une seule idée, filmez à la verticale en 9:16 avec une bonne lumière, coupez les silences, ajoutez sous-titres et musique, puis exportez. Un éditeur mobile comme Frame AI peut faire le montage et les sous-titres automatiquement."
+  },
+  {
+   "q": "Quelle durée pour une vidéo courte ?",
+   "a": "Le temps dont l'idée a besoin, pas plus. Montrez l'essentiel dans les premières secondes et arrêtez dès que tout est dit."
+  },
+  {
+   "q": "Comment ajouter des sous-titres automatiquement à une vidéo ?",
+   "a": "Utilisez une application avec sous-titres automatiques : elle reconnaît la parole et synchronise le texte. Dans Frame AI, vous pouvez afficher 1, 2 ou 3 mots ou une phrase entière et corriger n'importe quelle ligne."
+  },
+  {
+   "q": "Et si je ne veux pas montrer mon visage ?",
+   "a": "Filmez vos mains, le processus ou le résultat, et ajoutez une voix off ou la synthèse vocale. Les photos peuvent être animées ou assemblées en vidéo grâce au montage automatique."
+  },
+  {
+   "q": "Peut-on faire une vidéo sans ordinateur ?",
+   "a": "Oui. Vous pouvez filmer, monter, ajouter sous-titres et voix off, puis exporter, entièrement sur un téléphone Android."
+  }
+ ],
+ "related": [
+  "frame-ai",
+  "phone-detox",
+  "moment-now"
+ ]
+}

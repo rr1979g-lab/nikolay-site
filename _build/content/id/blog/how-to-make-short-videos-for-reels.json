@@ -1,0 +1,127 @@
+{
+ "slug": "how-to-make-short-videos-for-reels",
+ "date": "2026-12-20",
+ "title": "Cara Membuat Video Pendek untuk Reels dan Shorts di HP",
+ "description": "Cara membuat video pendek vertikal untuk Reels, Shorts, dan TikTok di HP: hook, pengambilan gambar, editing, subtitle, dan rutinitas sederhana.",
+ "h1": "Cara membuat video pendek untuk Reels dan Shorts di HP",
+ "lead": "Anda tidak butuh kamera, studio, atau komputer untuk membuat video pendek yang bagus. Cukup HP, ide yang jelas, dan rutinitas sederhana. Berikut panduan praktis langkah demi langkah, dari detik pertama video sampai ekspor.",
+ "sections": [
+  {
+   "h2": "Mulai dari satu ide, bukan dari kamera",
+   "p": [
+    "Alasan paling umum video pendek kurang berhasil bukan kualitas yang buruk, melainkan ide yang kabur. Sebelum menekan tombol rekam, lengkapi kalimat ini: “Setelah menonton, penonton akan tahu / merasakan / mencoba…”. Jika Anda tidak bisa melengkapinya dalam satu baris, video Anda mencoba menyampaikan terlalu banyak hal.",
+    "Satu video, satu gagasan. “Tiga kesalahan saat menyeduh teh”, “cara saya merencanakan minggu dalam lima menit”, “balkon sebelum dan sesudah dibersihkan” adalah format yang bagus justru karena intinya sudah jelas dari judulnya. Topik besar lebih mudah dipecah menjadi seri pendek daripada dijejalkan ke satu video."
+   ]
+  },
+  {
+   "h2": "Detik-detik pertama menentukan segalanya",
+   "p": [
+    "Di feed, orang memutuskan hampir seketika apakah akan terus menonton. Jadi, letakkan bagian paling menarik di awal, bukan pembukaannya. Lewati “halo semuanya, hari ini saya mau cerita…”."
+   ],
+   "ul": [
+    "Mulai dari hasilnya: tunjukkan masakan yang sudah jadi, kamar yang rapi, adegan akhir, lalu tunjukkan cara mencapainya.",
+    "Ajukan pertanyaan yang pernah ditanyakan penonton pada dirinya sendiri: “Kenapa baterai HP Anda habis sebelum malam?”",
+    "Sebutkan manfaat yang spesifik: “Trik 30 detik untuk foto yang lebih tajam”.",
+    "Tambahkan satu baris teks pendek di layar sejak frame pertama agar intinya jelas bahkan tanpa suara."
+   ]
+  },
+  {
+   "h2": "Cara merekam dengan HP: cahaya, suara, stabilitas",
+   "p": [
+    "Pegang HP secara vertikal: Reels, Shorts, dan TikTok ditonton dalam format 9:16, dan rekaman vertikal memenuhi seluruh layar. Lap lensanya: sidik jari di kaca merusak lebih banyak rekaman daripada HP murah."
+   ],
+   "ul": [
+    "Cahaya: berdirilah menghadap jendela, bukan membelakanginya. Cahaya siang yang lembut mengalahkan lampu langit-langit mana pun.",
+    "Suara: jika Anda berbicara ke kamera, rekam di ruangan yang tenang dan pegang HP lebih dekat. Ruangan berperabot lebih sedikit gemanya daripada ruangan kosong.",
+    "Stabilitas: sandarkan HP ke tumpukan buku atau mug, atau gunakan tripod sederhana. Gerakan pelan dan halus terlihat lebih baik daripada yang goyang.",
+    "Rekam lebih banyak dari yang dibutuhkan: beberapa kali take dan beberapa detik ekstra sebelum dan sesudah setiap gerakan membuat editing jauh lebih mudah."
+   ]
+  },
+  {
+   "h2": "Editing: potongan pendek dan tempo cepat",
+   "p": [
+    "Video pendek tersusun dari potongan-potongan pendek. Potong semua bagian yang tidak ada kejadiannya: jeda sebelum mulai bicara, kalimat yang diulang, berjalan lama ke arah kamera. Jika sebuah potongan bisa dibuang tanpa mengubah maknanya, buang saja.",
+    "Jujurlah soal durasi: panjang video harus pas dengan kebutuhan idenya. Lebih baik selesai beberapa detik lebih cepat daripada membuat penonton menunggu. Di akhir, tambahkan langkah berikutnya yang sederhana: “simpan supaya tidak lupa”, “coba malam ini”, “bagian dua besok”."
+   ]
+  },
+  {
+   "h2": "Subtitle, sulih suara, dan musik",
+   "p": [
+    "Video pendek sering ditonton tanpa suara: di bus, di kantor, larut malam. Subtitle membuat video Anda tetap tersampaikan tanpa suara dan juga membantu orang yang pendengarannya kurang baik. Baris pendek berisi satu sampai tiga kata yang disinkronkan dengan ucapan lebih mudah dibaca di layar kecil daripada paragraf panjang.",
+    "Jika tidak ingin berbicara di depan kamera, rekam sulih suara atau gunakan text to speech. Pilih musik yang sesuai suasana dan atur volumenya lebih pelan daripada suara Anda. Gunakan hanya musik yang memang boleh Anda pakai: pustaka musik bawaan platform adalah pilihan paling aman."
+   ]
+  },
+  {
+   "h2": "Bagaimana Frame AI membantu membuat video di HP",
+   "p": [
+    "Nikolay Shcherbakov membuat aplikasi Android [Frame AI](app:frame-ai) justru untuk pekerjaan cepat seperti ini, dan ia sendiri membuat video iklan aplikasinya dengan aplikasi ini. Inilah yang bisa dikerjakannya untuk Anda:"
+   ],
+   "ul": [
+    "Edit otomatis: pilih foto dan video, lalu aplikasi akan memilih sendiri tempo, transisi, gerakan, dan warna; Anda bisa menambahkan judul dan memilih rasio aspek: 9:16, 16:9, 1:1, 4:5, atau 3:4.",
+    "Subtitle otomatis: mengenali ucapan dalam video dan audio serta menyinkronkan teks dengan tepat; tampilkan 1, 2, atau 3 kata atau satu frasa utuh, dan perbaiki baris mana pun.",
+    "Text to speech: suara AI dan pengisi suara sungguhan, hingga 3000 karakter.",
+    "Pembersih suara menghilangkan bising, angin, dan musik, sedangkan peningkatan otomatis memperbaiki kecerahan, warna, dan white balance dengan sekali ketuk.",
+    "Foto jadi video: jelaskan gerakannya, lalu aplikasi membuat video 8 detik lengkap dengan suara. Praktis saat Anda punya foto bagus tapi tidak punya rekaman. Kami membahasnya secara detail dalam panduan [cara mengubah foto menjadi video](blog:how-to-turn-a-photo-into-a-video)."
+   ]
+  },
+  {
+   "h2": "Rutinitas sederhana agar konsisten membuat video",
+   "p": [
+    "Satu video sebulan hanya memberi sedikit latihan; ritme yang stabil mengajari Anda lebih cepat daripada kursus apa pun. Pilih ritme yang benar-benar bisa Anda jaga, misalnya dua video seminggu, lalu bagi pekerjaan menjadi beberapa tahap:"
+   ],
+   "ol": [
+    "Seminggu sekali, tulis lima sampai sepuluh ide di catatan, masing-masing satu baris.",
+    "Rekam beberapa video sekaligus selagi cahaya dan perlengkapan sudah siap.",
+    "Edit dan tambahkan subtitle di hari lain dengan pikiran yang segar.",
+    "Sebelum mengunggah, tonton video sekali tanpa suara: apakah intinya jelas?",
+    "Setelah seminggu, lihat video mana yang ditonton sampai habis, lalu buat lebih banyak yang serupa."
+   ]
+  },
+  {
+   "h2": "Kesalahan umum pemula",
+   "ul": [
+    "Pembukaan yang panjang sebelum masuk ke inti.",
+    "Rekaman horizontal dengan garis hitam di atas dan bawah.",
+    "Gambar gelap atau membelakangi cahaya sehingga wajah tidak terlihat.",
+    "Musik lebih keras daripada suara, atau tidak ada subtitle sama sekali.",
+    "Mengejar kesempurnaan: video yang tersimpan di draf selama sebulan tidak mengajarkan apa-apa. Unggah, pelajari, dan buat video berikutnya lebih baik."
+   ],
+   "p": [
+    "Hampir semua orang memulai dengan kesalahan yang sama, dan semuanya mudah diperbaiki:"
+   ]
+  },
+  {
+   "h2": "Buat video tanpa tersesat di feed",
+   "p": [
+    "Saat membuat konten, mudah sekali menghabiskan berjam-jam di feed “untuk riset” dan akhirnya tidak menghasilkan video sama sekali. Tonton beberapa contoh dengan pertanyaan spesifik di kepala (bagaimana kreatornya membuka video, di mana ia memotong), lalu tutup aplikasinya dan mulai merekam. Artikel kami tentang [cara berhenti scroll HP](blog:how-to-stop-scrolling-your-phone) berisi tips praktis agar waktu layar tetap terkendali."
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "Bagaimana cara membuat video Reels di HP?",
+   "a": "Pilih satu ide, rekam secara vertikal 9:16 dengan cahaya yang bagus, potong jeda, tambahkan subtitle dan musik, lalu ekspor. Editor di HP seperti Frame AI bisa melakukan editing dan subtitle secara otomatis."
+  },
+  {
+   "q": "Berapa durasi ideal video pendek?",
+   "a": "Sepanjang yang dibutuhkan idenya, tidak lebih. Sampaikan poin utama di detik-detik pertama dan selesaikan begitu Anda sudah menyampaikannya."
+  },
+  {
+   "q": "Bagaimana cara menambahkan subtitle otomatis ke video?",
+   "a": "Gunakan aplikasi dengan subtitle otomatis: aplikasi akan mengenali ucapan dan menyinkronkan teks. Di Frame AI Anda bisa menampilkan 1, 2, atau 3 kata atau satu frasa utuh, dan memperbaiki baris mana pun."
+  },
+  {
+   "q": "Bagaimana jika saya tidak ingin menunjukkan wajah?",
+   "a": "Rekam tangan Anda, prosesnya, atau hasilnya, lalu tambahkan sulih suara atau text to speech. Foto bisa dianimasikan atau digabung menjadi video dengan edit otomatis."
+  },
+  {
+   "q": "Bisakah membuat video tanpa komputer?",
+   "a": "Bisa. Anda bisa merekam, mengedit, menambahkan subtitle dan sulih suara, serta mengekspor video sepenuhnya di HP Android."
+  }
+ ],
+ "related": [
+  "frame-ai",
+  "phone-detox",
+  "moment-now"
+ ]
+}

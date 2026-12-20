@@ -1,0 +1,127 @@
+{
+ "slug": "how-to-make-short-videos-for-reels",
+ "date": "2026-12-20",
+ "title": "How to Make Short Videos for Reels and Shorts on Your Phone",
+ "description": "How to make short vertical videos for Reels, Shorts and TikTok on your phone: hook, filming, editing, subtitles and a simple routine. Step-by-step guide.",
+ "h1": "How to make short videos for Reels and Shorts on your phone",
+ "lead": "You don't need a camera, a studio or a computer to make a good short video. A phone, a clear idea and a simple routine are enough. Here is a practical step-by-step guide, from the first second of the clip to export.",
+ "sections": [
+  {
+   "h2": "Start with one idea, not with the camera",
+   "p": [
+    "The most common reason short videos fall flat is not poor quality but a blurry idea. Before you press record, finish this sentence: “After watching, the viewer will know / feel / try…”. If you can't finish it in one line, the video is trying to say too much.",
+    "One video, one thought. “Three mistakes when brewing tea”, “how I plan my week in five minutes”, “before and after cleaning the balcony” are good formats precisely because the point is clear from the title. A big topic is easier to split into a short series than to squeeze into one clip."
+   ]
+  },
+  {
+   "h2": "The first seconds decide everything",
+   "p": [
+    "In a feed people decide almost instantly whether to keep watching. So put the most interesting part at the very start, not the introduction. Skip “hi everyone, today I'll tell you…”."
+   ],
+   "ul": [
+    "Start with the result: show the finished dish, the tidy room, the final shot — then show how you got there.",
+    "Ask a question the viewer has asked themselves: “Why does your phone die by evening?”",
+    "Name a specific benefit: “A 30-second trick for a sharper photo”.",
+    "Add a short text line on the screen in the first frame so the point is clear even without sound."
+   ]
+  },
+  {
+   "h2": "How to film on your phone: light, sound, stability",
+   "p": [
+    "Hold the phone vertically: Reels, Shorts and TikTok are watched in 9:16 format, and vertical footage fills the whole screen. Wipe the lens — a fingerprint on the glass spoils more shots than a cheap phone."
+   ],
+   "ul": [
+    "Light: stand facing a window, not with your back to it. Soft daylight beats any ceiling lamp.",
+    "Sound: if you speak to the camera, film in a quiet room and hold the phone closer. A furnished room echoes less than an empty one.",
+    "Stability: rest the phone against books or a mug, or use a simple tripod. Smooth, slow movements look better than shaky ones.",
+    "Shoot more than you need: several takes and a few extra seconds before and after each action make editing much easier."
+   ]
+  },
+  {
+   "h2": "Editing: short clips and a quick pace",
+   "p": [
+    "Short videos are built from short shots. Cut everything where nothing happens: the pauses before you start speaking, repeated phrases, long walks to the camera. If a shot can be removed and the meaning stays, remove it.",
+    "Keep the length honest: the video should be exactly as long as the idea needs. It is better to finish a few seconds early than to make the viewer wait. At the end, add a simple next step: “save it so you don't forget”, “try it tonight”, “part two tomorrow”."
+   ]
+  },
+  {
+   "h2": "Subtitles, voiceover and music",
+   "p": [
+    "Short videos are often watched without sound — on the bus, at work, late at night. Subtitles let your video work in silence and also help people who hear poorly. Short lines of one to three words, timed to your speech, are easier to read on a small screen than long paragraphs.",
+    "If you don't want to speak on camera, record a voiceover or use text to speech. Pick music that suits the mood and keep it quieter than your voice. Use only music you have the right to use: the platforms' own libraries are the safest option."
+   ]
+  },
+  {
+   "h2": "How Frame AI helps make a video on your phone",
+   "p": [
+    "Nikolay Shcherbakov created the Android app [Frame AI](app:frame-ai) for exactly this kind of quick work, and he makes ad videos for his own apps in it. Here is what it can take off your hands:"
+   ],
+   "ul": [
+    "Auto-edit: select photos and videos, and the app picks the pacing, transitions, motion and color itself; you can add a title and choose an aspect ratio — 9:16, 16:9, 1:1, 4:5 or 3:4.",
+    "Auto subtitles: it recognizes speech in video and audio and times the captions precisely; show 1, 2 or 3 words or a whole phrase and fix any line.",
+    "Text to speech: AI voices and real voice actors, up to 3000 characters.",
+    "Voice cleanup removes noise, wind and music, and auto enhance fixes brightness, color and white balance in one tap.",
+    "Photo to video: describe the motion, and the app creates an 8-second video with sound — handy when you have a great photo but no footage. We covered it in detail in our guide on [how to turn a photo into a video](blog:how-to-turn-a-photo-into-a-video)."
+   ]
+  },
+  {
+   "h2": "A simple routine for regular videos",
+   "p": [
+    "One video a month gives little practice; a steady rhythm teaches faster than any course. Choose a pace you can really keep — say, two videos a week — and split the work into stages:"
+   ],
+   "ol": [
+    "Once a week, write down five to ten ideas in your notes, one line each.",
+    "Film several videos in one go while the light and setup are already in place.",
+    "Edit and add subtitles on a separate day with a fresh eye.",
+    "Before publishing, watch the video once without sound: is the point clear?",
+    "After a week, look at which videos people watched to the end and make more like them."
+   ]
+  },
+  {
+   "h2": "Common beginner mistakes",
+   "ul": [
+    "A long introduction before the point.",
+    "Horizontal footage with black bars at the top and bottom.",
+    "Dark or backlit shots where the face can't be seen.",
+    "Music louder than the voice, or no subtitles at all.",
+    "Chasing perfection: a video that sat in drafts for a month teaches you nothing. Publish, learn, make the next one better."
+   ],
+   "p": [
+    "Almost everyone starts with the same mistakes, and all of them are easy to fix:"
+   ]
+  },
+  {
+   "h2": "Make videos without getting lost in the feed",
+   "p": [
+    "When you make content, it's easy to spend hours in the feed “for research” and end up with no video at all. Watch a few examples with a specific question in mind — how does the author start, where do they cut — then close the app and film. Our article on [how to stop scrolling your phone](blog:how-to-stop-scrolling-your-phone) has practical tips for keeping screen time under control."
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "How do I make a Reels video on my phone?",
+   "a": "Choose one idea, film vertically in 9:16 in good light, cut the pauses, add subtitles and music, then export. A mobile editor such as Frame AI can do the editing and subtitles automatically."
+  },
+  {
+   "q": "How long should a short video be?",
+   "a": "As long as the idea needs and no longer. Put the main point in the first seconds and finish as soon as you have said it."
+  },
+  {
+   "q": "How do I add subtitles to a video automatically?",
+   "a": "Use an app with auto subtitles: it recognizes speech and times the text. In Frame AI you can show 1, 2 or 3 words or a whole phrase and fix any line."
+  },
+  {
+   "q": "What if I don't want to show my face?",
+   "a": "Film your hands, the process or the result, and add a voiceover or text to speech. Photos can be animated or combined into a video with auto-edit."
+  },
+  {
+   "q": "Can I make a video without a computer?",
+   "a": "Yes. You can film, edit, add subtitles and voiceover, and export entirely on an Android phone."
+  }
+ ],
+ "related": [
+  "frame-ai",
+  "phone-detox",
+  "moment-now"
+ ]
+}
