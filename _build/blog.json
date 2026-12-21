@@ -1,6 +1,11 @@
 {
  "posts": [
   {
+   "slug": "evening-reflection-journal",
+   "slug_ru": "vechernij-dnevnik",
+   "date": "2026-12-21"
+  },
+  {
    "slug": "how-to-make-short-videos-for-reels",
    "slug_ru": "kak-delat-korotkie-video",
    "date": "2026-12-20"

@@ -28,7 +28,7 @@ Nikolay may add, remove or reorder lines at any time.
 - [x] (2026-12-18) how-to-understand-why-something-happens | kak-ponyat-prichinu | Как разобраться, почему это произошло: метод вопросов | links: figure-out-why, the-right-choice
 - [x] (2026-12-19) how-to-lose-weight-without-diets | kak-pohudet-bez-diet | Как похудеть без жёстких диет: личная история и выводы | links: minus-25-kg, perennial
 - [x] (2026-12-20) how-to-make-short-videos-for-reels | kak-delat-korotkie-video | Как делать короткие видео для Reels и Shorts на телефоне | links: frame-ai
-- [ ] evening-reflection-journal | vechernij-dnevnik | Вечерний дневник: 3 вопроса, которые меняют жизнь | links: life-compass, moment-now
+- [x] (2026-12-21) evening-reflection-journal | vechernij-dnevnik | Вечерний дневник: 3 вопроса, которые меняют жизнь | links: life-compass, moment-now
 - [ ] how-to-stop-sugar-cravings | kak-perestat-est-sladkoe | Как перестать есть сладкое: что делать, когда тянет | links: free-again, minus-25-kg
 - [ ] reduce-food-waste-at-home | kak-ne-vybrasyvat-produkty | Как перестать выбрасывать продукты: меню на неделю | links: fridge
 - [ ] intuition-exercises-daily | uprazhneniya-dlya-intuicii-na-kazhdyj-den | 10 упражнений для интуиции на каждый день | links: intuition-trainer, the-intuition-code
