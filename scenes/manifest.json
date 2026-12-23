@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22T08:47:39.958Z",
+  "updated": "2026-12-23T08:43:48.611Z",
   "base": "https://nikolayshcherbakov.com/scenes/",
   "themes": {
     "phone-detox": [
@@ -57,26 +57,32 @@
       "my-fridge/2026-12-16.jpg"
     ],
     "figure-out-why": [
+      "figure-out-why/2026-12-23.jpg",
       "figure-out-why/2026-12-19.jpg",
       "figure-out-why/2026-12-16.jpg"
     ],
     "vovremya": [
+      "vovremya/2026-12-23.jpg",
       "vovremya/2026-12-20.jpg",
       "vovremya/2026-12-16.jpg"
     ],
     "ferment-lab": [
+      "ferment-lab/2026-12-23.jpg",
       "ferment-lab/2026-12-20.jpg",
       "ferment-lab/2026-12-17.jpg"
     ],
     "frame-ai": [
+      "frame-ai/2026-12-23.jpg",
       "frame-ai/2026-12-20.jpg",
       "frame-ai/2026-12-17.jpg"
     ],
     "books": [
+      "books/2026-12-23.jpg",
       "books/2026-12-20.jpg",
       "books/2026-12-17.jpg"
     ],
     "myloveday-problem": [
+      "myloveday-problem/2026-12-23.jpg",
       "myloveday-problem/2026-12-20.jpg",
       "myloveday-problem/2026-12-17.jpg"
     ],
