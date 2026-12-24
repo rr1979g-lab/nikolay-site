@@ -1,0 +1,174 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="script-src 'self' https://gc.zgo.at; object-src 'none'; base-uri 'self'; form-action 'self'; upgrade-insecure-requests">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Калькуляторы управляющего магазином — «Анатомия прибыльного магазина»</title>
+<meta name="description" content="Бесплатные калькуляторы к книге Николая Щербакова «Анатомия прибыльного магазина»: потенциал района по методу «Мишень», точка безубыточности, рычаги прибыли и аудит привлекательности на 100 баллов.">
+<link rel="canonical" href="https://nikolayshcherbakov.com/ru/magazin/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Калькуляторы управляющего магазином">
+<meta property="og:description" content="Посчитайте потенциал района, точку безубыточности и прибыль своего магазина — бесплатно, по методике книги «Анатомия прибыльного магазина».">
+<meta property="og:url" content="https://nikolayshcherbakov.com/ru/magazin/">
+<meta property="og:locale" content="ru_RU">
+<meta name="theme-color" content="#1B2B6E">
+<link rel="icon" href="/img/favicon.svg" type="image/svg+xml">
+<style>
+:root{--navy:#1B2B6E;--blue:#1D47B5;--teal:#2A9D8F;--sand:#E9C46A;--coral:#E76F51;--bg:#F5F7FC;--card:#fff;--line:#DCE5FF;--text:#14205A;--muted:#5B6770}
+*{box-sizing:border-box}
+body{margin:0;font-family:Nunito,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--bg);color:var(--text);line-height:1.5;font-size:17px}
+header{background:var(--navy);color:#fff;padding:28px 18px 22px}
+header .wrap,main,footer{max-width:860px;margin:0 auto}
+header a.home{color:#AFC0F0;text-decoration:none;font-size:14px}
+h1{font-size:28px;line-height:1.2;margin:10px 0 8px}
+header p{margin:0;color:#DCE5FF}
+nav.tabs{display:flex;gap:8px;overflow-x:auto;padding:14px 18px;max-width:860px;margin:0 auto;position:sticky;top:0;background:var(--bg);z-index:5}
+nav.tabs button{flex:0 0 auto;border:1px solid var(--line);background:#fff;color:var(--navy);border-radius:999px;padding:9px 15px;font:inherit;font-size:15px;font-weight:700;cursor:pointer}
+nav.tabs button.on{background:var(--navy);color:#fff;border-color:var(--navy)}
+main{padding:0 14px 30px}
+section.tool{display:none}
+section.tool.on{display:block}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px;margin:0 0 14px}
+h2{font-size:22px;margin:4px 0 6px}
+h3{font-size:18px;margin:14px 0 8px}
+.lead{color:var(--muted);margin:0 0 12px;font-size:15px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px}
+label{display:block;font-size:14px;font-weight:700;color:var(--navy)}
+label small{display:block;font-weight:400;color:var(--muted)}
+input[type=number]{width:100%;margin-top:4px;padding:11px 12px;border:1px solid #C9D4F2;border-radius:10px;font:inherit;font-size:17px;color:var(--text);background:#fff}
+input:focus{outline:2px solid var(--blue);outline-offset:1px}
+.res{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px;margin-top:14px}
+.kpi{background:#EEF3FB;border-radius:12px;padding:12px}
+.kpi b{display:block;font-size:22px;color:var(--navy)}
+.kpi span{font-size:13px;color:var(--muted)}
+.kpi.good{background:#E3F3F0}.kpi.good b{color:#1E7A6E}
+.kpi.bad{background:#FCE9E3}.kpi.bad b{color:#B4482D}
+.kpi.warn{background:#FBF1D6}
+.note{font-size:14px;color:var(--muted);margin-top:10px}
+table{width:100%;border-collapse:collapse;font-size:15px}
+th,td{padding:8px 6px;border-bottom:1px solid var(--line);text-align:right;vertical-align:middle}
+th:first-child,td:first-child{text-align:left}
+th{font-size:13px;color:var(--muted);font-weight:700}
+.house input{padding:8px;font-size:15px;min-width:64px}
+.scroll{overflow-x:auto}
+.btn{display:inline-block;border:0;background:var(--blue);color:#fff;font:inherit;font-weight:700;font-size:15px;padding:10px 16px;border-radius:10px;cursor:pointer;margin-top:12px}
+.btn.ghost{background:#fff;color:var(--blue);border:1px solid var(--blue)}
+.x{border:0;background:none;color:var(--coral);font-size:20px;cursor:pointer;padding:0 4px}
+.tag{display:inline-block;border-radius:999px;padding:2px 9px;font-size:13px;font-weight:700}
+.tag.t-good{background:#E3F3F0;color:#1E7A6E}.tag.t-mid{background:#FBF1D6;color:#8A6A12}.tag.t-bad{background:#FCE9E3;color:#B4482D}
+.crit{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:9px 0;border-bottom:1px solid var(--line);font-size:15px}
+.seg{display:flex;flex:0 0 auto}
+.seg button{border:1px solid #C9D4F2;background:#fff;font:inherit;font-weight:700;width:42px;padding:7px 0;cursor:pointer;color:var(--navy)}
+.seg button:first-child{border-radius:9px 0 0 9px}.seg button:last-child{border-radius:0 9px 9px 0}
+.seg button.on[data-v="0"]{background:var(--coral);color:#fff;border-color:var(--coral)}
+.seg button.on[data-v="2"]{background:var(--sand);color:var(--text);border-color:var(--sand)}
+.seg button.on[data-v="4"]{background:var(--teal);color:#fff;border-color:var(--teal)}
+.bar{height:10px;background:#E4EAF8;border-radius:6px;overflow:hidden;margin-top:6px}
+.bar i{display:block;height:100%;background:var(--teal)}
+.book{background:linear-gradient(135deg,#1B2B6E,#1D47B5);color:#fff;border:0}
+.book a{color:#FFE08A}
+footer{padding:10px 18px 40px;font-size:14px;color:var(--muted)}
+footer a{color:var(--blue)}
+@media(max-width:520px){h1{font-size:24px}body{font-size:16px}}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+<a class="home" href="/ru/">← nikolayshcherbakov.com</a>
+<h1>Калькуляторы управляющего магазином</h1>
+<p>Бесплатные инструменты к книге «Анатомия прибыльного магазина». Подставьте цифры своего магазина — расчёт идёт прямо в браузере, данные никуда не отправляются.</p>
+</div></header>
+
+<nav class="tabs" aria-label="Калькуляторы">
+<button data-tab="target" class="on">«Мишень»</button>
+<button data-tab="profit">Прибыль и безубыточность</button>
+<button data-tab="levers">Рычаги прибыли</button>
+<button data-tab="audit">Аудит на 100 баллов</button>
+</nav>
+
+<main>
+<!-- 1. TARGET -->
+<section class="tool on" id="target">
+<div class="card">
+<h2>Потенциал района: метод «Мишень»</h2>
+<p class="lead">Сколько посещений в день может давать каждый дом и сколько он даёт сейчас. Дома с низким проникновением — ваши мишени для листовок.</p>
+<div class="grid">
+<label>Чеков в магазине в день<small>среднее за неделю</small><input type="number" id="t-checks" value="1000" min="0"></label>
+<label>Всего опрошено покупателей<small>обычно 200: 100 в будни, 100 в выходные</small><input type="number" id="t-total" value="200" min="1"></label>
+</div>
+<h3>Дома района</h3>
+<p class="note" style="margin-top:0">На телефоне таблицу можно листать вбок.</p>
+<div class="scroll"><table id="t-table">
+<thead><tr><th>Дом</th><th>Квартир</th><th>Доля захо­дящих, %</th><th>Частота в неделю</th><th>Опрошено из дома</th><th>Потен­циал</th><th>Факт</th><th>Проник­новение</th><th></th></tr></thead>
+<tbody></tbody>
+</table></div>
+<button class="btn ghost" id="t-add">+ Добавить дом</button>
+<div class="res" id="t-res"></div>
+<p class="note">Потенциал = квартиры × доля заходящих × частота в неделю ÷ 7. Факт = доля опрошенных из дома × чеки в день. Частота: ориентир для ближнего сектора — около 5 раз в неделю, для дальнего — около 2,5. Если из дома никто не попал в опрос, это не значит, что оттуда никто не ходит, — но проникновение явно низкое, его стоит проверить.</p>
+</div>
+</section>
+
+<!-- 2. PROFIT -->
+<section class="tool" id="profit">
+<div class="card">
+<h2>Прибыль и точка безубыточности</h2>
+<p class="lead">Отчёт о прибыли за месяц, точка безубыточности и запас прочности. Все суммы — без НДС.</p>
+<div class="grid">
+<label>Выручка за месяц, ₽<input type="number" id="p-rev" value="9000000" min="0"></label>
+<label>Валовая маржа, %<small>(выручка − себестоимость) ÷ выручка</small><input type="number" id="p-margin" value="25" step="0.1"></label>
+<label>Потери, % от выручки<small>списания + недостачи</small><input type="number" id="p-loss" value="2" step="0.1"></label>
+<label>ФОТ с налогами, ₽<input type="number" id="p-fot" value="810000" min="0"></label>
+<label>Аренда, ₽<input type="number" id="p-rent" value="500000" min="0"></label>
+<label>Коммунальные, ₽<input type="number" id="p-util" value="150000" min="0"></label>
+<label>Прочие расходы, ₽<input type="number" id="p-other" value="160000" min="0"></label>
+</div>
+<div class="res" id="p-res"></div>
+<p class="note">Точка безубыточности = постоянные расходы ÷ (маржа − потери). Это ориентир для текущих условий: при сильном росте или падении продаж расходы на персонал и аренду тоже меняются. Расчёт по одному месяцу — прогноз; для решений берите данные хотя бы за три месяца.</p>
+</div>
+</section>
+
+<!-- 3. LEVERS -->
+<section class="tool" id="levers">
+<div class="card">
+<h2>Рычаги прибыли: что даст больше</h2>
+<p class="lead">Базовые цифры берутся из вкладки «Прибыль и безубыточность». Задайте, насколько можно улучшить каждый показатель, — калькулятор покажет прирост прибыли в месяц.</p>
+<div class="grid">
+<label>Снизить потери на, п.п.<small>например, с 2% до 1,5% — это 0,5</small><input type="number" id="l-loss" value="0.5" step="0.1"></label>
+<label>Увеличить продажи на, %<input type="number" id="l-sales" value="5" step="0.5"></label>
+<label>Снизить аренду на, %<input type="number" id="l-rent" value="10" step="1"></label>
+<label>Поднять маржу на, п.п.<small>например, с 25% до 26% — это 1</small><input type="number" id="l-margin" value="1" step="0.1"></label>
+</div>
+<div class="scroll"><table id="l-table" style="margin-top:14px">
+<thead><tr><th>Рычаг</th><th>+ к прибыли в месяц</th><th>Рост прибыли</th></tr></thead><tbody></tbody>
+</table></div>
+<p class="note">Рост продаж считается с текущей маржой за вычетом потерь, при тех же постоянных расходах. Рычаги не складываются механически: при росте продаж растут и потери в рублях.</p>
+</div>
+</section>
+
+<!-- 4. AUDIT -->
+<section class="tool" id="audit">
+<div class="card">
+<h2>Аудит привлекательности на 100 баллов</h2>
+<p class="lead">Пройдите по магазину в час пик. Каждый критерий: 4 — выполнено полностью, 2 — частично, 0 — не выполнено.</p>
+<div id="a-list"></div>
+<div class="res" id="a-res"></div>
+<button class="btn ghost" id="a-reset">Сбросить аудит</button>
+</div>
+</section>
+
+<div class="card book">
+<h2 style="margin-top:0">Книга «Анатомия прибыльного магазина»</h2>
+<p style="margin:0 0 8px">Как увеличить продажи, сократить потери и построить эффективную команду. Методика, формулы, чек-листы и программа внедрения на 90 дней — из опыта управления 41 магазином.</p>
+<p style="margin:0">Автор — Николай Щербаков. Вопросы и отзывы: <a href="mailto:nikolayintuition@gmail.com">nikolayintuition@gmail.com</a></p>
+</div>
+</main>
+
+<footer>
+<p>Расчёты носят справочный характер и не заменяют бухгалтерскую или юридическую консультацию. Данные хранятся только в вашем браузере.</p>
+<p><a href="/ru/">nikolayshcherbakov.com</a></p>
+</footer>
+<script src="app.js"></script>
+<script data-goatcounter="https://nikolayshcherbakov.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+</body>
+</html>
