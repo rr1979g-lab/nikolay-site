@@ -1,6 +1,11 @@
 {
  "posts": [
   {
+   "slug": "intuition-exercises-daily",
+   "slug_ru": "uprazhneniya-dlya-intuicii-na-kazhdyj-den",
+   "date": "2026-12-24"
+  },
+  {
    "slug": "reduce-food-waste-at-home",
    "slug_ru": "kak-ne-vybrasyvat-produkty",
    "date": "2026-12-23"
