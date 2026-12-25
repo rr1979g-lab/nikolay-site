@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="ru"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Родня: семейное древо</title>
+<meta name="description" content="Бесплатное семейное древо онлайн: родители, деды, прадеды и вся родня. Без регистрации, с фото, историями, плакатом и GEDCOM.">
+<link rel="canonical" href="https://nikolayshcherbakov.com/rodnya/">
+<meta property="og:title" content="Родня: семейное древо онлайн"><meta property="og:description" content="Бесплатное семейное древо онлайн: родители, деды, прадеды и вся родня. Без регистрации, с фото, историями, плакатом и GEDCOM."><meta property="og:url" content="https://nikolayshcherbakov.com/rodnya/"><meta property="og:type" content="website"><meta property="og:image" content="https://nikolayshcherbakov.com/rodnya/cover.png"><meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 30 30'%3E%3Crect width='30' height='30' rx='7' fill='%230e4636'/%3E%3Cpath d='M15 27V13M15 19L8 13M15 17l7-7' stroke='%23d9efcf' stroke-width='2.4' fill='none'/%3E%3Cg fill='%23e8405a'%3E%3Ccircle cx='8' cy='12' r='4'/%3E%3Ccircle cx='22' cy='10' r='4'/%3E%3Ccircle cx='15' cy='7' r='4.5'/%3E%3C/g%3E%3C/svg%3E">
+<meta name="claude:search" content="A family tree builder in Russian and English. A person adds parents, grandparents, great-grandparents, partners and children on a pannable green canvas, with photos, dates and stories. It names each relation automatically, imports and exports GEDCOM, and saves a poster. Also known as a genealogy or ancestry chart maker.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Golos+Text:wght@400;500;600;700&family=Yeseva+One&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#0b211a);--ink:light-dark(#12241d,#eaf4ee);--soft:light-dark(#4b6157,#a9c4b7);--line:light-dark(#cbd9d1,#2c4b3f);--field:light-dark(#fff,#122e25);--leaf:light-dark(#d9efcf,#173d30);--forest:#0e4636;--berry:#cf2742}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 "Golos Text",system-ui,sans-serif;overflow-x:clip}
+h1,h2{font-family:"Yeseva One",Georgia,serif;font-weight:400;line-height:1.08;margin:0;text-wrap:balance}
+h1{font-size:clamp(30px,4.6vw,46px)}h2{font-size:clamp(26px,3.4vw,38px)}h3{margin:0 0 6px;font-size:18px}p{margin:0}
+button,input,select,textarea{font:inherit;color:inherit}
+button,.btn{min-height:44px;padding:8px 16px;border-radius:10px;border:1px solid var(--line);background:var(--field);color:var(--ink);cursor:pointer;font-weight:500}
+button.main{background:var(--berry);border-color:var(--berry);color:#fff}
+:focus-visible{outline:3px solid #f2a93b;outline-offset:2px}
+[hidden]{display:none!important}
+.band{padding:clamp(28px,5vw,64px) max(5vw,16px)}.in{max-width:1240px;margin:auto}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style></head><body>
+<style>
+header{background:var(--forest);color:#fff;padding:14px max(3vw,16px) 16px}
+.top{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+.logo{font:400 26px "Yeseva One",Georgia,serif;margin-right:auto;display:flex;align-items:center;gap:9px}
+header button,header select{background:#1a5a47;border:1px solid #3c7d68;color:#fff}
+header select{min-height:44px;border-radius:10px;padding:0 10px}
+header button.main{background:var(--berry);border-color:var(--berry)}
+.hero{display:flex;gap:10px 40px;align-items:end;justify-content:space-between;flex-wrap:wrap;padding-top:16px}
+.hero p{max-width:46ch;color:#cfe5da}
+</style>
+<header>
+ <div class="top">
+  <div class="logo"><svg width="30" height="30" viewBox="0 0 30 30" aria-hidden="true"><path d="M15 29V13M15 19L7 12M15 17l8-7" stroke="#d9efcf" stroke-width="2.4" fill="none" stroke-linecap="round"/><circle cx="7" cy="10" r="4.5" fill="#e8405a"/><circle cx="23" cy="8" r="4.5" fill="#e8405a"/><circle cx="15" cy="6" r="5" fill="#e8405a"/></svg><span data-t="brand">Родня</span></div>
+  <select id="lang" aria-label="Язык / Language"><option value="ru">Русский</option><option value="en">English</option></select>
+  <button id="start" class="main" data-t="start">Начать своё древо</button>
+ </div>
+ <div class="hero"><h1 data-t="h1">Деды, прадеды и вся родня на одном древе</h1>
+ <p id="sampleNote" data-t="sample">Сейчас открыт пример с вымышленной семьёй. Нажмите на любую карточку или на «+», чтобы попробовать.</p></div>
+</header>
+<style>
+.bar{background:#0a3629;color:#fff;display:flex;flex-wrap:wrap;gap:8px;padding:10px max(3vw,16px);align-items:center}
+.bar button,.bar select,.bar input{background:#14503e;border:1px solid #37745f;color:#fff;min-height:44px;border-radius:10px}
+.bar button[aria-pressed=true]{background:#d9efcf;color:#0e4636;border-color:#d9efcf}
+.bar input{padding:0 12px;flex:1 1 170px;max-width:300px;font-size:16px}.bar input::placeholder{color:#b5d3c6}.bar select{padding:0 8px;font-size:16px}
+.bar .r{margin-left:auto;display:flex;gap:8px}
+.stage{position:relative;height:clamp(440px,68vh,820px);background:#0e4636;overflow:hidden}
+#svg{width:100%;height:100%;display:block;touch-action:none;cursor:grab;user-select:none;-webkit-user-select:none}
+#svg:active{cursor:grabbing}.card,.slot{cursor:pointer}.card:focus-visible rect:first-child,.slot:focus-visible rect{stroke:#f2a93b;stroke-width:4}
+.card,.slot{outline:none}
+.zoom{position:absolute;left:14px;bottom:14px;display:flex;gap:6px}
+.zoom button{width:46px;padding:0;font-size:20px;background:#fff;color:#12241d;border:0}.zoom button:last-child{width:auto;padding:0 14px;font-size:16px}
+#panel{position:absolute;right:0;top:0;bottom:0;width:min(370px,100%);background:var(--bg);color:var(--ink);padding:18px;overflow:auto;box-shadow:-8px 0 30px #0005}
+@media(max-width:640px){#panel{width:100%;top:auto;max-height:82%;border-radius:18px 18px 0 0}.bar{padding:8px 12px}.bar button{padding:8px 9px}.bar .r{margin-left:0}.bar input,.bar select{order:1;flex:1 1 40%;max-width:none}}
+.ph{display:flex;gap:14px;align-items:center;margin-bottom:12px}.ph img,.ph .av{width:76px;height:76px;border-radius:50%;object-fit:cover;flex:none;background:var(--leaf);display:grid;place-items:center;font:400 28px "Yeseva One",serif}
+.ph div{flex:1}.kin{color:light-dark(#b51c36,#ff8a9b);font-weight:600}.muted{color:var(--soft)}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:12px 0}.grid button{padding:8px}
+.story{white-space:pre-wrap;margin:10px 0;overflow-wrap:anywhere}.x{align-self:start;width:44px;padding:0;font-size:22px;border:0;background:none}
+#list{position:absolute;inset:0;background:var(--bg);overflow:auto;padding:12px max(3vw,16px)}
+#list button{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,1.2fr) minmax(0,1fr);gap:12px;width:100%;text-align:left;border:0;border-bottom:1px solid var(--line);border-radius:0;background:none}
+.sum{background:var(--berry);color:#fff;padding:12px max(3vw,16px);display:flex;flex-wrap:wrap;gap:4px 26px;font-weight:500}
+</style>
+<main>
+<div class="bar">
+ <button id="vTree" aria-pressed="true" data-t="tree">Древо</button><button id="vList" aria-pressed="false" data-t="list">Список</button>
+ <input id="q" type="search" data-p="search" placeholder="Найти родственника" aria-label="Поиск">
+ <select id="gen" aria-label="Поколения"></select>
+ <div class="r"><button id="undo" data-t="undo">Отменить</button><button id="files" data-t="files">Файлы</button></div>
+</div>
+<div class="stage" id="stage">
+ <svg id="svg" role="group" aria-label="Семейное древо"><g id="world"></g></svg>
+ <div class="zoom"><button id="zin" aria-label="Крупнее">+</button><button id="zout" aria-label="Мельче">−</button><button id="fit" data-t="fit">Всё древо</button></div>
+ <div id="list" hidden></div>
+ <aside id="panel" hidden></aside>
+</div>
+<div class="sum" id="sum" aria-live="polite"></div>
+
+<style>
+.how{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(20px,4vw,56px);margin-top:28px}
+.leaf{background:var(--leaf)}.two{display:grid;grid-template-columns:1fr 1.3fr;gap:clamp(20px,5vw,72px)}
+.qs{display:grid;gap:14px}.qs p{border-bottom:1px solid light-dark(#a9cc9b,#336353);padding-bottom:14px;font-size:18px}
+@media(max-width:760px){.how,.two{grid-template-columns:1fr}}
+footer{background:var(--forest);color:#cfe5da}footer a{color:#fff}footer .in{display:flex;flex-wrap:wrap;gap:10px 40px;justify-content:space-between}
+</style>
+<section class="band"><div class="in"><h2 data-t="howH">Начните с себя и поднимайтесь вверх</h2><div class="how">
+ <div><h3 data-t="s1h">Впишите себя</h3><p data-t="s1">Достаточно имени. Даты, фото и место рождения можно добавить потом.</p></div>
+ <div><h3 data-t="s2h">Нажимайте «+» над карточкой</h3><p data-t="s2">Отец, мать, деды, прадеды. Кем вам приходится каждый, сайт подпишет сам.</p></div>
+ <div><h3 data-t="s3h">Сохраните копию для семьи</h3><p data-t="s3">Плакат для печати или файл GEDCOM, который открывают другие генеалогические программы.</p></div>
+</div></div></section>
+<section class="band leaf"><div class="in two"><div><h2 data-t="askH">Что спросить у бабушки, пока есть у кого</h2><p style="margin-top:14px" data-t="askP">Запишите ответы в поле «История» на карточке человека.</p></div>
+ <div class="qs"><p data-t="q1">Как звали твоих дедушек и бабушек, какая была девичья фамилия?</p><p data-t="q2">Из какого села или города семья и почему переехала?</p><p data-t="q3">Кто воевал, где служил, вернулся ли?</p><p data-t="q4">Кто изображён на старых фотографиях?</p></div></div></section>
+<section class="band"><div class="in two"><h2 data-t="privH">Ваше древо видите только вы</h2><p data-t="priv">В этой версии данные хранятся в вашем браузере и никуда не отправляются. Если очистить браузер, они пропадут, поэтому время от времени сохраняйте резервную копию в разделе «Файлы».</p></div></section>
+</main>
+<footer class="band"><div class="in"><span data-t="foot">Родня. Первая версия, рабочее название.</span><a href="https://nikolayshcherbakov.com/">nikolayshcherbakov.com</a></div></footer>
+
+<style>
+dialog{border:0;border-radius:16px;padding:20px;width:min(560px,calc(100vw - 24px));max-height:92vh;background:var(--bg);color:var(--ink)}dialog::backdrop{background:#04150fb0}
+form{display:grid;grid-template-columns:1fr 1fr;gap:12px}form .w{grid-column:1/-1}label{display:grid;gap:4px;font-size:15px;color:var(--soft)}
+label input,label select,label textarea{color:var(--ink);background:var(--field);border:1px solid var(--line);border-radius:10px;min-height:44px;padding:8px 10px;font-size:16px;width:100%}
+.row{display:flex;gap:8px;flex-wrap:wrap;justify-content:flex-end}.err{color:light-dark(#b51c36,#ff8a9b)}
+details{border-top:1px solid var(--line);padding-top:8px}summary{min-height:44px;display:flex;align-items:center;cursor:pointer;font-weight:500}details>div{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.fl{display:grid;gap:10px;margin:14px 0}.fl button{text-align:left}
+#toast{position:fixed;left:50%;bottom:20px;transform:translateX(-50%);background:#12241d;color:#fff;padding:12px 18px;border-radius:12px;max-width:92vw;z-index:9;border:1px solid #37745f}
+</style>
+<dialog id="dlg"><form id="form" novalidate>
+ <h2 class="w" id="fTitle" style="font-size:26px"></h2>
+ <label><span data-t="given">Имя и отчество</span><input id="fGiven" autocomplete="off"></label>
+ <label><span data-t="sur">Фамилия</span><input id="fSur" autocomplete="off"></label>
+ <label><span data-t="sex">Пол</span><select id="fSex"><option value="m" data-t="male">Мужской</option><option value="f" data-t="female">Женский</option></select></label>
+ <label><span data-t="maiden">Девичья фамилия</span><input id="fMaiden" autocomplete="off"></label>
+ <label><span data-t="born">Дата или год рождения</span><input id="fBorn" placeholder="1912 / 05.03.1912" autocomplete="off"></label>
+ <label><span data-t="died">Дата или год смерти</span><input id="fDied" autocomplete="off"></label>
+ <label class="w"><span data-t="place">Место рождения</span><input id="fPlace" autocomplete="off"></label>
+ <label class="w"><span data-t="photo">Фото</span><input id="fPhoto" type="file" accept="image/*"></label>
+ <label class="w"><span data-t="story">История</span><textarea id="fStory" rows="3"></textarea></label>
+ <label class="w" id="otherBox"><span data-t="other">Второй родитель</span><select id="fOther"></select></label>
+ <details class="w" id="linkBox"><summary data-t="link">Связать с родителями из древа</summary><div>
+  <label><span data-t="father">Отец</span><select id="fFather"></select></label><label><span data-t="mother">Мать</span><select id="fMother"></select></label></div></details>
+ <p class="w err" id="fErr" role="alert"></p>
+ <div class="w row"><button type="button" id="fCancel" data-t="cancel">Отмена</button><button class="main" data-t="save">Сохранить</button></div>
+</form></dialog>
+<dialog id="fdlg"><h2 style="font-size:26px" data-t="files">Файлы</h2><div class="fl">
+ <button id="xPng" data-t="xPng">Сохранить плакат (PNG)</button><button id="xGed" data-t="xGed">Сохранить GEDCOM для других программ</button><button id="xJson" data-t="xJson">Сохранить резервную копию с фото</button>
+ <label><span data-t="imp">Загрузить GEDCOM (.ged) или резервную копию (.json). Текущее древо заменится.</span><input id="imp" type="file"></label></div>
+ <div class="row"><button id="fdClose" data-t="close">Закрыть</button></div></dialog>
+<div id="toast" role="status" hidden></div>
+<script>{
+const $=i=>document.getElementById(i),esc=s=>String(s??'').replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
+const RU={};document.querySelectorAll('[data-t]').forEach(e=>RU[e.dataset.t]??=e.textContent);
+Object.assign(RU,{search:'Найти родственника',gens:n=>n+' '+(n<5?'поколения':'поколений')+' вверх',addF:'+ Отец',addM:'+ Мать',me:'Это я',setMe:'Отметить: это я',edit:'Изменить',focus:'Древо от него',focusF:'Древо от неё',aFather:'+ Отец',aMother:'+ Мать',aSpouse:'+ Супруг(а)',aChild:'+ Ребёнок',aSib:'+ Брат или сестра',del:'Удалить',delQ:'Точно удалить?',nFather:'Новый человек: отец',nMother:'Новый человек: мать',nSpouse:'Новый человек: супруг(а)',nChild:'Новый человек: ребёнок',nSib:'Новый человек: брат или сестра',nEdit:'Изменить карточку',nMe:'Начните с себя',none:'Не указан',needName:'Впишите имя или фамилию.',dBorn:'Дата смерти раньше даты рождения.',dPar:'Родитель должен быть старше ребёнка. Проверьте годы.',cyc:'Человек не может быть предком самому себе.',sibNo:'Сначала добавьте отца или мать: братья и сёстры связываются через родителей.',full:'Память браузера заполнена. Сохраните резервную копию и уберите часть фото.',bad:'Не удалось прочитать файл. Нужен .ged или .json из этого сайта.',ok:'Древо загружено, людей: ',saved:'Файл сохранён',noSave:'Сохранить файл не получилось.',people:'Людей в древе',gener:'Поколений предков',old:'Самая ранняя дата',empty:'Никого не нашли.',siblings:'Братья и сёстры',spouses:'Супруги',kids:'Дети',parents:'Родители',nee:'урожд. ',lastOne:'Это единственный человек в древе.',start2:'Прежнее древо заменится новым. Вернуть его можно кнопкой «Отменить».'});
+const EN={brand:'Rodnya',start:'Start my tree',h1:'Grandparents, great-grandparents and everyone else on one tree',sample:'You are looking at a sample with an invented family. Tap any card or a “+” to try it.',tree:'Tree',list:'List',undo:'Undo',files:'Files',fit:'Whole tree',howH:'Start with yourself and climb up',s1h:'Add yourself',s1:'A name is enough. Dates, photos and birthplace can wait.',s2h:'Tap “+” above a card',s2:'Father, mother, grandparents, great-grandparents. The site works out how each one is related to you.',s3h:'Save a copy for the family',s3:'A poster to print, or a GEDCOM file that other genealogy programs open.',askH:'What to ask your grandmother while you can',askP:'Write the answers in the Story field on the person’s card.',q1:'What were your grandparents called, and what was her maiden name?',q2:'Which village or town did the family come from, and why did they move?',q3:'Who fought in the war, where, and did they come back?',q4:'Who are the people in the old photographs?',privH:'Only you can see your tree',priv:'In this version the data stays in your browser and is not sent anywhere. Clearing the browser deletes it, so save a backup under Files from time to time.',foot:'Rodnya. First version, working title.',given:'First and middle name',sur:'Surname',sex:'Sex',male:'Male',female:'Female',maiden:'Maiden name',born:'Birth date or year',died:'Death date or year',place:'Birthplace',photo:'Photo',story:'Story',other:'Other parent',link:'Link to parents already in the tree',father:'Father',mother:'Mother',cancel:'Cancel',save:'Save',xPng:'Save poster (PNG)',xGed:'Save GEDCOM for other programs',xJson:'Save backup with photos',imp:'Load a GEDCOM (.ged) or backup (.json). It replaces the current tree.',close:'Close',search:'Find a relative',gens:n=>n+' generations up',addF:'+ Father',addM:'+ Mother',me:'This is me',setMe:'Mark as me',edit:'Edit',focus:'Tree from him',focusF:'Tree from her',aFather:'+ Father',aMother:'+ Mother',aSpouse:'+ Partner',aChild:'+ Child',aSib:'+ Brother or sister',del:'Delete',delQ:'Really delete?',nFather:'New person: father',nMother:'New person: mother',nSpouse:'New person: partner',nChild:'New person: child',nSib:'New person: brother or sister',nEdit:'Edit card',nMe:'Start with yourself',none:'Not given',needName:'Enter a first name or surname.',dBorn:'The death date is before the birth date.',dPar:'A parent must be older than the child. Check the years.',cyc:'A person cannot be their own ancestor.',sibNo:'Add a father or mother first: siblings are linked through their parents.',full:'Browser storage is full. Save a backup and remove some photos.',bad:'Could not read the file. It must be a .ged, or a .json from this site.',ok:'Tree loaded, people: ',saved:'File saved',noSave:'The file could not be saved.',people:'People in the tree',gener:'Generations of ancestors',old:'Earliest date',empty:'Nobody found.',siblings:'Brothers and sisters',spouses:'Partners',kids:'Children',parents:'Parents',nee:'née ',lastOne:'This is the only person in the tree.',start2:'The current tree will be replaced. Undo brings it back.'};
+let lang='ru',T=RU;const KEY='rodnya.v1';
+const P=(id,given,sur,sex,born,died,father,mother,x={})=>({id,given,sur,sex,born,died,father,mother,spouses:[],...x});
+const sample=()=>({me:'a',focus:'a',sample:true,p:Object.fromEntries([
+P('a','Андрей Павлович','Ветров','m','1984','','b','c',{spouses:['s'],place:'Самара'}),P('s','Мария Ильинична','Ветрова','f','1986','','','',{maiden:'Лунина'}),
+P('k1','Софья','Ветрова','f','2012','','a','s'),P('k2','Лев','Ветров','m','2016','','a','s'),P('o','Ольга Павловна','Ветрова','f','1989','','b','c'),
+P('b','Павел Николаевич','Ветров','m','1956','','d','e'),P('c','Елена Сергеевна','Ветрова','f','1959','','f','g',{maiden:'Рябинина'}),
+P('d','Николай Иванович','Ветров','m','1927','1998','h','i',{place:'Сызрань',story:'Тридцать лет водил паровозы, потом тепловозы. Держал пчёл и всем внукам дарил по банке мёда.'}),P('e','Анна Петровна','Ветрова','f','1931','2009','','',{maiden:'Гончарова'}),
+P('f','Сергей Матвеевич','Рябинин','m','1930','2004','j','l'),P('g','Вера Андреевна','Рябинина','f','1934','2019','',''),
+P('h','Иван Кузьмич','Ветров','m','1899','1943','',''),P('i','Дарья Фёдоровна','Ветрова','f','1903','1981','',''),
+P('j','Матвей Ильич','Рябинин','m','1901','1969','',''),P('l','Прасковья Егоровна','Рябинина','f','1905','1988','','')].map(x=>[x.id,x]))});
+let S,hist=[],sel=null,V={x:0,y:0,k:1},gen=4,B=null;
+try{S=JSON.parse(localStorage.getItem(KEY));lang=localStorage.getItem(KEY+'.lang')||'ru'}catch{}
+if(!S?.p?.[S.focus])S=sample();
+const all=()=>Object.values(S.p),get=i=>S.p[i],uid=()=>'p'+Date.now().toString(36)+Math.random().toString(36).slice(2,6);
+const kids=i=>all().filter(p=>p.father===i||p.mother===i).sort((a,b)=>(yr(a.born)||9999)-(yr(b.born)||9999));
+const partners=i=>[...new Set([...(get(i).spouses||[]),...kids(i).map(k=>k.father===i?k.mother:k.father)])].filter(x=>x&&get(x));
+const sibs=i=>{const p=get(i);return all().filter(q=>q.id!==i&&((p.father&&q.father===p.father)||(p.mother&&q.mother===p.mother)))};
+const yr=s=>+(/\d{4}/.exec(s||'')||[0])[0],name=p=>[p.given,p.sur].filter(Boolean).join(' ')||'?';
+const years=p=>{const b=yr(p.born),d=yr(p.died);return p.died?`${b||'?'}–${d||'?'}`:b?''+b:''};
+let tt;const toast=m=>{$('toast').textContent=m;$('toast').hidden=false;clearTimeout(tt);tt=setTimeout(()=>$('toast').hidden=true,4500)};
+const persist=()=>{try{localStorage.setItem(KEY,JSON.stringify(S))}catch{toast(T.full)}};
+const change=f=>{hist.push(JSON.stringify(S));if(hist.length>20)hist.shift();f();persist()};
+// kinship
+const anc=i=>{const m=new Map([[i,0]]),q=[i];while(q.length){const c=q.shift(),p=get(c);for(const a of[p.father,p.mother])if(a&&get(a)&&!m.has(a)){m.set(a,m.get(c)+1);q.push(a)}}return m};
+const blood=(i,mine)=>{let best=null;for(const[a,d]of anc(i)){const u=mine.get(a);if(u!=null&&(!best||u+d<best[0]+best[1]))best=[u,d]}return best};
+function kinName(u,d,f){const m=Math.min(u,d);
+ if(lang==='en'){const g=n=>'great-'.repeat(Math.max(0,n));
+  if(!u&&!d)return'me';if(!d)return u===1?(f?'mother':'father'):g(u-2)+(f?'grandmother':'grandfather');if(!u)return d===1?(f?'daughter':'son'):g(d-2)+(f?'granddaughter':'grandson');
+  if(u===1&&d===1)return f?'sister':'brother';if(u===1)return g(d-2)+(f?'niece':'nephew');if(d===1)return g(u-2)+(f?'aunt':'uncle');
+  const o=['','first','second','third','fourth','fifth'][m-1]||m-1+'th',r=Math.abs(u-d);return`${o} cousin${r?`, ${r}× removed`:''}`}
+ const pr=n=>'пра'.repeat(Math.max(0,n)),deg=n=>['','двоюродн','троюродн','четвероюродн','пятиюродн'][n],a=f?'ая ':'ый ';
+ if(!u&&!d)return'я';if(!d)return u===1?(f?'мать':'отец'):pr(u-2)+(f?'бабушка':'дед');if(!u)return d===1?(f?'дочь':'сын'):pr(d-2)+(f?'внучка':'внук');
+ if(u===d)return m===1?(f?'сестра':'брат'):deg(m-1)?deg(m-1)+a+(f?'сестра':'брат'):'дальняя родня';
+ if(u>d){const k=u-d,x=deg(k===1?d-1:d);if(k===1)return(d>1?(x?x+a:'дальн'+(f?'яя ':'ий ')):'')+(f?'тётя':'дядя');return x?x+a+pr(k-2)+(f?'бабушка':'дед'):'дальняя родня'}
+ const k=d-u;if(k===1)return(u>1&&deg(u-1)?deg(u-1)+a:'')+(f?'племянница':'племянник');
+ return u===1?(k===2?(f?'внучатая ':'внучатый '):(f?'правнучатая ':'правнучатый '))+(f?'племянница':'племянник'):'дальняя родня'}
+function kin(i,mine=anc(S.me)){if(!get(S.me))return'';const f=get(i).sex==='f',me=get(S.me),b=blood(i,mine);if(b)return kinName(...b,f);const en=lang==='en';
+ const ps=partners(i);if(ps.includes(S.me))return en?(f?'wife':'husband'):(f?'жена':'муж');
+ for(const q of partners(S.me)){const r=blood(i,anc(q));if(!r)continue;const mf=me.sex==='f';
+  if(r[0]===1&&!r[1])return en?(f?'mother-in-law':'father-in-law'):mf?(f?'свекровь':'свёкор'):(f?'тёща':'тесть');
+  if(r[0]===1&&r[1]===1)return en?(f?'sister-in-law':'brother-in-law'):mf?(f?'золовка':'деверь'):(f?'свояченица':'шурин');return en?'partner’s family':mf?'родня мужа':'родня жены'}
+ for(const q of ps){const r=blood(q,mine);if(!r)continue;if(!r[0]&&r[1]===1)return en?(f?'daughter-in-law':'son-in-law'):(f?'невестка':'зять');return(en?(f?'wife: ':'husband: '):(f?'жена: ':'муж: '))+kinName(...r,!f)}
+ return en?'relative by marriage':'родня по браку'}
+// layout
+const W=212,H=94,SW=94,SX=106,CX=W+24,CY=H+76;
+function layout(){const N=[],L=[],F=S.focus,mine=anc(S.me);
+ const aw=(i,g)=>{const p=get(i);return!p?SX:g>=gen?CX:Math.max(CX,aw(p.father,g+1)+aw(p.mother,g+1))};
+ const up=(i,cx,g)=>{const p=get(i);if(!p||g>=gen)return;const wf=aw(p.father,g+1),wm=aw(p.mother,g+1),l=cx-(wf+wm)/2,xf=l+wf/2,xm=l+wf+wm/2,y=-(g+1)*CY;
+  for(const[k,x]of[['father',xf],['mother',xm]]){const q=get(p[k]);N.push(q?{id:q.id,x,y}:{slot:k,of:i,x,y});const by=y+H+36;
+   L.push({d:`M${x} ${y+H}V${by}H${cx}V${y+CY}`,e:!q});if(q)up(q.id,x,g+1)}};
+ const seen=new Set();
+ const fam=i=>{const ps=partners(i),ks=kids(i);return{ps,ks}};
+ const dw=(i,g,s=new Set())=>{if(s.has(i))return CX;s=new Set(s).add(i);const{ps,ks}=fam(i);return Math.max((1+ps.length)*CX,g>=gen?0:ks.reduce((a,k)=>a+dw(k.id,g+1,s),0))};
+ const down=(i,l,g)=>{seen.add(i);const{ps,ks}=fam(i),w=dw(i,g),x=l+(w-(1+ps.length)*CX)/2+CX/2,y=g*CY;N.push({id:i,x,y});
+  ps.forEach((q,n)=>{N.push({id:q,x:x+(n+1)*CX,y,sp:1});L.push({d:`M${x+n*CX+W/2} ${y+H/2}H${x+(n+1)*CX-W/2}`})});
+  if(g>=gen)return x;const gr=[...ps.map((q,n)=>[ks.filter(k=>k.father===q||k.mother===q),x+(n+.5)*CX,y+H/2]),[ks.filter(k=>!ps.includes(k.father===i?k.mother:k.father)),x,y+H]];
+  const kw=ks.reduce((a,k)=>a+dw(k.id,g+1),0);let kl=l+(w-kw)/2;
+  gr.forEach(([c,ax,ay],n)=>c.forEach(k=>{if(seen.has(k.id))return;const kk=down(k.id,kl,g+1);kl+=dw(k.id,g+1);L.push({d:`M${ax} ${ay}V${y+H+24+n%3*12}H${kk}V${y+CY}`})}));return x};
+ const fx=down(F,0,0);up(F,fx,0);
+ sibs(F).forEach((q,n)=>{const x=fx-(n+1)*CX;N.push({id:q.id,x,y:0});L.push({d:`M${fx} ${-CY+H+36}H${x}V0`})});
+ let a=1/0,b=-1/0,c=1/0,d=-1/0;for(const n of N){const w=(n.slot?SW:W)/2;a=Math.min(a,n.x-w);b=Math.max(b,n.x+w);c=Math.min(c,n.y);d=Math.max(d,n.y+H)}
+ return{N,L,mine,fx,box:[a,c,b-a,d-c]}}
+const cut=(s,n)=>{s=String(s||'');return s.length>n?s.slice(0,n-1)+'…':s};
+function drawTree(poster){const R=layout();B=R;const F='font-family="Golos Text,Arial,sans-serif"';
+ return`<g fill="none" stroke="#9fcdb4" stroke-width="2.5" stroke-linejoin="round">${R.L.filter(l=>!(poster&&l.e)).map(l=>`<path d="${l.d}" ${l.e?'stroke-dasharray="3 7" opacity=".55"':''}/>`).join('')}</g>`+R.N.map(n=>{
+  if(n.slot)return poster?'':`<g class="slot" tabindex="0" role="button" data-of="${esc(n.of)}" data-k="${n.slot}" transform="translate(${n.x-SW/2} ${n.y})"><rect width="${SW}" height="${H}" rx="14" fill="#145341" stroke="#6fae93" stroke-width="2" stroke-dasharray="6 6"/><text x="${SW/2}" y="${H/2+6}" text-anchor="middle" fill="#e3f4ea" font-size="18" font-weight="600" ${F}>${n.slot==='father'?T.addF:T.addM}</text></g>`;
+  const p=get(n.id),f=p.sex==='f',me=n.id===S.me,k=kin(n.id,R.mine),cid='c'+esc(n.id).replace(/\W/g,'')+Math.round(n.x);
+  return`<g class="card" tabindex="0" role="button" aria-label="${esc(name(p)+', '+k)}" data-id="${esc(n.id)}" transform="translate(${n.x-W/2} ${n.y})"><rect width="${W}" height="${H}" rx="14" fill="${n.id===S.focus?'#fff3c9':'#fff'}" ${me?'stroke="#e8405a" stroke-width="4"':''}/>`+
+  (p.photo?`<clipPath id="${cid}"><circle cx="33" cy="${H/2}" r="23"/></clipPath><image href="${esc(p.photo)}" x="10" y="${H/2-23}" width="46" height="46" clip-path="url(#${cid})" preserveAspectRatio="xMidYMid slice"/>`:`<circle cx="33" cy="${H/2}" r="23" fill="${f?'#f7c9cf':'#bfe0ea'}"/><text x="33" y="${H/2+7}" text-anchor="middle" font-size="20" font-weight="600" fill="#12241d" ${F}>${esc((p.given||p.sur||'?')[0])}</text>`)+
+  `<g ${F} fill="#12241d"><text x="66" y="21" font-size="13" font-weight="600" fill="#b51c36">${esc(cut(k,18))}</text><text x="66" y="41" font-size="15" font-weight="600">${esc(cut(p.given,14))}</text><text x="66" y="59" font-size="15">${esc(cut(p.sur,14))}</text><text x="66" y="79" font-size="13" fill="#4b6157">${esc(years(p))}</text></g></g>`}).join('')}
+const place=()=>$('world').setAttribute('transform',`translate(${V.x} ${V.y}) scale(${V.k})`);
+function fit(whole){const s=$('stage'),w=s.clientWidth,h=s.clientHeight,[x,y,bw,bh]=B.box,f=Math.min(w/(bw+50),h/(bh+90),1.15);
+ V.k=whole?f:Math.max(f,w<700?.78:.72);const over=V.k>f*1.01;
+ if(over){V.x=w/2-B.fx*V.k;V.y=h*.66-H/2*V.k}else{V.x=(w-bw*V.k)/2-x*V.k;V.y=(h-20-bh*V.k)/2-y*V.k}place()}
+function render(refit){$('world').innerHTML=drawTree();if(refit)fit();else place();
+ $('sampleNote').hidden=!S.sample;$('undo').disabled=!hist.length;
+ const up=Math.max(...(get(S.me)?anc(S.me).values():[0])),ys=all().map(p=>yr(p.born)).filter(Boolean);
+ $('sum').textContent='';for(const t of[`${T.people}: ${all().length}`,`${T.gener}: ${up}`,ys.length?`${T.old}: ${Math.min(...ys)}`:''])if(t){const e=document.createElement('span');e.textContent=t;$('sum').append(e)}
+ if(sel&&!get(sel))sel=null;panel();if(!$('list').hidden)list()}
+function panel(){const e=$('panel');e.hidden=!sel;if(!sel)return;const p=get(sel),f=p.sex==='f';
+ const chips=(t,a)=>a.length?`<p style="margin-top:8px"><span class="muted">${t}:</span> ${a.map(i=>esc(name(get(i)))).join(', ')}</p>`:'';
+ const b=(a,t,c='')=>`<button data-a="${a}" class="${c}">${t}</button>`;
+ e.innerHTML=`<div class="ph">${p.photo?`<img src="${esc(p.photo)}" alt="">`:`<span class="av">${esc((p.given||p.sur||'?')[0])}</span>`}<div><span class="kin">${esc(kin(sel))}</span><h3>${esc(name(p))}</h3><span class="muted">${esc([p.maiden&&T.nee+p.maiden,p.died?`${p.born||'?'} – ${p.died}`:p.born,p.place].filter(Boolean).join(', '))}</span></div><button class="x" data-a="x" aria-label="${T.close}">×</button></div>`+
+ (p.story?`<p class="story">${esc(p.story)}</p>`:'')+chips(T.parents,[p.father,p.mother].filter(get))+chips(T.siblings,sibs(sel).map(q=>q.id))+chips(T.spouses,partners(sel))+chips(T.kids,kids(sel).map(q=>q.id))+
+ `<div class="grid">${get(p.father)?'':b('father',T.aFather)}${get(p.mother)?'':b('mother',T.aMother)}${b('spouse',T.aSpouse)}${b('child',T.aChild)}${b('sib',T.aSib)}</div><div class="grid">${b('edit',T.edit,'main')}${sel===S.focus?'':b('focus',f?T.focusF:T.focus)}${sel===S.me?'':b('me',T.setMe)}${b('del',T.del)}</div>`}
+$('panel').onclick=e=>{const b=e.target.closest('[data-a]');if(!b)return;const a=b.dataset.a,i=sel;
+ if(a==='x'){sel=null;panel()}else if(a==='focus'){change(()=>S.focus=i);sel=null;render(true)}else if(a==='me'){change(()=>S.me=i);render()}
+ else if(a==='del'){if(all().length<2)return toast(T.lastOne);if(!b.dataset.sure){b.dataset.sure=1;b.textContent=T.delQ;return}
+  change(()=>{const n=[get(i).father,get(i).mother,...partners(i),...kids(i).map(k=>k.id)].find(get);delete S.p[i];for(const q of all()){if(q.father===i)q.father='';if(q.mother===i)q.mother='';q.spouses=(q.spouses||[]).filter(x=>x!==i)}const r=get(n)?n:all()[0].id;if(S.me===i)S.me=r;if(S.focus===i)S.focus=get(S.me)?S.me:r});sel=null;render(true)}
+ else if(a==='sib'&&!get(get(i).father)&&!get(get(i).mother))toast(T.sibNo);else open(a,i)};
+// form
+let mode=null,photo;const FL={fGiven:'given',fSur:'sur',fSex:'sex',fMaiden:'maiden',fBorn:'born',fDied:'died',fPlace:'place',fStory:'story'};
+const opts=(a,v)=>`<option value="">${T.none}</option>`+a.map(p=>`<option value="${esc(p.id)}" ${p.id===v?'selected':''}>${esc(name(p)+' '+years(p))}</option>`).join('');
+function open(kind,of){mode={kind,of};const r=get(of),p=kind==='edit'?r:{sex:kind==='mother'?'f':kind==='spouse'?(r.sex==='m'?'f':'m'):'m',sur:kind==='father'||(kind==='child'&&r.sex==='m')||kind==='sib'?guess(r,kind):''};
+ $('fTitle').textContent=T[{edit:'nEdit',father:'nFather',mother:'nMother',spouse:'nSpouse',child:'nChild',sib:'nSib',me:'nMe'}[kind]];
+ for(const k in FL)$(k).value=p[FL[k]]||'';photo=p.photo||'';$('fPhoto').value='';$('fErr').textContent=kind==='me'?T.start2:'';
+ $('fSex').disabled=kind==='father'||kind==='mother';
+ const ps=kind==='child'?partners(of).map(get):[];$('otherBox').hidden=!ps.length;$('fOther').innerHTML=opts(ps,ps[0]?.id);
+ $('linkBox').hidden=kind!=='edit';$('linkBox').open=false;if(kind==='edit'){const o=all().filter(q=>q.id!==of);$('fFather').innerHTML=opts(o.filter(q=>q.sex==='m'),p.father);$('fMother').innerHTML=opts(o.filter(q=>q.sex==='f'),p.mother)}
+ $('dlg').showModal();if(innerWidth>700)$('fGiven').focus()}
+const guess=(r,k)=>k==='father'?(r.sex==='f'?(r.maiden||r.sur||''):r.sur||'').replace(/(ов|ев|ёв|ин|ын)а$/,'$1').replace(/ская$/,'ский').replace(/цкая$/,'цкий'):r.sur&&r.sex==='m'?r.sur:'';
+$('fPhoto').onchange=async e=>{const f=e.target.files[0];if(!f)return;try{const m=await createImageBitmap(f),s=Math.min(m.width,m.height),c=document.createElement('canvas');c.width=c.height=240;c.getContext('2d').drawImage(m,(m.width-s)/2,(m.height-s)/3,s,s,0,0,240,240);photo=c.toDataURL('image/jpeg',.82)}catch{$('fErr').textContent=T.bad}};
+$('fSex').onchange=()=>{const f=$('fSex').value==='f';if(!$('dlg').open||mode.kind==='edit'||mode.kind==='me')return;$('fSur').value=f?$('fSur').value.replace(/(ов|ев|ёв|ин|ын)$/,'$1а').replace(/[сц]кий$/,m=>m[0]+'кая'):$('fSur').value.replace(/(ов|ев|ёв|ин|ын)а$/,'$1').replace(/[сц]кая$/,m=>m[0]+'кий')};
+$('fCancel').onclick=()=>$('dlg').close();
+$('form').onsubmit=e=>{e.preventDefault();const v={};for(const k in FL)v[FL[k]]=$(k).value.trim();v.photo=photo;const err=m=>$('fErr').textContent=m,{kind,of}=mode;
+ if(!v.given&&!v.sur)return err(T.needName);const b=yr(v.born),d=yr(v.died);if(b&&d&&d<b)return err(T.dBorn);
+ let ch=[],pa=[];if(kind==='edit'){ch=kids(of);pa=[$('fFather').value,$('fMother').value].map(get)}else if(kind==='father'||kind==='mother')ch=[get(of)];else if(kind==='child')pa=[get(of),get($('fOther').value)];else if(kind==='sib')pa=[get(get(of).father),get(get(of).mother)];
+ if(b&&(ch.some(c=>yr(c.born)&&yr(c.born)<=b)||pa.some(c=>c&&yr(c.born)>=b)))return err(T.dPar);
+ if(kind==='edit'&&pa.some(a=>a&&anc(a.id).has(of)))return err(T.cyc);
+ change(()=>{if(kind==='edit'){Object.assign(get(of),v,{father:$('fFather').value,mother:$('fMother').value});return}
+  const id=uid(),n={id,father:'',mother:'',spouses:[],...v};if(kind==='me'){S={me:id,focus:id,p:{[id]:n}};return}
+  S.p[id]=n;const r=get(of);if(kind==='father'||kind==='mother')r[kind]=id;
+  if(kind==='spouse'){n.spouses=[of];(r.spouses??=[]).push(id)}if(kind==='sib'){n.father=r.father;n.mother=r.mother}
+  if(kind==='child'){const o=$('fOther').value,rf=r.sex==='f';n[rf?'mother':'father']=of;if(o)n[rf?'father':'mother']=o}});
+ $('dlg').close();sel=kind==='edit'?of:null;render(kind!=='edit')};
+$('start').onclick=()=>open('me');
+$('undo').onclick=()=>{if(hist.length){S=JSON.parse(hist.pop());persist();sel=null;render(true)}};
+// list and search
+function list(){const q=$('q').value.trim().toLowerCase(),m=anc(S.me),a=all().filter(p=>(name(p)+' '+(p.maiden||'')+' '+(p.place||'')+' '+kin(p.id,m)).toLowerCase().includes(q)).sort((x,y)=>(yr(x.born)||9999)-(yr(y.born)||9999));
+ $('list').innerHTML=a.map(p=>`<button data-id="${esc(p.id)}"><b>${esc(name(p))}</b><span class="kin">${esc(kin(p.id,m))}</span><span class="muted">${esc(years(p))}</span></button>`).join('')||`<p style="padding:20px 0">${T.empty}</p>`}
+const view=l=>{$('list').hidden=!l;$('vList').setAttribute('aria-pressed',l);$('vTree').setAttribute('aria-pressed',!l);if(l)list()};
+$('vTree').onclick=()=>{$('q').value='';view(false)};$('vList').onclick=()=>view(true);$('q').oninput=()=>view(!!$('q').value.trim());
+$('list').onclick=e=>{const b=e.target.closest('[data-id]');if(!b)return;const i=b.dataset.id;view(false);$('q').value='';if(!B.N.some(n=>n.id===i))change(()=>S.focus=i);sel=i;render(true);const n=B.N.find(n=>n.id===i);V.x=$('stage').clientWidth*(innerWidth>700?.32:.5)-n.x*V.k;V.y=$('stage').clientHeight*(innerWidth>700?.45:.1)-n.y*V.k;place()};
+// pan and zoom
+const svg=$('svg'),pt=new Map();let moved=0,pinch=0;
+const zoom=(f,x=svg.clientWidth/2,y=svg.clientHeight/2)=>{const k=Math.min(2.5,Math.max(.08,V.k*f));V.x=x-(x-V.x)*k/V.k;V.y=y-(y-V.y)*k/V.k;V.k=k;place()};
+svg.onpointerdown=e=>{if(!pt.size)moved=0;pt.set(e.pointerId,[e.clientX,e.clientY]);pinch=0};
+addEventListener('pointermove',e=>{const o=pt.get(e.pointerId);if(!o)return;const dx=e.clientX-o[0],dy=e.clientY-o[1];pt.set(e.pointerId,[e.clientX,e.clientY]);moved+=Math.hypot(dx,dy);
+ if(pt.size===1){if(moved>6){V.x+=dx;V.y+=dy;place()}}else{const[a,b]=[...pt.values()],d=Math.hypot(a[0]-b[0],a[1]-b[1]),r=svg.getBoundingClientRect();if(pinch)zoom(d/pinch,(a[0]+b[0])/2-r.left,(a[1]+b[1])/2-r.top);pinch=d}});
+for(const t of['pointerup','pointercancel'])addEventListener(t,e=>{pt.delete(e.pointerId);pinch=0});
+svg.addEventListener('wheel',e=>{if(!e.ctrlKey&&!e.metaKey)return;e.preventDefault();const r=svg.getBoundingClientRect();zoom(Math.exp(-e.deltaY/300),e.clientX-r.left,e.clientY-r.top)},{passive:false});
+const act=t=>{const s=t.closest?.('.slot'),c=t.closest?.('.card');if(s)open(s.dataset.k,s.dataset.of);else{sel=c?c.dataset.id:null;panel()}};
+svg.onclick=e=>{if(moved<=6)act(e.target)};svg.onkeydown=e=>{if((e.key==='Enter'||e.key===' ')&&e.target!==svg){e.preventDefault();act(e.target)}};
+$('zin').onclick=()=>zoom(1.25);$('zout').onclick=()=>zoom(.8);$('fit').onclick=()=>fit(true);
+$('gen').onchange=e=>{gen=+e.target.value;render(true)};
+// files
+$('files').onclick=()=>$('fdlg').showModal();$('fdClose').onclick=()=>$('fdlg').close();
+async function save(filename,data){try{const d=await window.claude?.use?.('downloads');if(d)await d.save({filename,data});else if(window.claude)throw 0;else{const a=document.createElement('a');a.href=URL.createObjectURL(data);a.download=filename;a.click();setTimeout(()=>URL.revokeObjectURL(a.href),9e3)}$('fdlg').close();toast(T.saved)}catch{$('fdlg').close();toast(T.noSave)}}
+$('xJson').onclick=()=>save('rodnya-backup.json',new Blob([JSON.stringify(S)],{type:'application/json'}));
+$('xPng').onclick=()=>{const g=drawTree(true),pos=B.N.filter(n=>!n.slot),x=Math.min(...pos.map(n=>n.x))-W/2-60,y=Math.min(...pos.map(n=>n.y))-130,w=Math.max(...pos.map(n=>n.x))+W/2+60-x,h=Math.max(...pos.map(n=>n.y))+H+60-y,k=Math.min(3,8000/Math.max(w,h),Math.sqrt(16e6/(w*h)));
+ const src=`<svg xmlns="http://www.w3.org/2000/svg" width="${w*k}" height="${h*k}" viewBox="${x} ${y} ${w} ${h}"><rect x="${x}" y="${y}" width="${w}" height="${h}" fill="#0e4636"/><text x="${x+w/2}" y="${y+76}" text-anchor="middle" font-family="Georgia,serif" font-size="40" fill="#fff">${esc(get(S.focus).sur||name(get(S.focus)))}</text>${g}</svg>`;
+ const m=new Image();m.onload=()=>{const c=document.createElement('canvas');c.width=w*k;c.height=h*k;c.getContext('2d').drawImage(m,0,0);c.toBlob(b=>b?save('rodnya-tree.png',b):toast(T.noSave),'image/png')};m.onerror=()=>toast(T.noSave);m.src='data:image/svg+xml;charset=utf-8,'+encodeURIComponent(src)};
+const MO='JAN FEB MAR APR MAY JUN JUL AUG SEP OCT NOV DEC'.split(' ');
+const toG=s=>{const m=/^(\d{1,2})[./](\d{1,2})[./](\d{4})$/.exec(s);return m&&MO[m[2]-1]?`${+m[1]} ${MO[m[2]-1]} ${m[3]}`:/^\d{4}$/.test(s)?s:`(${s})`};
+const fromG=s=>{const m=/^(\d{1,2}) ([A-Z]{3}) (\d{4})$/i.exec(s),n=m?MO.indexOf(m[2].toUpperCase()):-1;return n>=0?`${m[1].padStart(2,0)}.${String(n+1).padStart(2,0)}.${m[3]}`:s.replace(/^\((.*)\)$/,'$1')};
+function ged(){const o=['0 HEAD','1 SOUR RODNYA','1 GEDC','2 VERS 5.5.1','2 FORM LINEAGE-LINKED','1 CHAR UTF-8'],ids={},F=new Map();all().forEach((p,n)=>ids[p.id]=`@I${n+1}@`);
+ const fam=(f,m)=>{const k=(f||'')+'|'+(m||'');if(!F.has(k))F.set(k,{f,m,c:[],id:`@F${F.size+1}@`});return F.get(k)};
+ for(const p of all()){const f=get(p.father)&&p.father,m=get(p.mother)&&p.mother;if(f||m)fam(f,m).c.push(p.id);for(const s of p.spouses||[])if(get(s))p.sex==='f'?fam(s,p.id):get(s).sex==='f'?fam(p.id,s):p.id<s&&fam(p.id,s)}
+ for(const p of all()){o.push(`0 ${ids[p.id]} INDI`,`1 NAME ${p.given||''} /${p.sur||''}/`);if(p.maiden)o.push('1 NAME '+(p.given||'')+` /${p.maiden}/`,'2 TYPE maiden');o.push('1 SEX '+(p.sex==='f'?'F':'M'));
+  if(p.born||p.place){o.push('1 BIRT');if(p.born)o.push('2 DATE '+toG(p.born));if(p.place)o.push('2 PLAC '+p.place)}if(p.died)o.push('1 DEAT','2 DATE '+toG(p.died));
+  if(p.story)p.story.split('\n').forEach((l,n)=>(l.match(/.{1,200}/gu)||['']).forEach((c,j)=>o.push((j?'2 CONC ':n?'2 CONT ':'1 NOTE ')+c)));
+  for(const f of F.values()){if(f.c.includes(p.id))o.push('1 FAMC '+f.id);if(f.f===p.id||f.m===p.id)o.push('1 FAMS '+f.id)}}
+ for(const f of F.values()){o.push(`0 ${f.id} FAM`);if(f.f)o.push('1 HUSB '+ids[f.f]);if(f.m)o.push('1 WIFE '+ids[f.m]);f.c.forEach(c=>o.push('1 CHIL '+ids[c]))}
+ return o.concat('0 TRLR').join('\r\n')}
+$('xGed').onclick=()=>save('rodnya.ged',new Blob([ged()],{type:'text/plain'}));
+function unged(t){const p={},F=[];let c=null,f=null,tag='';for(const l of t.replace(/^\ufeff/,'').split(/\r\n|\r|\n/)){const m=/^\s*(\d+)\s+(?:(@[^@]+@)\s+)?(\w+) ?(.*)$/.exec(l);if(!m)continue;const[,n,id,g,v]=m;
+  if(n==='0'){c=f=null;if(g==='INDI')p[id]=c={id,given:'',sur:'',sex:'m',born:'',died:'',father:'',mother:'',spouses:[]};if(g==='FAM')F.push(f={c:[]})}
+  else if(c){if(n==='1'){tag=g;if(g==='NAME'){const q=/^([^/]*)(?:\/([^/]*)\/)?/.exec(v);if(!c.given&&!c.sur){c.given=q[1].trim();c.sur=(q[2]||'').trim()}else{c.alt=(q[2]||'').trim()}}if(g==='SEX')c.sex=/^F/i.test(v)?'f':'m';if(g==='NOTE'&&v[0]!=='@')c.story=(c.story?c.story+'\n':'')+v}
+   else if(tag==='NAME'&&g==='TYPE'&&/maiden/i.test(v)&&c.alt)c.maiden=c.alt;else if(tag==='NAME'&&g==='_MARNM'){c.maiden=c.sur;c.sur=v}
+   else if(tag==='BIRT'&&n==='2'&&g==='DATE')c.born=fromG(v);else if(tag==='BIRT'&&g==='PLAC')c.place=v;else if(tag==='DEAT'&&n==='2'&&g==='DATE')c.died=fromG(v);else if(tag==='NOTE'&&g==='CONT')c.story+='\n'+v;else if(tag==='NOTE'&&g==='CONC')c.story+=v}
+  else if(f){if(g==='HUSB')f.h=v.trim();if(g==='WIFE')f.w=v.trim();if(g==='CHIL')f.c.push(v.trim())}}
+ for(const x of F){if(p[x.h]&&p[x.w]){p[x.h].spouses.push(x.w);p[x.w].spouses.push(x.h)}for(const k of x.c)if(p[k]&&!p[k].father&&!p[k].mother){p[k].father=p[x.h]?x.h:'';p[k].mother=p[x.w]?x.w:''}}
+ const i=Object.keys(p)[0];if(!i)throw 0;return{me:i,focus:i,p}}
+function clean(o){const p={};for(const[i,q]of Object.entries(o.p)){const n={id:i,spouses:(q.spouses||[]).filter(s=>o.p[s]).map(String)};for(const k of['given','sur','maiden','born','died','place','story','father','mother'])n[k]=String(q[k]??'');n.sex=q.sex==='f'?'f':'m';n.photo=/^data:image\/(jpeg|png|webp);/.test(q.photo)?q.photo:'';p[i]=n}
+ const k=Object.keys(p);if(!k.length)throw 0;
+ const st={};const go=i=>{st[i]=1;for(const r of['father','mother']){const a=p[i][r];if(!a)continue;if(!p[a]||st[a]===1)p[i][r]='';else if(!st[a])go(a)}st[i]=2};k.forEach(i=>st[i]||go(i));
+ return{me:p[o.me]?o.me:k[0],focus:p[o.focus]?o.focus:k[0],p,...(o.sample?{sample:true}:{})}}
+$('imp').onchange=async e=>{const f=e.target.files[0];if(!f)return;try{const b=await f.arrayBuffer();let t=new TextDecoder().decode(b);if(t.includes('\ufffd'))t=new TextDecoder('windows-1251').decode(b);const n=clean(t.trim()[0]==='{'?JSON.parse(t):unged(t));change(()=>S=n);sel=null;render(true);toast(T.ok+all().length)}catch{toast(T.bad)}e.target.value='';$('fdlg').close()};
+// language and boot
+function setLang(l){lang=l==='en'?'en':'ru';T=lang==='en'?EN:RU;document.documentElement.lang=lang;$('lang').value=lang;document.querySelectorAll('[data-t]').forEach(e=>e.textContent=T[e.dataset.t]);$('q').placeholder=T.search;$('gen').innerHTML=[2,3,4,5,6,8,10].map(n=>`<option value="${n}" ${n===gen?'selected':''}>${T.gens(n)}</option>`).join('');try{localStorage.setItem(KEY+'.lang',lang)}catch{}}
+$('lang').onchange=e=>{setLang(e.target.value);render()};
+setLang(lang);render(true);let lw=innerWidth;addEventListener('resize',()=>{if(innerWidth!==lw){lw=innerWidth;fit()}});
+const hot=window.claude?.hot;hot?.snapshot?.(()=>$('dlg').open?{mode,photo,v:Object.keys(FL).map(k=>$(k).value),o:['fOther','fFather','fMother'].map(k=>$(k).value)}:{});
+hot?.ready?.(d=>{if(d?.mode&&(d.mode.kind==='me'||get(d.mode.of))){open(d.mode.kind,d.mode.of);Object.keys(FL).forEach((k,i)=>$(k).value=d.v[i]);['fOther','fFather','fMother'].forEach((k,i)=>$(k).value=d.o[i]);photo=d.photo}});
+}</script></body></html>
