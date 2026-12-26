@@ -320,7 +320,7 @@ $('imp').onchange=async e=>{const f=e.target.files[0];if(!f)return;try{const b=a
 // account: sign-in by e-mail, trees saved in Supabase, one row per person so relatives can edit together
 const cloud=(()=>{let sb,user,trees=[],busy=false,pushes=0,state='',timer,joinTok='',step='mail',mail='',link='',members=[];const JK=KEY+'.join',me=()=>$('aMsg');
  const say=k=>{state=k;ui0()},ok=async q=>{const{data,error}=await q;if(error)throw error;return data};
- let wait=false;const ui0=()=>{$('sync').textContent=!S.tree?'':!user?(sb?T.needLogin:''):T[state]||'';$('acct').textContent=user?T.acc:wait?T.wait:T.login};
+ let wait=false;const ui0=()=>{$('sync').textContent=!S.tree?(user&&!S.sample?T.syncing:''):!user?(sb?T.needLogin:''):T[state]||'';$('acct').textContent=user?T.acc:wait?T.wait:T.login};
  const msg=t=>me().textContent=t||'';
  async function push(){if(!sb||!user||!S.tree||busy)return;const t=S.tree,ids=ro()?[]:Object.keys(S.dirty||{});if(!ids.length&&!S.meDirty){say('synced');return}
   busy=true;pushes++;say('syncing');let good=true;try{
@@ -330,7 +330,8 @@ const cloud=(()=>{let sb,user,trees=[],busy=false,pushes=0,state='',timer,joinTo
    if(S.tree===t&&S.meDirty){const m=S.me;await ok(sb.from('members').update({me:m||null}).eq('tree_id',t).eq('user_id',user.id));if(S.me===m)delete S.meDirty}
    if(S.tree===t)persist();say('synced')}catch(e){good=false;say('offline');if(e?.code==='42501')await check()}
   busy=false;clearTimeout(timer);if(!good)timer=setTimeout(push,15e3);else if(S.tree&&(Object.keys(S.dirty||{}).length||S.meDirty))kick();return good}
- const kick=()=>{ui0();clearTimeout(timer);timer=setTimeout(push,500)};
+ const auto=()=>{if(sb&&user&&!S.tree&&!S.sample)saveLocal().then(()=>{if(!S.tree&&!S.sample)kick()},()=>{$('sync').textContent=T.offline;clearTimeout(timer);timer=setTimeout(auto,15e3)});else push()};
+ const kick=()=>{ui0();clearTimeout(timer);timer=setTimeout(auto,500)};
  async function rows(t,since){const out=[];for(let a=0;;a+=500){let q=sb.from('people').select('id,data,deleted,updated_at').eq('tree_id',t).order('updated_at').order('id').range(a,a+499);if(since)q=q.gte('updated_at',since);const d=await ok(q);out.push(...d);if(d.length<500)return out}}
  // overlap by 10 s so that rows committed late are not missed
  async function pull(){if(!sb||!user||!S.tree||busy)return;const t=S.tree,n0=pushes;try{const d=await rows(t,S.cur&&new Date(Date.parse(S.cur)-1e4).toISOString());if(S.tree!==t||n0!==pushes)return;let ch=false;
@@ -339,13 +340,16 @@ const cloud=(()=>{let sb,user,trees=[],busy=false,pushes=0,state='',timer,joinTo
  const drop=()=>{S=sample();hist=[];sel=null;persist();render(true);toast(T.gone);ui0()};
  const load=async()=>trees=await ok(sb.rpc('my_trees'));
  async function check(){try{await load();if(!S.tree)return;const t=trees.find(x=>x.id===S.tree);if(!t)drop();else if(t.role!==S.role){S.role=t.role;if(ro())S.dirty={};persist();render()}}catch{}}
- async function saveLocal(){if(S.tree||S.sample)return;const id=await ok(sb.rpc('create_tree',{p_title:(T.family+' '+(get(S.me)?.sur||name(get(S.focus)))).slice(0,120),p_me:get(S.me)?S.me:null}));
-  S.tree=id;S.role='owner';S.dirty=Object.fromEntries(Object.keys(S.p).map(i=>[i,1]));hist=[];persist();render();await push();await load()}
+ // a tree that is not in the account yet becomes a new one there; one creation at a time
+ let saving=null;const saveLocal=()=>saving??=(async()=>{const o=S;if(o.tree||o.sample)return;say('syncing');
+  const id=await ok(sb.rpc('create_tree',{p_title:(T.family+' '+(get(o.me)?.sur||name(get(o.focus)))).slice(0,120),p_me:get(o.me)?o.me:null}));
+  if(S!==o){await sb.from('trees').delete().eq('id',id);return}
+  o.tree=id;o.role='owner';o.dirty=Object.fromEntries(Object.keys(o.p).map(i=>[i,1]));hist=[];persist();render();await push();await load()})().finally(()=>saving=null);
  async function settle(){for(let i=0;busy&&i<40;i++)await new Promise(r=>setTimeout(r,250));if(S.tree&&(Object.keys(S.dirty||{}).length||S.meDirty)&&!await push())throw{unsaved:1}}
  async function openTree(id){await settle();await saveLocal();await settle();await load();const t=trees.find(x=>x.id===id);if(!t)throw 0;const d=await rows(id),p={};for(const r of d)if(!r.deleted)p[r.id]=norm(r.data,r.id);const k=Object.keys(p)[0];if(!k)throw 0;
   const m=p[t.me]?t.me:'';S={tree:id,role:t.role,me:m,focus:m||(p[t.root]?t.root:k),p,dirty:{},cur:d.at(-1).updated_at};hist=[];sel=null;persist();view(false);render(true);say('synced')}
  async function join(){if(!joinTok||!user)return;const k=joinTok;joinTok='';const id=await ok(sb.rpc('join_tree',{k}));try{localStorage.removeItem(JK)}catch{}if(!id){msg(T.badInv);return}await openTree(id);$('adlg').close();toast(S.me?T.synced:T.joined)}
- async function signedIn(u){if(user?.id===u.id)return;user=u;step='mail';link='';try{await check();if(joinTok)await join();else if(!trees.length&&!S.tree&&!S.sample)await saveLocal();else if(!S.tree&&S.sample&&trees.length)await openTree(trees[0].id);push();pull()}catch{say('offline')}ui0();if($('adlg').open)show()}
+ async function signedIn(u){if(user?.id===u.id)return;user=u;step='mail';link='';try{await check();if(joinTok)await join();else if(!S.tree&&!S.sample)await saveLocal();else if(!S.tree&&S.sample&&trees.length)await openTree(trees[0].id);push();pull()}catch{say('offline')}ui0();if($('adlg').open)show()}
  const mine=()=>S.tree&&S.role==='owner';
  function draw(){const b=$('aBody'),E=esc;if(!user){b.innerHTML=`<p style="margin-top:8px">${joinTok?T.invited:T.signIntro}</p><form id="aMail" novalidate><label>${T.email}<input id="aEmail" type="email" autocomplete="email" value="${E(mail)}"></label><button class="main">${T.getCode}</button></form>`+(step==='code'?`<form id="aCode"><label>${T.codeL}<input id="aOtp" inputmode="numeric" autocomplete="one-time-code" maxlength="10"></label><button class="main">${T.enter}</button></form>`:'');return}
   const R={owner:T.owner,editor:T.canEdit,viewer:T.canView},B=(a,t,x='')=>`<button type="button" data-a="${a}" ${x}>${t}</button>`;
@@ -377,7 +381,7 @@ const cloud=(()=>{let sb,user,trees=[],busy=false,pushes=0,state='',timer,joinTo
   sb=supabase.createClient(CLOUD.url,CLOUD.key,{auth:{storageKey:KEY+'.auth',lock:(n,ms,f)=>f()}});
   sb.auth.onAuthStateChange((ev,ses)=>setTimeout(()=>{if(ses?.user)signedIn(ses.user);else if(ev==='INITIAL_SESSION'){wait=false;ui0();if(bad){history.replaceState(null,'',location.pathname);msg(T.oldLink);show()}else if((joinTok&&fresh)||location.hash==='#login')show()}else if(ev==='SIGNED_OUT'){user=null;ui0()}},0));
   addEventListener('hashchange',()=>{if(readJoin()){if(user)join().catch(()=>toast(T.err));else show()}});
-  addEventListener('online',push);document.addEventListener('visibilitychange',()=>{if(document.hidden)push();else pull()});setInterval(()=>document.hidden||pull(),2e4)}
+  addEventListener('online',auto);document.addEventListener('visibilitychange',()=>{if(document.hidden)push();else pull()});setInterval(()=>document.hidden||pull(),2e4)}
  return{kick,init,ui:()=>{ui0();if($('adlg').open)draw()},pull,push}})();
 // language and boot
 function setLang(l){lang=l==='en'?'en':'ru';T=lang==='en'?EN:RU;document.documentElement.lang=lang;$('lang').value=lang;document.querySelectorAll('[data-t]').forEach(e=>e.textContent=T[e.dataset.t]);if(CLOUD.on){document.querySelector('[data-t=priv]').textContent=T.privC;document.querySelector('[data-t=privH]').textContent=T.privHC}$('q').placeholder=T.search;$('gen').innerHTML=[2,3,4,5,6,8,10].map(n=>`<option value="${n}" ${n===gen?'selected':''}>${T.gens(n)}</option>`).join('');try{localStorage.setItem(KEY+'.lang',lang)}catch{}}
