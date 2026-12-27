@@ -450,11 +450,12 @@ const cloud=(()=>{let sb,user,trees=[],busy=false,pushes=0,state='',timer,joinTo
    if(a==='wipe'){for(const t of trees)if(t.role==='owner')await purge(t.id);const mineV=await ok(sb.from('recordings').select('path').eq('created_by',user.id));if(mineV.length)await bucket().remove(mineV.map(x=>x.path));await ok(sb.rpc('delete_me'));await sb.auth.signOut({scope:'local'});if(S.tree)reset();user=null;trees=[];link='';ui0()}
    await show()}catch(x){msg(x?.unsaved?T.unsaved:T.err);b.disabled=false}};
  const readJoin=()=>{const m=/^#join-(\w{20,})$/.exec(location.hash);if(!m)return false;joinTok=m[1];try{localStorage.setItem(JK,joinTok)}catch{}history.replaceState(null,'',location.pathname);return true};
- async function init(){if(!CLOUD.on)return;$('acct').hidden=false;try{joinTok=localStorage.getItem(JK)||''}catch{}const fresh=readJoin(),bad=/^#error=/.test(location.hash);wait=/^#access_token=/.test(location.hash);ui0();if(wait)setTimeout(()=>{wait=false;ui0()},15e3);
+ async function init(){if(!CLOUD.on)return;$('acct').hidden=false;try{joinTok=localStorage.getItem(JK)||''}catch{}const fresh=readJoin(),bad=/^#error=/.test(location.hash);if(bad)history.replaceState(null,'',location.pathname); // the library would drop a valid session on seeing the error
+  wait=/^#access_token=/.test(location.hash);ui0();if(wait)setTimeout(()=>{wait=false;ui0()},15e3);
   try{await new Promise((y,n)=>{const e=document.createElement('script');e.src='supabase-2.80.0.js';e.onload=y;e.onerror=n;document.head.append(e)})}catch{return ui0()}
   // no cross-tab lock: a frozen background tab could hold it and block sign-in from the e-mail link
   sb=supabase.createClient(CLOUD.url,CLOUD.key,{auth:{storageKey:KEY+'.auth',lock:(n,ms,f)=>f()}});
-  sb.auth.onAuthStateChange((ev,ses)=>setTimeout(()=>{if(ses?.user)signedIn(ses.user);else if(ev==='INITIAL_SESSION'){wait=false;ui0();if(bad){history.replaceState(null,'',location.pathname);msg(T.oldLink);show()}else if((joinTok&&fresh)||location.hash==='#login')show()}else if(ev==='SIGNED_OUT'){user=null;ui0()}},0));
+  sb.auth.onAuthStateChange((ev,ses)=>setTimeout(()=>{if(ses?.user)signedIn(ses.user);else if(ev==='INITIAL_SESSION'){wait=false;ui0();if(bad){msg(T.oldLink);show()}else if((joinTok&&fresh)||location.hash==='#login')show()}else if(ev==='SIGNED_OUT'){user=null;ui0()}},0));
   addEventListener('hashchange',()=>{if(readJoin()){if(user)join().catch(()=>toast(T.err));else show()}});
   addEventListener('online',auto);document.addEventListener('visibilitychange',()=>{if(document.hidden)push();else pull()});setInterval(()=>document.hidden||pull(),2e4)}
  return{voices,canVoice,mayDrop,addVoice,voiceUrl,delVoice,translated,trButton,kick,init,ui:()=>{ui0();if($('adlg').open)draw()},pull,push}})();
