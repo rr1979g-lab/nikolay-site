@@ -1,6 +1,11 @@
 {
  "posts": [
   {
+   "slug": "how-to-review-your-year",
+   "slug_ru": "kak-podvesti-itogi-goda",
+   "date": "2026-12-28"
+  },
+  {
    "slug": "how-to-stop-replaying-conversations",
    "slug_ru": "kak-perestat-prokruchivat-razgovory",
    "date": "2026-12-27"

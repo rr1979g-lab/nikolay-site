@@ -35,3 +35,4 @@ Nikolay may add, remove or reorder lines at any time.
 - [x] (2026-12-25) 4-7-8-breathing-for-sleep | dyhanie-4-7-8-dlya-sna | Дыхание 4-7-8: как быстро уснуть | links: breath-prana-moment
 - [x] (2026-12-26) how-to-find-your-dream | kak-najti-svoyu-mechtu | Как понять, чего ты на самом деле хочешь | links: open-up-to-your-dreams, life-compass
 - [x] (2026-12-27) how-to-stop-replaying-conversations | kak-perestat-prokruchivat-razgovory | Как перестать прокручивать в голове разговоры | links: thoughts-in-circles, moment-now
+- [x] (2026-12-28) how-to-review-your-year | kak-podvesti-itogi-goda | Как подвести итоги года: 12 вопросов для рефлексии | links: life-compass, open-up-to-your-dreams
