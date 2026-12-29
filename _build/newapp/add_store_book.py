@@ -11,7 +11,7 @@ def t_of(l): return T["ru"]["t"] if l == "ru" else TT
 im = Image.open(os.path.join(B, "newapp", "store", "cover.png")).convert("RGB")
 im = im.resize((257, round(257 * im.height / im.width)), Image.LANCZOS)
 buf = io.BytesIO(); im.save(buf, "WEBP", quality=90); data = buf.getvalue()
-img = f"/img/{hashlib.sha256(data).hexdigest()[:10]}.webp"; open(os.path.join(ROOT, img.lstrip("/")), "wb").write(data)
+img = f"/img/{hashlib.sha1(data).hexdigest()[:10]}.webp"; open(os.path.join(ROOT, img.lstrip("/")), "wb").write(data)
 
 for l in LANGS:
     t = T[l]
