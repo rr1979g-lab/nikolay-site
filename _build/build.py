@@ -21,8 +21,8 @@ RTL = {"ar", "he"}
 
 APP_SLUGS = ["intuition-trainer", "moment-now", "breath-prana-moment", "head-heart", "phone-detox", "perennial", "affirmation",
              "figure-out-why", "free-again", "pill-reminder", "parent-lock", "ferment-lab", "fridge", "life-compass", "frame-ai", "soul-code"]
-BOOK_SLUGS = ["thoughts-in-circles", "what-if-everything-turns-out-well", "destiny-to-order", "the-intuition-code", "the-right-choice", "minus-25-kg", "open-up-to-your-dreams"]
-BOOK_SLUGS_RU = ["mysli-po-krugu", "a-chto-esli-vse-budet-horosho", "sudba-po-zakazu", "kod-intuicii", "pravilnyj-vybor", "minus-25-kg", "otkrojsya-svoim-mechtam"]
+BOOK_SLUGS = ["thoughts-in-circles", "what-if-everything-turns-out-well", "destiny-to-order", "the-intuition-code", "the-right-choice", "minus-25-kg", "open-up-to-your-dreams", "anatomy-of-a-profitable-store"]
+BOOK_SLUGS_RU = ["mysli-po-krugu", "a-chto-esli-vse-budet-horosho", "sudba-po-zakazu", "kod-intuicii", "pravilnyj-vybor", "minus-25-kg", "otkrojsya-svoim-mechtam", "anatomiya-pribylnogo-magazina"]
 # blog posts, newest first: _build/blog.json
 _BLOG = json.load(open(os.path.join(B, "blog.json"), encoding="utf-8"))["posts"]
 BLOG_SLUGS = [p["slug"] for p in _BLOG]
@@ -397,13 +397,15 @@ def mdlinks(text, lang):
             href = url_item(lang, "books", BOOK_SLUGS.index(slug))
         elif kind == "blog" and slug in BLOG_SLUGS:
             href = url_item(lang, "blog", BLOG_SLUGS.index(slug))
+        elif kind == "page" and os.path.exists(os.path.join(ROOT, slug.replace("--", "/"), "index.html")):
+            href = "/" + slug.replace("--", "/") + "/"
         else:
             return esc(label)
         return f'<a href="{href}">{esc(label)}</a>'
-    parts = re.split(r"(\[[^\]]+\]\((?:app|book|blog):[a-z0-9-]+\))", text)
+    parts = re.split(r"(\[[^\]]+\]\((?:app|book|blog|page):[a-z0-9-]+\))", text)
     out = []
     for p in parts:
-        m = re.fullmatch(r"\[([^\]]+)\]\((app|book|blog):([a-z0-9-]+)\)", p)
+        m = re.fullmatch(r"\[([^\]]+)\]\((app|book|blog|page):([a-z0-9-]+)\)", p)
         out.append(mdlinks_one(m, lang, rep) if m else esc(p))
     return "".join(out)
 
@@ -417,7 +419,7 @@ def short(t, n):
 
 
 def strip_md(text):
-    return re.sub(r"\[([^\]]+)\]\((?:app|book|blog):[a-z0-9-]+\)", r"\1", text)
+    return re.sub(r"\[([^\]]+)\]\((?:app|book|blog|page):[a-z0-9-]+\)", r"\1", text)
 
 
 # ---------------------------------------------------------------- 5. templates

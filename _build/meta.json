@@ -393,6 +393,35 @@
    "store": "Литрес",
    "urlRu": "",
    "storeRu": ""
+  },
+  {
+   "t": {
+    "en": "Anatomy of a Profitable Store",
+    "ru": "Анатомия прибыльного магазина",
+    "uk": "Anatomy of a Profitable Store",
+    "ar": "Anatomy of a Profitable Store",
+    "zh": "Anatomy of a Profitable Store",
+    "fr": "Anatomy of a Profitable Store",
+    "de": "Anatomy of a Profitable Store",
+    "he": "Anatomy of a Profitable Store",
+    "hi": "Anatomy of a Profitable Store",
+    "id": "Anatomy of a Profitable Store",
+    "it": "Anatomy of a Profitable Store",
+    "ja": "Anatomy of a Profitable Store",
+    "ko": "Anatomy of a Profitable Store",
+    "pt": "Anatomy of a Profitable Store",
+    "es": "Anatomy of a Profitable Store",
+    "tr": "Anatomy of a Profitable Store",
+    "bn": "Anatomy of a Profitable Store",
+    "mr": "Anatomy of a Profitable Store",
+    "te": "Anatomy of a Profitable Store",
+    "ta": "Anatomy of a Profitable Store"
+   },
+   "img": "/img/98cc0dddc0.webp",
+   "url": "https://www.litres.ru/75326309/",
+   "store": "Литрес",
+   "urlRu": "",
+   "storeRu": ""
   }
  ],
  "app_txt": {
@@ -1746,6 +1775,10 @@
    {
     "head": "Are Fear and Doubt Holding You Back?",
     "desc": "Have you put your dreams aside because you're afraid of failing or choosing the wrong path? Learn to listen to your intuition, overcome hesitation, and take your first steps toward what truly matters."
+   },
+   {
+    "head": "Your store is open, but where's the profit?",
+    "desc": "Why does one store make a steady profit while another in the same neighbourhood runs at a loss for months? A practical system from an author who was responsible for 41 stores."
    }
   ],
   "ar": [
@@ -1776,6 +1809,10 @@
    {
     "head": "هل يمنعك الخوف والشك من التقدم؟",
     "desc": "هل وضعت أحلامك جانبًا خوفًا من الفشل أو من اختيار الطريق الخطأ؟ تعلّم أن تصغي إلى حدسك، وأن تتغلب على التردد، وأن تخطو خطواتك الأولى نحو ما يهمك حقًا."
+   },
+   {
+    "head": "المتجر يعمل، فأين الربح؟",
+    "desc": "لماذا يحقق متجر ربحًا ثابتًا بينما يخسر آخر في الحي نفسه لشهور؟ نظام عملي من مؤلف كان مسؤولًا عن 41 متجرًا."
    }
   ],
   "bn": [
@@ -1806,6 +1843,10 @@
    {
     "head": "ভয় আর সন্দেহ কি আপনাকে পিছিয়ে রাখছে?",
     "desc": "ব্যর্থতা বা ভুল পথ বাছার ভয়ে কি স্বপ্নগুলো সরিয়ে রেখেছেন? অন্তর্দৃষ্টি শুনতে, দ্বিধা কাটাতে এবং সত্যিই যা গুরুত্বপূর্ণ তার দিকে প্রথম পদক্ষেপ নিতে শিখুন।"
+   },
+   {
+    "head": "দোকান খোলা, কিন্তু লাভ কোথায়?",
+    "desc": "একই এলাকায় একটি দোকান নিয়মিত লাভ করে, অন্যটি মাসের পর মাস লোকসানে চলে কেন? ৪১টি দোকানের দায়িত্বে থাকা লেখকের ব্যবহারিক পদ্ধতি।"
    }
   ],
   "zh": [
@@ -1836,6 +1877,10 @@
    {
     "head": "恐惧与怀疑让你止步不前？",
     "desc": "是否因为害怕失败、怕选错路，把梦想搁在了一边？学会倾听直觉，放下犹豫，向真正重要的事迈出第一步。"
+   },
+   {
+    "head": "门店开着，利润在哪里？",
+    "desc": "为什么一家门店稳定盈利，而同一街区的另一家却连续数月亏损？一位曾负责41家门店的作者给出的实用体系。"
    }
   ],
   "fr": [
@@ -1866,6 +1911,10 @@
    {
     "head": "La peur et le doute vous retiennent ?",
     "desc": "Vous avez mis vos rêves de côté par peur d'échouer ou de vous tromper de chemin ? Apprenez à écouter votre intuition, à dépasser vos hésitations et à faire vos premiers pas vers ce qui compte vraiment."
+   },
+   {
+    "head": "Le magasin tourne, mais où est le profit ?",
+    "desc": "Pourquoi un magasin dégage-t-il un bénéfice régulier quand un autre, dans le même quartier, perd de l'argent pendant des mois ? Un système pratique par un auteur responsable de 41 magasins."
    }
   ],
   "de": [
@@ -1896,6 +1945,10 @@
    {
     "head": "Halten dich Angst und Zweifel zurück?",
     "desc": "Hast du deine Träume beiseitegelegt, weil du Angst hast zu scheitern oder den falschen Weg zu wählen? Lerne, auf deine Intuition zu hören, dein Zögern zu überwinden und die ersten Schritte zu dem zu gehen, was dir wirklich wichtig ist."
+   },
+   {
+    "head": "Der Laden läuft, aber wo bleibt der Gewinn?",
+    "desc": "Warum macht ein Laden stetig Gewinn, während ein anderer in derselben Gegend monatelang Verluste schreibt? Ein praktisches System von einem Autor, der für 41 Filialen verantwortlich war."
    }
   ],
   "he": [
@@ -1926,6 +1979,10 @@
    {
     "head": "פחד וספקות עוצרים אתכם?",
     "desc": "דחקתם את החלומות הצידה מפחד להיכשל או לבחור בדרך הלא נכונה? למדו להקשיב לאינטואיציה שלכם, להתגבר על ההיסוס ולעשות את הצעדים הראשונים אל מה שבאמת חשוב לכם."
+   },
+   {
+    "head": "החנות פתוחה, אבל איפה הרווח?",
+    "desc": "למה חנות אחת מרוויחה ביציבות ואחרת באותה שכונה מפסידה במשך חודשים? שיטה מעשית מכותב שהיה אחראי על 41 חנויות."
    }
   ],
   "hi": [
@@ -1956,6 +2013,10 @@
    {
     "head": "क्या डर और संदेह आपको रोक रहे हैं?",
     "desc": "क्या आपने नाकामी या ग़लत राह चुनने के डर से अपने सपनों को किनारे रख दिया है? अपने अंतर्ज्ञान को सुनना, झिझक को पार करना और जो सचमुच मायने रखता है, उसकी ओर पहला क़दम बढ़ाना सीखिए।"
+   },
+   {
+    "head": "स्टोर खुला है, पर मुनाफ़ा कहाँ है?",
+    "desc": "एक ही इलाके में एक स्टोर लगातार मुनाफ़ा क्यों कमाता है और दूसरा महीनों घाटे में क्यों रहता है? 41 स्टोर की ज़िम्मेदारी संभाल चुके लेखक की व्यावहारिक प्रणाली।"
    }
   ],
   "id": [
@@ -1986,6 +2047,10 @@
    {
     "head": "Takut dan Ragu Menahan Langkahmu?",
     "desc": "Pernahkah kamu mengesampingkan mimpi karena takut gagal atau salah memilih jalan? Belajarlah mendengarkan intuisimu, mengatasi keraguan, dan mengambil langkah pertama menuju hal yang benar-benar berarti."
+   },
+   {
+    "head": "Toko buka, tapi untungnya mana?",
+    "desc": "Mengapa satu toko untung stabil, sementara toko lain di lingkungan yang sama merugi berbulan-bulan? Sistem praktis dari penulis yang pernah bertanggung jawab atas 41 toko."
    }
   ],
   "it": [
@@ -2016,6 +2081,10 @@
    {
     "head": "Paura e dubbi ti frenano?",
     "desc": "Hai messo da parte i tuoi sogni per paura di fallire o di scegliere la strada sbagliata? Impara ad ascoltare la tua intuizione, a superare le esitazioni e a muovere i primi passi verso ciò che conta davvero."
+   },
+   {
+    "head": "Il negozio è aperto, ma il profitto dov'è?",
+    "desc": "Perché un negozio guadagna stabilmente e un altro nella stessa zona perde soldi per mesi? Un sistema pratico da un autore che è stato responsabile di 41 negozi."
    }
   ],
   "ja": [
@@ -2046,6 +2115,10 @@
    {
     "head": "不安や迷いが一歩を止めている？",
     "desc": "失敗が怖くて、道を間違えるのが怖くて、夢をあきらめかけていませんか？直感に耳を傾け、ためらいを乗り越えて、本当に大切なものへの最初の一歩を踏み出しましょう。"
+   },
+   {
+    "head": "店は開いているのに、利益が出ない？",
+    "desc": "同じ地域にあるのに、なぜ一方の店は安定して利益を出し、もう一方は何か月も赤字なのか？41店舗を担当した著者による実践的なシステム。"
    }
   ],
   "ko": [
@@ -2076,6 +2149,10 @@
    {
     "head": "두려움과 망설임이 발목을 잡나요?",
     "desc": "실패가 두렵고 길을 잘못 들까 봐 꿈을 미뤄두셨나요? 직관에 귀 기울이고, 망설임을 넘어, 정말 소중한 것을 향해 첫걸음을 내디뎌 보세요."
+   },
+   {
+    "head": "매장은 열려 있는데, 이익은 어디에?",
+    "desc": "같은 동네인데 왜 한 매장은 꾸준히 이익을 내고 다른 매장은 몇 달째 적자일까요? 41개 매장을 책임졌던 저자의 실용적인 시스템."
    }
   ],
   "mr": [
@@ -2106,6 +2183,10 @@
    {
     "head": "भीती आणि शंका तुम्हाला मागे ओढतात?",
     "desc": "अपयशाच्या किंवा चुकीचा मार्ग निवडण्याच्या भीतीने स्वप्ने बाजूला ठेवली आहेत? अंतर्ज्ञान ऐकायला, संकोचावर मात करायला आणि खरोखर महत्त्वाच्या गोष्टीकडे पहिले पाऊल टाकायला शिका."
+   },
+   {
+    "head": "दुकान सुरू आहे, पण नफा कुठे आहे?",
+    "desc": "एकाच भागात एक दुकान सातत्याने नफा का कमावते आणि दुसरे महिनोन्महिने तोट्यात का राहते? 41 दुकानांची जबाबदारी सांभाळलेल्या लेखकाची व्यावहारिक पद्धत."
    }
   ],
   "pt": [
@@ -2136,6 +2217,10 @@
    {
     "head": "O medo e a dúvida estão segurando você?",
     "desc": "Você deixou seus sonhos de lado por medo de fracassar ou de escolher o caminho errado? Aprenda a ouvir sua intuição, vencer a hesitação e dar os primeiros passos rumo ao que realmente importa."
+   },
+   {
+    "head": "A loja funciona, mas cadê o lucro?",
+    "desc": "Por que uma loja dá lucro estável e outra no mesmo bairro fica no prejuízo por meses? Um sistema prático de um autor que foi responsável por 41 lojas."
    }
   ],
   "ru": [
@@ -2166,6 +2251,10 @@
    {
     "head": "Страх и сомнения не дают двигаться вперёд?",
     "desc": "Отложили мечты, потому что боитесь неудачи или неверного пути? Научитесь слышать свою интуицию, преодолевать нерешительность и делать первые шаги к тому, что по-настоящему важно."
+   },
+   {
+    "head": "Магазин работает, а прибыли нет?",
+    "desc": "Почему один магазин стабильно приносит прибыль, а другой в том же районе месяцами работает в минус? Практическая система управления от автора, отвечавшего за 41 магазин."
    }
   ],
   "es": [
@@ -2196,6 +2285,10 @@
    {
     "head": "¿El miedo y la duda te frenan?",
     "desc": "¿Has dejado tus sueños a un lado por miedo a fracasar o a elegir el camino equivocado? Aprende a escuchar tu intuición, a vencer la indecisión y a dar tus primeros pasos hacia lo que de verdad importa."
+   },
+   {
+    "head": "La tienda abre, pero ¿dónde está la ganancia?",
+    "desc": "¿Por qué una tienda gana dinero de forma estable y otra del mismo barrio pierde durante meses? Un sistema práctico de un autor que fue responsable de 41 tiendas."
    }
   ],
   "ta": [
@@ -2226,6 +2319,10 @@
    {
     "head": "பயமும் சந்தேகமும் உங்களைத் தடுக்கின்றனவா?",
     "desc": "தோல்வி அல்லது தவறான பாதையைத் தேர்ந்தெடுப்போமோ என்ற பயத்தில் கனவுகளை ஒதுக்கி வைத்துவிட்டீர்களா? உள்ளுணர்வைக் கேட்கவும், தயக்கத்தை வெல்லவும், உண்மையில் முக்கியமானதை நோக்கி முதல் அடிகளை எடுக்கவும் கற்றுக்கொள்ளுங்கள்."
+   },
+   {
+    "head": "கடை இயங்குகிறது, லாபம் எங்கே?",
+    "desc": "ஒரே பகுதியில் ஒரு கடை நிலையாக லாபம் ஈட்டுகிறது, இன்னொன்று மாதக்கணக்கில் நஷ்டத்தில் இயங்குவது ஏன்? 41 கடைகளுக்குப் பொறுப்பாக இருந்த ஆசிரியரின் நடைமுறை முறை."
    }
   ],
   "te": [
@@ -2256,6 +2353,10 @@
    {
     "head": "భయం, సందేహం మిమ్మల్ని వెనక్కి లాగుతున్నాయా?",
     "desc": "విఫలమవుతానేమో లేదా తప్పు దారి ఎంచుకుంటానేమో అనే భయంతో కలలను పక్కన పెట్టారా? అంతర్ దృష్టిని వినడం, సంకోచాన్ని అధిగమించడం మరియు నిజంగా ముఖ్యమైన దాని వైపు మొదటి అడుగులు వేయడం నేర్చుకోండి."
+   },
+   {
+    "head": "దుకాణం నడుస్తోంది, లాభం ఎక్కడ?",
+    "desc": "ఒకే ప్రాంతంలో ఒక దుకాణం స్థిరంగా లాభం ఎందుకు ఆర్జిస్తుంది, మరొకటి నెలల తరబడి నష్టంలో ఎందుకు ఉంటుంది? 41 దుకాణాల బాధ్యత చూసిన రచయిత ఆచరణాత్మక విధానం."
    }
   ],
   "tr": [
@@ -2286,6 +2387,10 @@
    {
     "head": "Korku ve Şüpheler Sizi Durduruyor mu?",
     "desc": "Başarısız olmaktan ya da yanlış yolu seçmekten korktuğunuz için hayallerinizi bir kenara mı bıraktınız? Sezgilerinizi dinlemeyi, tereddüdü aşmayı ve gerçekten önemli olana doğru ilk adımlarınızı atmayı öğrenin."
+   },
+   {
+    "head": "Mağaza açık ama kâr nerede?",
+    "desc": "Neden bir mağaza düzenli kâr ederken aynı semtteki diğeri aylarca zarar eder? 41 mağazadan sorumlu olmuş bir yazardan pratik bir sistem."
    }
   ],
   "uk": [
@@ -2316,6 +2421,10 @@
    {
     "head": "Страх і сумніви не пускають уперед?",
     "desc": "Відклали мрії, бо боїтеся невдачі чи хибного шляху? Навчіться слухати свою інтуїцію, долати нерішучість і робити перші кроки до того, що справді важливо."
+   },
+   {
+    "head": "Магазин працює, а прибутку немає?",
+    "desc": "Чому один магазин стабільно приносить прибуток, а інший у тому ж районі місяцями працює в мінус? Практична система від автора, який відповідав за 41 магазин."
    }
   ]
  },
