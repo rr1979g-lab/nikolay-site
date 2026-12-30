@@ -131,3 +131,58 @@ $$ delete from auth.users where id = auth.uid() $$;
 revoke execute on all functions in schema public from public, anon;
 grant execute on function public.my_role(uuid), public.create_tree(text, text), public.my_trees(), public.tree_members(uuid),
   public.create_invite(uuid, text), public.revoke_invites(uuid), public.join_tree(text), public.delete_me() to authenticated;
+
+-- Deleting a tree or an account takes a fresh sign-in through an e-mail sent after the request.
+create table public.deletions (
+  user_id uuid primary key references auth.users on delete cascade,
+  tree_id uuid references public.trees on delete cascade,   -- null: the whole account
+  asked_at timestamptz not null default clock_timestamp()
+);
+create index on public.deletions (tree_id);
+alter table public.deletions enable row level security;
+revoke all on public.deletions from anon, authenticated;
+
+create function public.ask_delete(t uuid) returns void language plpgsql security definer set search_path = '' as $$
+begin
+  if auth.uid() is null then raise exception 'sign in first'; end if;
+  if t is not null and public.my_role(t) is distinct from 'owner' then raise exception 'only the owner can delete'; end if;
+  insert into public.deletions (user_id, tree_id) values (auth.uid(), t)
+  on conflict (user_id) do update set tree_id = excluded.tree_id, asked_at = clock_timestamp();
+end $$;
+
+-- proven: this session began with an e-mail link or code, later than the request
+create function public.pending_delete() returns table (tree_id uuid, title text, people bigint, proven boolean)
+language sql stable security definer set search_path = '' as $$
+  select d.tree_id, t.title,
+         (select count(*) from public.people p join public.trees o on o.id = p.tree_id
+          where not p.deleted and o.owner = d.user_id and (d.tree_id is null or p.tree_id = d.tree_id)),
+         exists (select 1 from jsonb_array_elements(case when jsonb_typeof(c.j->'amr') = 'array' then c.j->'amr' else '[]' end) a
+                 where jsonb_typeof(a) = 'object' and a->>'method' in ('otp', 'magiclink')
+                   and (a->>'timestamp')::bigint > extract(epoch from d.asked_at))
+  from public.deletions d left join public.trees t on t.id = d.tree_id
+  cross join (select nullif(current_setting('request.jwt.claims', true), '')::jsonb as j) c
+  where d.user_id = auth.uid() and d.asked_at > now() - interval '1 hour' $$;
+
+create function public.cancel_delete() returns void language sql security definer set search_path = '' as
+$$ delete from public.deletions where user_id = auth.uid() $$;
+
+create function public.confirm_delete() returns void language plpgsql security definer set search_path = '' as $$
+declare d record;
+begin
+  select * into d from public.pending_delete();
+  if d.proven is not true then raise exception 'confirm by e-mail first'; end if;
+  if d.tree_id is null then delete from auth.users where id = auth.uid();
+  else
+    delete from public.trees where id = d.tree_id and owner = auth.uid();
+    delete from public.deletions where user_id = auth.uid();
+  end if;
+end $$;
+
+drop function public.delete_me();
+-- directly only an empty tree can go (a new one that was not needed after all)
+drop policy del on public.trees;
+create policy del on public.trees for delete to authenticated
+  using (owner = (select auth.uid()) and not exists (select 1 from public.people p where p.tree_id = trees.id));
+
+revoke execute on function public.ask_delete(uuid), public.pending_delete(), public.cancel_delete(), public.confirm_delete() from public, anon;
+grant execute on function public.ask_delete(uuid), public.pending_delete(), public.cancel_delete(), public.confirm_delete() to authenticated;
