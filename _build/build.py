@@ -1034,6 +1034,8 @@ def build_app_files():
 def build_sitemap():
     """sitemap.xml is an index of section sitemaps; lastmod = last commit date of the page's source files"""
     seen = set(); groups = {}; latest = {}
+    # hand-made page outside the templates (book companion, Russian only)
+    SITEMAP.append(("/ru/magazin/", {}, None, git_date(os.path.join(ROOT, "ru", "magazin", "index.html"), os.path.join(ROOT, "ru", "magazin", "app.js")), "books"))
     for path, alts, xdef, lastmod, group in SITEMAP:
         if path in seen:
             continue
