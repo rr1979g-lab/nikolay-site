@@ -242,7 +242,7 @@ function kin(i,mine=anc(S.me)){if(!get(S.me))return'';if(lang==='he')return kinH
  return!linked(i,mine)?T.unl:en?'relative by marriage':'родня по браку'}
 // layout
 const gen0=()=>gen&&gen<ALL?gen:4;
-const W=212,H=94,SW=94,SX=106,CX=W+24,CY=H+76;
+const W=240,H=94,SW=94,SX=106,CX=W+24,CY=H+76;
 function layout(){if(wide())return whole();const N=[],L=[],F=S.focus,mine=anc(S.me),gen=gen0();
  const aw=(i,g)=>{const p=get(i);return!p?SX:g>=gen?CX:Math.max(CX,aw(p.father,g+1)+aw(p.mother,g+1))};
  const up=(i,cx,g)=>{const p=get(i);if(!p||g>=gen)return;const wf=aw(p.father,g+1),wm=aw(p.mother,g+1),l=cx-(wf+wm)/2,xf=l+wf/2,xm=l+wf+wm/2,y=-(g+1)*CY;
@@ -298,21 +298,24 @@ function whole(){const mine=anc(S.me),N=[],L=[],G=new Map(),nb={},ad=(a,b,d)=>{i
 // a big family opens whole; after that the choice in the list decides
 const ALL=99,wide=()=>gen?gen===ALL:!S.sample&&all().length>30;
 const setGen=(g,keep)=>{gen=g;if(keep)try{localStorage.setItem(KEY+'.gen',g)}catch{}render(true)};
-const cut=(s,n)=>{s=String(s||'');return s.length>n?s.slice(0,n-1)+'…':s};
+// text is measured in the real font: it shrinks a little if needed, and only then is cut
+const mc=document.createElement('canvas').getContext('2d'),mw=(s,z,b)=>{mc.font=`${b} ${z}px "Golos Text",Heebo,Arial,sans-serif`;return mc.measureText(s).width};
+const fitT=(s,max,z,b,min)=>{s=String(s||'');const w=mw(s,z,b);if(w<=max)return[s,z];z=Math.max(min,Math.floor(z*max/w*10)/10);if(mw(s,z,b)>max){while(s&&mw(s+'…',z,b)>max)s=s.slice(0,-1);s=s.trimEnd()+'…'}return[s,z]};
+document.fonts?.addEventListener?.('loadingdone',()=>{if(B)$('world').innerHTML=blank()?drawBlank():drawTree()});
 function drawTree(png){const poster=png||ro(),R=layout();B=R;const F='font-family="Golos Text,Heebo,Arial,sans-serif"';
  return`<g fill="none" stroke="#9fcdb4" stroke-width="2.5" stroke-linejoin="round">${R.L.filter(l=>!(poster&&l.e)).map(l=>`<path d="${l.d}" ${l.e?'stroke-dasharray="3 7" opacity=".55"':''}/>`).join('')}</g>`+R.N.map(n=>{
-  if(n.slot)return poster?'':`<g class="slot" tabindex="0" role="button" data-of="${esc(n.of)}" data-k="${n.slot}" transform="translate(${n.x-SW/2} ${n.y})"><rect width="${SW}" height="${H}" rx="14" fill="#145341" stroke="#6fae93" stroke-width="2" stroke-dasharray="6 6"/><text x="${SW/2}" y="${H/2+6}" text-anchor="middle" fill="#e3f4ea" font-size="18" font-weight="600" ${F}>${n.slot==='father'?T.addF:T.addM}</text></g>`;
+  if(n.slot)return poster?'':`<g class="slot" tabindex="0" role="button" data-of="${esc(n.of)}" data-k="${n.slot}" transform="translate(${n.x-SW/2} ${n.y})"><rect width="${SW}" height="${H}" rx="14" fill="#145341" stroke="#6fae93" stroke-width="2" stroke-dasharray="6 6"/><text x="${SW/2}" y="${H/2+6}" text-anchor="middle" fill="#e3f4ea" font-size="${fitT(n.slot==='father'?T.addF:T.addM,SW-14,18,600,11)[1]}" font-weight="600" ${F}>${n.slot==='father'?T.addF:T.addM}</text></g>`;
   const p=get(n.id),f=p.sex==='f',me=n.id===S.me,k=(S.sample?T.exM+': ':'')+kin(n.id,R.mine),he=lang==='he',ax=he?W-33:33,tx=he?`x="${W-66}" text-anchor="end"`:'x="66"',cid='c'+esc(n.id).replace(/\W/g,'')+Math.round(n.x);
   return`<g class="card" tabindex="0" role="button" aria-label="${esc(name(p)+', '+k)}" data-id="${esc(n.id)}" transform="translate(${n.x-W/2} ${n.y})"><rect width="${W}" height="${H}" rx="14" fill="${n.id===(wide()?S.me:S.focus)?'#fff3c9':'#fff'}" ${me?'stroke="#e8405a" stroke-width="4"':''}/>`+
   (p.photo?`<clipPath id="${cid}"><circle cx="${ax}" cy="${H/2}" r="23"/></clipPath><image href="${esc(p.photo)}" x="${ax-23}" y="${H/2-23}" width="46" height="46" clip-path="url(#${cid})" preserveAspectRatio="xMidYMid slice"/>`:`<circle cx="${ax}" cy="${H/2}" r="23" fill="${f?'#f7c9cf':'#bfe0ea'}"/><text x="${ax}" y="${H/2+7}" text-anchor="middle" font-size="20" font-weight="600" fill="#12241d" ${F}>${esc(name(p)[0])}</text>`)+
-  `<g ${F} fill="#12241d"><text ${tx} y="21" font-size="13" font-weight="600" fill="#b51c36">${esc(cut(k,20))}</text><text ${tx} y="41" font-size="15" font-weight="600">${esc(cut(tl(p.given),14))}</text><text ${tx} y="59" font-size="15">${esc(cut(tl(p.sur),14))}</text><text ${tx} y="79" font-size="13" fill="#4b6157">${esc(years(p))}</text></g></g>`}).join('')}
+  `<g ${F} fill="#12241d">${[[k,21,13,600,'fill="#b51c36"',10.5],[tl(p.given),41,15,600,'',11.5],[tl(p.sur),59,15,400,'',11.5],[years(p),79,13,400,'fill="#4b6157"',11]].map(([t,y,z,b,c,m])=>{const[u,q]=fitT(t,W-78,z,b,m);return`<text ${tx} y="${y}" font-size="${q}" font-weight="${b}" ${c}>${esc(u)}</text>`}).join('')}</g></g>`}).join('')}
 // signed in without a tree: empty places to fill in; the sample family is only for visitors who have not signed in
 const blank=()=>!!S.sample&&cloud.inside();
 function drawBlank(){const w=104,st=112,R=[],L=[],put=(x,g,t,me)=>R.push({x,y:-g*CY,t,me}),cap=t=>'+ '+t[0].toUpperCase()+t.slice(1),v=(x,g,x2)=>L.push(`M${x} ${-g*CY+H}V${-g*CY+H+36}H${x2}V${(1-g)*CY}`);
  put(0,0,T.meB,1);put(1.5*st,0,T.aSpouse);put(.75*st,-1,T.aChild);L.push(`M${w/2+8} ${H/2}H${1.5*st-w/2}`,`M${.75*st} ${H/2}V${CY}`);
  [-1,1].forEach((d,i)=>{put(d*st,1,cap(kinName(1,0,!!i)));v(d*st,1,0);[-.5,.5].forEach((e,j)=>{put((d+e)*st,2,cap(kinName(2,0,!!j)));v((d+e)*st,2,d*st)})});
  B={N:[],L:[],fx:0,box:[-1.5*st-w/2,-2*CY,1.5*st+w/2+Math.max(1.5*st+w/2,0),3*CY+H]};B.box[2]=3*st+w;
- return`<g fill="none" stroke="#9fcdb4" stroke-width="2.5" stroke-dasharray="3 7" opacity=".7">${L.map(d=>`<path d="${d}"/>`).join('')}</g>`+R.map(n=>{const W2=n.me?w+16:w;return`<g class="slot" data-b="1" tabindex="0" role="button" transform="translate(${n.x-W2/2} ${n.y})"><rect width="${W2}" height="${H}" rx="14" ${n.me?'fill="#fff3c9" stroke="#e8405a" stroke-width="4"':'fill="#145341" stroke="#6fae93" stroke-width="2" stroke-dasharray="6 6"'}/><text x="${W2/2}" y="${H/2+6}" text-anchor="middle" fill="${n.me?'#12241d':'#e3f4ea'}" font-size="${n.me?17:15}" font-weight="600" font-family="Golos Text,Heebo,Arial,sans-serif">${esc(n.t)}</text></g>`}).join('')}
+ return`<g fill="none" stroke="#9fcdb4" stroke-width="2.5" stroke-dasharray="3 7" opacity=".7">${L.map(d=>`<path d="${d}"/>`).join('')}</g>`+R.map(n=>{const W2=n.me?w+16:w;return`<g class="slot" data-b="1" tabindex="0" role="button" transform="translate(${n.x-W2/2} ${n.y})"><rect width="${W2}" height="${H}" rx="14" ${n.me?'fill="#fff3c9" stroke="#e8405a" stroke-width="4"':'fill="#145341" stroke="#6fae93" stroke-width="2" stroke-dasharray="6 6"'}/><text x="${W2/2}" y="${H/2+6}" text-anchor="middle" fill="${n.me?'#12241d':'#e3f4ea'}" font-size="${fitT(n.t,W2-14,n.me?17:15,600,10)[1]}" font-weight="600" font-family="Golos Text,Heebo,Arial,sans-serif">${esc(n.t)}</text></g>`}).join('')}
 const place=()=>$('world').setAttribute('transform',`translate(${V.x} ${V.y}) scale(${V.k})`);
 function fit(whole){whole=whole||blank();const s=$('stage'),w=s.clientWidth,h=s.clientHeight,[x,y,bw,bh]=B.box,f=Math.min(w/(bw+50),h/(bh+90),1.15);
  V.k=whole?f:Math.max(f,w<700?.78:.72);const over=V.k>f*1.01;
