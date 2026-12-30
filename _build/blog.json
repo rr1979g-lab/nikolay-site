@@ -1,6 +1,11 @@
 {
  "posts": [
   {
+   "slug": "how-to-rest-during-the-holidays",
+   "slug_ru": "kak-otdohnut-na-prazdnikah",
+   "date": "2026-12-30"
+  },
+  {
    "slug": "how-to-keep-new-years-resolutions",
    "slug_ru": "kak-vypolnit-novogodnie-obeshchaniya",
    "date": "2026-12-29"
