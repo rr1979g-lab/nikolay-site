@@ -18,7 +18,7 @@ create index on public.members (user_id);
 create table public.people (
   tree_id uuid not null references public.trees on delete cascade,
   id text not null check (char_length(id) between 1 and 64),
-  data jsonb not null default '{}' check (jsonb_typeof(data) = 'object' and octet_length(data::text) <= 150000),
+  data jsonb not null default '{}' check (jsonb_typeof(data) = 'object' and octet_length(data::text) <= 2500000),
   deleted boolean not null default false,
   updated_at timestamptz not null default clock_timestamp(),
   updated_by uuid default auth.uid(),

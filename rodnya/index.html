@@ -110,7 +110,7 @@ dialog{border:0;border-radius:16px;padding:20px;width:min(560px,calc(100vw - 24p
 form{display:grid;grid-template-columns:1fr 1fr;gap:12px}form .w{grid-column:1/-1}label{display:grid;gap:4px;font-size:15px;color:var(--soft)}
 label input,label select,label textarea{color:var(--ink);background:var(--field);border:1px solid var(--line);border-radius:10px;min-height:44px;padding:8px 10px;font-size:16px;width:100%}
 .row{display:flex;gap:8px;flex-wrap:wrap;justify-content:flex-end}.err{color:light-dark(#b51c36,#ff8a9b)}
-details{border-top:1px solid var(--line);padding-top:8px}summary{min-height:44px;display:flex;align-items:center;cursor:pointer;font-weight:500}details>div{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+#fNote:empty,#fErr:empty{display:none}#fStory{resize:vertical;field-sizing:content;max-height:60vh}details{border-top:1px solid var(--line);padding-top:8px}summary{min-height:44px;display:flex;align-items:center;cursor:pointer;font-weight:500}details>div{display:grid;grid-template-columns:1fr 1fr;gap:12px}
 .fl{display:grid;gap:10px;margin:14px 0}.fl button{text-align:start}
 .bk{position:sticky;top:-20px;z-index:2;display:flex;background:var(--bg);margin:-20px -20px 12px;padding:10px 20px;border-bottom:1px solid var(--line)}.bk button{border:0;background:var(--leaf);font-weight:600;font-size:17px;min-height:48px;padding:8px 18px}
 #panel .bk{top:-18px;margin:-18px -18px 14px;padding:10px 18px}
@@ -122,7 +122,7 @@ form,details>div{grid-template-columns:minmax(0,1fr)}label{font-size:16px;gap:6p
 #toast{position:fixed;left:50%;bottom:20px;transform:translateX(-50%);background:#12241d;color:#fff;padding:12px 18px;border-radius:12px;max-width:92vw;z-index:9;border:1px solid #37745f}
 </style>
 <dialog id="dlg"><div class="bk"><button type="button" data-back data-t="back">← Назад</button></div><form id="form" novalidate>
- <h2 class="w" id="fTitle" style="font-size:26px"></h2>
+ <h2 class="w" id="fTitle" style="font-size:26px"></h2><p class="w muted" id="fNote"></p>
  <label><span data-t="given">Имя и отчество</span><input id="fGiven" autocomplete="off"></label>
  <label><span data-t="sur">Фамилия</span><input id="fSur" autocomplete="off"></label>
  <label><span data-t="sex">Пол</span><select id="fSex"><option value="m" data-t="male">Мужской</option><option value="f" data-t="female">Женский</option></select></label>
@@ -317,7 +317,7 @@ let mode=null,photo;const FL={fGiven:'given',fSur:'sur',fSex:'sex',fMaiden:'maid
 const opts=(a,v)=>`<option value="">${T.none}</option>`+a.map(p=>`<option value="${esc(p.id)}" ${p.id===v?'selected':''}>${esc(name(p)+' '+years(p))}</option>`).join('');
 function open(kind,of){mode={kind,of};const r=get(of),p=kind==='edit'?r:{sex:kind==='mother'?'f':kind==='spouse'?(r.sex==='m'?'f':'m'):'m',sur:kind==='father'||(kind==='child'&&r.sex==='m')||kind==='sib'?guess(r,kind):''};
  $('fTitle').textContent=T[{edit:'nEdit',father:'nFather',mother:'nMother',spouse:'nSpouse',child:'nChild',sib:'nSib',me:'nMe'}[kind]];
- for(const k in FL)$(k).value=p[FL[k]]||'';photo=p.photo||'';$('fPhoto').value='';$('fErr').textContent=kind==='me'?(S.tree?T.start3:T.start2):'';
+ for(const k in FL)$(k).value=p[FL[k]]||'';photo=p.photo||'';$('fPhoto').value='';$('fErr').textContent='';$('fNote').textContent=kind==='me'&&!S.sample?(S.tree?T.start3:T.start2):'';
  $('fSex').disabled=kind==='father'||kind==='mother';
  const ps=kind==='child'?partners(of).map(get):[];$('otherBox').hidden=!ps.length;$('fOther').innerHTML=opts(ps,ps[0]?.id);
  $('linkBox').hidden=kind!=='edit';$('linkBox').open=false;if(kind==='edit'){const o=all().filter(q=>q.id!==of);$('fFather').innerHTML=opts(o.filter(q=>q.sex==='m'),p.father);$('fMother').innerHTML=opts(o.filter(q=>q.sex==='f'),p.mother)}
