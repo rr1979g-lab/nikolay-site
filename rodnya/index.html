@@ -162,7 +162,7 @@ dialog button.bad{background:light-dark(#b51c36,#8e1129);color:#fff;border-color
 <script>{
 // Supabase project "rodnya": both values are public by design, access is guarded by row level security.
 // open:false = sign-in shows only after visiting /rodnya/#login (until e-mail sending is set up for everyone)
-const CLOUD={url:'https://ftpddueqemsuksoftzua.supabase.co',key:'sb_publishable_6Ud1zPpVNgZ5EkW9IOIV2A_lBhobQtx',open:false};
+const CLOUD={url:'https://ftpddueqemsuksoftzua.supabase.co',key:'sb_publishable_6Ud1zPpVNgZ5EkW9IOIV2A_lBhobQtx',open:true};
 try{if(/^#(login$|join-|access_token=|error=)/.test(location.hash))localStorage.setItem('rodnya.v1.beta','1');CLOUD.on=CLOUD.open||!!localStorage.getItem('rodnya.v1.beta')}catch{CLOUD.on=CLOUD.open}
 const $=i=>document.getElementById(i),esc=s=>String(s??'').replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
 const RU={};document.querySelectorAll('[data-t]').forEach(e=>RU[e.dataset.t]??=e.textContent);
