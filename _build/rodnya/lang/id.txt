@@ -218,6 +218,7 @@ f2=Buka kartu nenek, ajukan pertanyaan, dan rekam jawabannya. Hanya orang di poh
 f3h=Bersama dan gratis
 f3=Undang kerabat dengan tautan. Mereka menambah pohon dari ponsel sendiri tanpa membayar.
 sub=Pohon keluarga saya
+solo=Layar penuh
 nHome=Beranda
 nRel=Kerabat
 nSet=Setelan

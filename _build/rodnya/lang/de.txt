@@ -218,6 +218,7 @@ f2=Öffnen Sie die Karte der Großmutter, stellen Sie eine Frage und nehmen Sie 
 f3h=Gemeinsam und kostenlos
 f3=Laden Sie Verwandte per Link ein. Sie ergänzen den Baum vom eigenen Telefon, ohne zu bezahlen.
 sub=Mein Stammbaum
+solo=Vollbild
 nHome=Start
 nRel=Familie
 nSet=Optionen

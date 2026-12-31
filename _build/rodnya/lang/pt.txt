@@ -218,6 +218,7 @@ f2=Abra a ficha da sua avó, faça uma pergunta e grave a resposta. Só quem par
 f3h=Juntos e de graça
 f3=Convide os parentes por link. Eles completam a árvore pelo próprio celular, sem pagar nada.
 sub=Minha árvore da família
+solo=Tela cheia
 nHome=Início
 nRel=Família
 nSet=Ajustes

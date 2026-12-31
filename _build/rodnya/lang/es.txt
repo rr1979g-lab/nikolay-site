@@ -218,6 +218,7 @@ f2=Abre la ficha de tu abuela, hazle una pregunta y graba la respuesta. Solo la 
 f3h=Juntos y gratis
 f3=Invita a tus familiares con un enlace. Añaden datos desde su propio teléfono, sin pagar nada.
 sub=Mi árbol familiar
+solo=Pantalla completa
 nHome=Inicio
 nRel=Familia
 nSet=Ajustes

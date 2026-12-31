@@ -218,6 +218,7 @@ f2=Büyükannenizin kartını açın, bir soru sorun ve cevabı kaydedin. Yalnı
 f3h=Birlikte ve ücretsiz
 f3=Akrabaları bağlantıyla davet edin. Kendi telefonlarından ağaca ekleme yaparlar, hiçbir ücret ödemezler.
 sub=Aile ağacım
+solo=Tam ekran
 nHome=Ana sayfa
 nRel=Akrabalar
 nSet=Ayarlar

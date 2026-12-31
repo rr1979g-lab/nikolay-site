@@ -218,6 +218,7 @@ f2=Ouvrez la fiche de votre grand-mère, posez une question et enregistrez la r�
 f3h=Ensemble et gratuitement
 f3=Invitez vos proches par un lien. Ils complètent l’arbre depuis leur téléphone, sans rien payer.
 sub=Mon arbre familial
+solo=Plein écran
 nHome=Accueil
 nRel=Famille
 nSet=Réglages
