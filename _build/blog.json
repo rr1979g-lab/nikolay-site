@@ -1,6 +1,11 @@
 {
  "posts": [
   {
+   "slug": "how-to-make-a-new-year-wish",
+   "slug_ru": "kak-zagadat-zhelanie-na-novyj-god",
+   "date": "2026-12-31"
+  },
+  {
    "slug": "how-to-rest-during-the-holidays",
    "slug_ru": "kak-otdohnut-na-prazdnikah",
    "date": "2026-12-30"

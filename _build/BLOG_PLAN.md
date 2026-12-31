@@ -38,3 +38,4 @@ Nikolay may add, remove or reorder lines at any time.
 - [x] (2026-12-28) how-to-review-your-year | kak-podvesti-itogi-goda | Как подвести итоги года: 12 вопросов для рефлексии | links: life-compass, open-up-to-your-dreams
 - [x] (2026-12-29) how-to-keep-new-years-resolutions | kak-vypolnit-novogodnie-obeshchaniya | Как выполнить новогодние обещания и не бросить | links: perennial, life-compass, destiny-to-order
 - [x] (2026-12-30) how-to-rest-during-the-holidays | kak-otdohnut-na-prazdnikah | Как по-настоящему отдохнуть на новогодних праздниках | links: phone-detox, moment-now, breath-prana-moment
+- [x] (2026-12-31) how-to-make-a-new-year-wish | kak-zagadat-zhelanie-na-novyj-god | Как загадать желание на Новый год, чтобы оно сбылось | links: open-up-to-your-dreams, destiny-to-order, affirmation, life-compass
