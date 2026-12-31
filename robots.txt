@@ -51,4 +51,5 @@ Allow: /
 Disallow: /_build/
 
 Sitemap: https://nikolayshcherbakov.com/sitemap.xml
+Sitemap: https://nikolayshcherbakov.com/rodnya/sitemap.xml
 Host: nikolayshcherbakov.com

@@ -1062,7 +1062,7 @@ def build_sitemap():
     rb = "# Nikolay Shcherbakov - search engines and AI assistants are welcome.\n# A short guide for AI systems: " + SITE + "/llms.txt\n\n"
     for note, names in bots:
         rb += f"# {note}\n" + "".join(f"User-agent: {n}\nAllow: /\nDisallow: /_build/\n\n" for n in names)
-    rb += f"User-agent: *\nAllow: /\nDisallow: /_build/\n\nSitemap: {SITE}/sitemap.xml\nHost: nikolayshcherbakov.com\n"
+    rb += f"User-agent: *\nAllow: /\nDisallow: /_build/\n\nSitemap: {SITE}/sitemap.xml\nSitemap: {SITE}/rodnya/sitemap.xml\nHost: nikolayshcherbakov.com\n"
     w("robots.txt", rb)
     build_app_files()
     w("llms.txt", build_llms())
