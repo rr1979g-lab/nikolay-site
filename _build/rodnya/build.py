@@ -29,6 +29,7 @@ for l in ls:
     p=app.replace('<!--HEAD-->',head).replace('<html lang="ru" data-page="">',f'<html lang="{l}" dir="{"rtl" if l in("he","ar") else "ltr"}"'+('' if l=='en' else f' data-page="{l}"')+'>')
     x={**x,'priv':x['privC'],'privH':x['privHC']}
     p=re.sub(r'(data-t="(\w+)"[^>]*>)([^<]*)<',lambda m:m[1]+e(x.get(m[2],m[3]),quote=False)+'<',p)
+    p=re.sub(r'(<h1[^>]*>)([^<|]*)\|([^<]*)',r'\1\2<em>\3</em>',p)
     if l not in('en','ru','he'):p=p.replace('<script>{',f'<script src="/rodnya/lang/{l}.js"></script>\n<script>{{',1)
     dr=O if l=='en' else f'{O}/{l}';os.makedirs(dr,exist_ok=True);open(dr+'/index.html','w').write(p)
 # privacy pages
