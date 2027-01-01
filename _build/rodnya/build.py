@@ -21,6 +21,8 @@ src=app[app.index('const RU='):app.index('const LG=')]
 T.update(json.loads(subprocess.run(['node','-e',src+';const o=x=>Object.fromEntries(Object.entries(x).filter(([,v])=>typeof v==="string"));console.log(JSON.stringify({ru:o(RU),en:o(EN),he:o(HE)}))'],capture_output=True,text=True,check=True).stdout))
 ls=[l for l in ORDER if l in HEAD];url=lambda l:f'{SITE}/rodnya/'+('' if l=='en' else l+'/')
 alt=''.join(f'<link rel="alternate" hreflang="{l}" href="{url(l)}">' for l in ls)+f'<link rel="alternate" hreflang="x-default" href="{url("en")}">'
+import sys;sys.path.insert(0,B);import articles;ART,AS=articles.build(B,O,SITE,T,HEAD,ls,url)
+app=app.replace('/*ART*/{}',json.dumps(ART,ensure_ascii=False))
 app=app.replace('/*LN*/[]',json.dumps([[l,HEAD[l][0]] for l in ls],ensure_ascii=False))
 for l in ls:
     t,d=HEAD[l][1],HEAD[l][2];e=html.escape;x={**T['en'],**T[l]}
@@ -40,5 +42,5 @@ for l,title,body in parts:
     u=f'{SITE}/rodnya/'+('ru/' if l=='ru' else '')+'privacy/';dr=O+('/ru' if l=='ru' else '')+'/privacy';os.makedirs(dr,exist_ok=True)
     open(dr+'/index.html','w').write(f'<!DOCTYPE html>\n<html lang="{l}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>{title}</title><meta name="description" content="{PD[l]}"><link rel="canonical" href="{u}"><link rel="alternate" hreflang="en" href="{SITE}/rodnya/privacy/"><link rel="alternate" hreflang="ru" href="{SITE}/rodnya/ru/privacy/"><style>{css}</style></head><body><main>{body.strip()}</main></body></html>\n')
 us=[url(l) for l in ls]
-open(O+'/sitemap.xml','w').write('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">\n'+''.join(f'<url><loc>{u}</loc>'+''.join(f'<xhtml:link rel="alternate" hreflang="{l}" href="{url(l)}"/>' for l in ls)+f'<xhtml:link rel="alternate" hreflang="x-default" href="{url("en")}"/></url>\n' for u in us)+'</urlset>\n')
+open(O+'/sitemap.xml','w').write('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">\n'+''.join(f'<url><loc>{u}</loc>'+''.join(f'<xhtml:link rel="alternate" hreflang="{l}" href="{url(l)}"/>' for l in ls)+f'<xhtml:link rel="alternate" hreflang="x-default" href="{url("en")}"/></url>\n' for u in us)+''.join(f'<url><loc>{u}</loc>'+''.join(f'<xhtml:link rel="alternate" hreflang="{k}" href="{v}"/>' for k,v in g.items())+(f'<xhtml:link rel="alternate" hreflang="x-default" href="{g["en"]}"/>' if 'en' in g else '')+'</url>\n' for g in AS for u in g.values())+'</urlset>\n')
 miss={l:[k for k in T['en'] if k not in T[l] and k not in('brand','priv','privH','foot')] for l in ls};print('pages',len(ls),'missing',{l:m for l,m in miss.items() if m})
