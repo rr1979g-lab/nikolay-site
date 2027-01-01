@@ -1,6 +1,11 @@
 {
  "posts": [
   {
+   "slug": "morning-routine",
+   "slug_ru": "utrennij-ritual",
+   "date": "2027-01-01"
+  },
+  {
    "slug": "how-to-make-a-new-year-wish",
    "slug_ru": "kak-zagadat-zhelanie-na-novyj-god",
    "date": "2026-12-31"
