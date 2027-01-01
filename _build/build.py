@@ -565,7 +565,10 @@ def newsdot_link(lang):
     return f'<a href="{url}" target="_blank" rel="noopener">NewsDot · {esc(NEWSDOT_LABEL.get(lang, "News"))}</a>'
 
 
-# "My websites": NewsDot and MyLoveDay (home section, header menu and a block in every blog article)
+RODNYA_LANGS = {"ru", "uk", "he", "es", "pt", "fr", "de", "it", "tr", "id", "ar", "hi", "zh", "ja", "ko"}  # English is /rodnya/ itself
+
+
+# "My websites": NewsDot, MyLoveDay and the family tree Rodnya (home section, header menu and a block in every blog article)
 SITES = json.load(open(os.path.join(B, "seo2", "sites.json"), encoding="utf-8"))
 
 
@@ -584,6 +587,8 @@ def sites_cards(lang, medium):
             f'<a class="go" href="{nd}" target="_blank" rel="noopener">{esc(ST(lang, "open"))} {arrow}</a></div></article>'
             f'<article class="site s-ml"><span class="mk">{heart}</span><div><h3>MyLoveDay <span class="age" dir="ltr">18+</span></h3><p class="dom" dir="ltr">myloveday.net</p><p>{esc(ST(lang, "ml"))}</p>'
             f'<a class="go" href="{ml}" target="_blank" rel="noopener">{esc(ST(lang, "open"))} {arrow}</a></div></article>'
+            f'<article class="site s-rd"><span class="mk" aria-hidden="true"></span><div><h3>{esc(ST(lang, "rn"))}</h3><p class="dom" dir="ltr">nikolayshcherbakov.com<wbr>/rodnya</p><p>{esc(ST(lang, "rd"))}</p>'
+            f'<a class="go" href="/rodnya/{lang + "/" if lang in RODNYA_LANGS else ""}">{esc(ST(lang, "open"))} {arrow}</a></div></article>'
             f'</div>')
 
 
@@ -995,6 +1000,7 @@ def build_llms():
     L += ["", "## Other websites by the author", "",
           "- [NewsDot](https://newsdotglobal.com/): news and stories in 16 languages; independent authors can publish",
           "- [MyLoveDay](https://myloveday.net/): international dating for adults (18+), voice-first matching and AI translation",
+          "- [Rodnya](https://nikolayshcherbakov.com/rodnya/): free online family tree in 16 languages, filled in together by the family",
           "", "## Optional", "",
           f"- [Rules]({SITE}{legal_url('en', 'terms')})", f"- [Privacy]({SITE}{legal_url('en', 'privacy')})",
           f"- [Safety]({SITE}{legal_url('en', 'safety')})", f"- [Help]({SITE}{legal_url('en', 'help')})",

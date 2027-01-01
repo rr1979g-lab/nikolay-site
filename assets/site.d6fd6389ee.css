@@ -624,8 +624,8 @@ section.block{padding-block:72px 24px}
 .checks{list-style:none;padding:0;margin:20px 0;display:grid;gap:10px;font-weight:700}
 .checks li{display:flex;gap:10px;align-items:center}
 .checks li::before{content:"";flex:none;width:20px;height:20px;border-radius:50%;background:linear-gradient(180deg,var(--gold1),var(--gold2)) center/cover;box-shadow:inset 0 0 0 5px #FFF7E3}
-.tg{display:grid;gap:10px}
-.tg a{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:14px 18px;border-radius:16px;text-decoration:none;background:#fff;box-shadow:inset 0 0 0 1.5px var(--line)}
+.tg{display:grid;grid-template-columns:minmax(0,1fr);gap:10px}
+.tg a{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:6px 12px;padding:14px 18px;border-radius:16px;text-decoration:none;background:#fff;box-shadow:inset 0 0 0 1.5px var(--line)}
 .tg a:hover{box-shadow:inset 0 0 0 2px #2F64D8}
 .tg small{display:block;color:var(--muted);font-size:13px;font-weight:600}
 .tg code{font:800 15px var(--body);color:var(--navy)}
@@ -672,10 +672,11 @@ dialog::backdrop{background:rgba(20,30,70,.45)}
 /* "Contacts" link lands on the contact form, not on the Telegram panel above it */
 #contact{scroll-margin-top:96px}
 /* "My websites": NewsDot and MyLoveDay cards (home section and blog articles) */
-.sites{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px}
+.sites{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,310px),1fr));gap:22px}
 .site{display:grid;grid-template-columns:64px minmax(0,1fr);gap:18px;align-items:start;background:var(--card);border:1px solid var(--line);border-radius:24px;padding:24px;box-shadow:var(--shadow)}
 .site .mk{width:64px;height:64px;border-radius:18px;display:grid;place-items:center;font:800 26px var(--display);color:#fff}
 .site.s-nd .mk{background:linear-gradient(140deg,#2C5BD8,#1B2B6E)}
+.site.s-rd .mk{background:#0B4A2C url(/rodnya/art/emblem.webp) center/80% no-repeat}
 .site.s-ml .mk{background:linear-gradient(140deg,#F2617A,#B4235B)}
 .site .mk svg{width:32px;height:32px;fill:#fff}
 .site h3{margin:0;font:800 21px var(--body);color:var(--navy);display:flex;flex-wrap:wrap;align-items:center;gap:8px}

@@ -39,5 +39,26 @@ tr:{kn(u,d,f){const g=(m,w)=>f?w:m,far='akraba',b=n=>'büyük '.repeat(Math.max(
 id:{kn(u,d,f){const g=(m,w)=>f?w:m,far='kerabat';if(!u&&!d)return'saya';
  if(!d)return[,g('ayah','ibu'),g('kakek','nenek'),'buyut'][u]||'leluhur';if(!u)return[,g('anak laki-laki','anak perempuan'),'cucu','cicit'][d]||'keturunan';
  if(u===d)return u===1?g('saudara','saudari'):u===2?'sepupu':'sepupu jauh';if(u===1)return d===2?'keponakan':d===3?'cucu keponakan':far;if(d===1)return u===2?g('paman','bibi'):u===3?'saudara kakek / nenek':far;return far},
- kl:[['suami','istri'],['ayah mertua','ibu mertua'],['ipar','ipar'],'keluarga pasangan',['menantu','menantu'],['suami: ','istri: '],'kerabat lewat pernikahan']}
+ kl:[['suami','istri'],['ayah mertua','ibu mertua'],['ipar','ipar'],'keluarga pasangan',['menantu','menantu'],['suami: ','istri: '],'kerabat lewat pernikahan']},
+// Arabic, Hindi, Chinese, Japanese and Korean name paternal and maternal kin (or elder and younger) differently; the side is not known here, so both words are given
+ar:{kn(u,d,f){const g=(m,w)=>f?w:m,far=g('قريب','قريبة');if(!u&&!d)return'أنا';
+ if(!d)return[,g('الأب','الأم'),g('الجد','الجدة'),g('والد الجد','والدة الجد')][u]||g('جد أعلى','جدة عليا');if(!u)return[,g('ابن','ابنة'),g('حفيد','حفيدة'),g('ابن حفيد','ابنة حفيد')][d]||'من الذرية';
+ if(u===d)return u===1?g('أخ','أخت'):u===2?g('ابن عم / خال','ابنة عم / خال'):g('قريب بعيد','قريبة بعيدة');if(u===1)return d===2?g('ابن أخ / أخت','ابنة أخ / أخت'):d===3?g('حفيد أخ / أخت','حفيدة أخ / أخت'):far;if(d===1)return u===2?g('عم / خال','عمة / خالة'):u===3?g('عم / خال أحد الوالدين','عمة / خالة أحد الوالدين'):far;return far},
+ kl:[['زوج','زوجة'],['حمو','حماة'],['أخو الزوج / الزوجة','أخت الزوج / الزوجة'],'عائلة الزوج / الزوجة',['زوج الابنة','زوجة الابن'],['زوج: ','زوجة: '],'قريب بالمصاهرة']},
+hi:{kn(u,d,f){const g=(m,w)=>f?w:m,far='रिश्तेदार';if(!u&&!d)return'मैं';
+ if(!d)return[,g('पिता','माता'),g('दादा / नाना','दादी / नानी'),g('परदादा / परनाना','परदादी / परनानी')][u]||'पूर्वज';if(!u)return[,g('बेटा','बेटी'),g('पोता / नाती','पोती / नातिन'),g('परपोता / परनाती','परपोती / परनातिन')][d]||'वंशज';
+ if(u===d)return u===1?g('भाई','बहन'):u===2?g('चचेरा / ममेरा भाई','चचेरी / ममेरी बहन'):g('दूर का भाई','दूर की बहन');if(u===1)return d===2?g('भतीजा / भांजा','भतीजी / भांजी'):far;if(d===1)return u===2?g('चाचा / मामा','बुआ / मौसी'):far;return far},
+ kl:[['पति','पत्नी'],['ससुर','सास'],['साला / देवर','साली / ननद'],'जीवनसाथी का परिवार',['दामाद','बहू'],['पति: ','पत्नी: '],'शादी से रिश्तेदार']},
+zh:{kn(u,d,f){const g=(m,w)=>f?w:m,far='亲戚';if(!u&&!d)return'我';
+ if(!d)return[,g('父亲','母亲'),g('祖父 / 外祖父','祖母 / 外祖母'),g('曾祖父','曾祖母'),g('高祖父','高祖母')][u]||'祖先';if(!u)return[,g('儿子','女儿'),g('孙子 / 外孙','孙女 / 外孙女'),g('曾孙','曾孙女'),g('玄孙','玄孙女')][d]||'后代';
+ if(u===d)return u===1?g('兄弟','姐妹'):u===2?g('堂 / 表兄弟','堂 / 表姐妹'):g('远房兄弟','远房姐妹');if(u===1)return d===2?g('侄子 / 外甥','侄女 / 外甥女'):d===3?g('侄孙 / 甥孙','侄孙女 / 甥孙女'):far;if(d===1)return u===2?g('叔伯 / 舅舅','姑姑 / 姨妈'):u===3?g('叔伯祖 / 舅公','姑婆 / 姨婆'):far;return far},
+ kl:[['丈夫','妻子'],['岳父 / 公公','岳母 / 婆婆'],['配偶的兄弟','配偶的姐妹'],'配偶的家人',['女婿','儿媳'],['丈夫：','妻子：'],'姻亲']},
+ja:{kn(u,d,f){const g=(m,w)=>f?w:m,far='親戚';if(!u&&!d)return'私';
+ if(!d)return[,g('父','母'),g('祖父','祖母'),g('曾祖父','曾祖母'),g('高祖父','高祖母')][u]||'先祖';if(!u)return[,g('息子','娘'),g('孫','孫娘'),'ひ孫','玄孫'][d]||'子孫';
+ if(u===d)return u===1?g('兄弟','姉妹'):u===2?'いとこ':u===3?'はとこ':'遠い親戚';if(u===1)return d===2?g('甥','姪'):d===3?g('又甥','又姪'):far;if(d===1)return u===2?g('おじ','おば'):u===3?g('大おじ','大おば'):far;return far},
+ kl:[['夫','妻'],['義父','義母'],['義理の兄弟','義理の姉妹'],'配偶者の家族',['婿','嫁'],['夫：','妻：'],'姻戚']},
+ko:{kn(u,d,f){const g=(m,w)=>f?w:m,far='친척';if(!u&&!d)return'나';
+ if(!d)return[,g('아버지','어머니'),g('할아버지','할머니'),g('증조할아버지','증조할머니'),g('고조할아버지','고조할머니')][u]||'조상';if(!u)return[,g('아들','딸'),g('손자','손녀'),g('증손자','증손녀'),g('고손자','고손녀')][d]||'후손';
+ if(u===d)return u===1?g('형제','자매'):u===2?'사촌':u===3?'육촌':'먼 친척';if(u===1)return d===2?g('조카','조카딸'):d===3?'조카의 자녀':far;if(d===1)return u===2?g('삼촌 / 외삼촌','고모 / 이모'):u===3?g('조부모의 형제','조부모의 자매'):far;return u===3&&d===2?'오촌':far},
+ kl:[['남편','아내'],['시아버지 / 장인','시어머니 / 장모'],['배우자의 형제','배우자의 자매'],'배우자의 가족',['사위','며느리'],['남편: ','아내: '],'혼인으로 맺은 친척']}
 })
