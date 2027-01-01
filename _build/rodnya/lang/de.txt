@@ -1,6 +1,6 @@
 _name=Deu
 _title=Rodnya: Stammbaum online kostenlos erstellen
-_desc=Kostenloser Stammbaum online: Eltern, Großeltern, Urgroßeltern und die ganze Verwandtschaft. Mit Fotos, Geschichten, Stimmen, Poster und GEDCOM. Gemeinsam mit der Familie ausfüllen.
+_desc=Kostenloser Stammbaum online: Eltern, Großeltern, Urgroßeltern und mehr. Mit Fotos, Geschichten, Stimmen, Poster und GEDCOM. Gemeinsam mit der Familie ausfüllen.
 start=Meinen Stammbaum beginnen
 h1=Großeltern, Urgroßeltern und die ganze Familie |in einem Stammbaum
 sample=Unten sehen Sie ein Beispiel: Diese Personen sind erfunden und haben nichts mit Ihnen zu tun. Beginnen Sie Ihren Stammbaum oder laden Sie einen vorhandenen.

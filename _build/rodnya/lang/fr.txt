@@ -1,6 +1,6 @@
 _name=Fra
 _title=Rodnya : arbre généalogique gratuit en ligne
-_desc=Créez gratuitement l’arbre généalogique de votre famille : parents, grands-parents, arrière-grands-parents et tous les autres. Photos, récits, voix, affiche et GEDCOM. À remplir en famille.
+_desc=Créez gratuitement l’arbre généalogique de votre famille : parents, grands-parents, arrière-grands-parents. Photos, récits, voix, affiche et GEDCOM. À remplir en famille.
 start=Commencer mon arbre
 h1=Grands-parents, arrière-grands-parents et toute la famille |sur un seul arbre
 sample=Voici un exemple : ces personnes sont inventées et n’ont aucun lien avec vous. Commencez votre arbre ou chargez-en un.

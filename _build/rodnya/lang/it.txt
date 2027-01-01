@@ -1,6 +1,6 @@
 _name=Ita
 _title=Rodnya: albero genealogico gratis online
-_desc=Crea gratis l’albero genealogico della tua famiglia: genitori, nonni, bisnonni e tutti gli altri. Foto, storie, voci, poster e GEDCOM. Da completare insieme alla famiglia.
+_desc=Crea gratis l’albero genealogico della tua famiglia: genitori, nonni, bisnonni e altri. Foto, storie, voci, poster e GEDCOM. Da completare insieme alla famiglia.
 start=Inizia il mio albero
 h1=Nonni, bisnonni e tutta la famiglia |in un solo albero
 sample=Qui sotto c’è un esempio: queste persone sono inventate e non hanno nulla a che fare con te. Inizia il tuo albero o caricane uno già pronto.

@@ -1,6 +1,6 @@
 _name=Ind
 _title=Rodnya: silsilah keluarga online gratis
-_desc=Buat silsilah keluarga online secara gratis: orang tua, kakek, nenek, buyut, dan seluruh kerabat. Dengan foto, cerita, rekaman suara, poster, dan GEDCOM. Isi bersama keluarga.
+_desc=Buat silsilah keluarga online secara gratis: orang tua, kakek, nenek, buyut, dan lainnya. Dengan foto, cerita, rekaman suara, poster, dan GEDCOM. Isi bersama keluarga.
 start=Mulai pohon saya
 h1=Kakek, nenek, buyut, dan seluruh keluarga |dalam satu pohon
 sample=Di bawah ini contoh: orang-orang ini rekaan dan tidak ada hubungannya dengan Anda. Mulai pohon Anda sendiri atau muat yang sudah ada.
