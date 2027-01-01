@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01T14:07:47.431Z",
+  "updated": "2027-01-01T14:17:37.648Z",
   "base": "https://nikolayshcherbakov.com/scenes/",
   "themes": {
     "phone-detox": [
@@ -256,6 +256,10 @@
       "path": "text/figure-out-why-2.jpg",
       "problem": "Не понимаешь юридические формулировки?"
     },
+    "figure-out-why-3": {
+      "path": "text/figure-out-why-3.jpg",
+      "problem": "Предлагают подписать непонятное соглашение?"
+    },
     "head-heart-1": {
       "path": "text/head-heart-1.jpg",
       "problem": "Сердце говорит одно, разум другое?"
@@ -264,6 +268,10 @@
       "path": "text/head-heart-2.jpg",
       "problem": "Не можешь выбрать между двумя вариантами?"
     },
+    "head-heart-3": {
+      "path": "text/head-heart-3.jpg",
+      "problem": "Уже неделю думаешь, как поступить?"
+    },
     "phone-detox-1": {
       "path": "text/phone-detox-1.jpg",
       "problem": "Каждые пять минут проверяешь телефон?"
@@ -271,6 +279,10 @@
     "phone-detox-2": {
       "path": "text/phone-detox-2.jpg",
       "problem": "Не можешь сосредоточиться из-за уведомлений?"
+    },
+    "phone-detox-3": {
+      "path": "text/phone-detox-3.jpg",
+      "problem": "Телефон забирает всё свободное время?"
     },
     "phone-detox-x1": {
       "path": "text/phone-detox-x1.jpg",
@@ -288,6 +300,10 @@
       "path": "text/frame-ai-2.jpg",
       "problem": "Хочешь делать красивые видео, но не умеешь монтировать?"
     },
+    "frame-ai-3": {
+      "path": "text/frame-ai-3.jpg",
+      "problem": "Слишком много времени уходит на создание контента?"
+    },
     "ferment-lab-1": {
       "path": "text/ferment-lab-1.jpg",
       "problem": "Хочешь приготовить домашнюю квашеную капусту, но не знаешь как?"
@@ -295,6 +311,10 @@
     "ferment-lab-2": {
       "path": "text/ferment-lab-2.jpg",
       "problem": "Любишь домашние заготовки?"
+    },
+    "ferment-lab-3": {
+      "path": "text/ferment-lab-3.jpg",
+      "problem": "Забыл, когда поставил закваску?"
     },
     "habits-1": {
       "path": "text/habits-1.jpg",
@@ -304,6 +324,10 @@
       "path": "text/habits-2.jpg",
       "problem": "Каждый понедельник обещаешь начать новую жизнь?"
     },
+    "habits-3": {
+      "path": "text/habits-3.jpg",
+      "problem": "Не видишь результатов своих усилий?"
+    },
     "life-compass-1": {
       "path": "text/life-compass-1.jpg",
       "problem": "Не понимаешь, куда движется твоя жизнь?"
@@ -311,6 +335,10 @@
     "life-compass-2": {
       "path": "text/life-compass-2.jpg",
       "problem": "Чувствуешь, что застрял на одном месте?"
+    },
+    "life-compass-3": {
+      "path": "text/life-compass-3.jpg",
+      "problem": "Много мечтаешь, но не знаешь, с чего начать?"
     },
     "free-again-1": {
       "path": "text/free-again-1.jpg",
@@ -320,6 +348,10 @@
       "path": "text/free-again-2.jpg",
       "problem": "Устал обещать себе бросить с понедельника?"
     },
+    "free-again-3": {
+      "path": "text/free-again-3.jpg",
+      "problem": "Хочешь перестать зависеть от привычки?"
+    },
     "vovremya-1": {
       "path": "text/vovremya-1.jpg",
       "problem": "Постоянно забываешь о важных делах?"
@@ -327,6 +359,10 @@
     "vovremya-2": {
       "path": "text/vovremya-2.jpg",
       "problem": "День проходит, а половина задач забыта?"
+    },
+    "vovremya-3": {
+      "path": "text/vovremya-3.jpg",
+      "problem": "Забываешь про ежедневные дела?"
     },
     "affirmation-1": {
       "path": "text/affirmation-1.jpg",
@@ -336,6 +372,10 @@
       "path": "text/affirmation-2.jpg",
       "problem": "Не хватает веры в собственные силы?"
     },
+    "affirmation-3": {
+      "path": "text/affirmation-3.jpg",
+      "problem": "Устал от негативных мыслей?"
+    },
     "my-fridge-1": {
       "path": "text/my-fridge-1.jpg",
       "problem": "Холодильник полный, а есть нечего?"
@@ -343,6 +383,10 @@
     "my-fridge-2": {
       "path": "text/my-fridge-2.jpg",
       "problem": "Продукты портятся, потому что забываешь о них?"
+    },
+    "my-fridge-3": {
+      "path": "text/my-fridge-3.jpg",
+      "problem": "Не знаешь, что приготовить на ужин?"
     },
     "course-intuition-1": {
       "path": "text/course-intuition-1.jpg",
@@ -359,6 +403,10 @@
     "rodnya-2": {
       "path": "text/rodnya-2.jpg",
       "problem": "Взрослая внучка и бабушка сидят рядом спиной к нам на кухне, между ними чай, телефон записывает рассказ бабушки."
+    },
+    "rodnya-3": {
+      "path": "text/rodnya-3.jpg",
+      "problem": "Руки держат старую чёрно-белую фотографию семьи, лица размыты, рядом коробка со снимками и лупа."
     }
   }
 }
