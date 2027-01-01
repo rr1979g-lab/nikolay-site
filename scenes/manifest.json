@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31T09:19:56.805Z",
+  "updated": "2027-01-01T07:34:34.768Z",
   "base": "https://nikolayshcherbakov.com/scenes/",
   "themes": {
     "phone-detox": [
@@ -136,5 +136,55 @@
       "news/2026-12-21.jpg",
       "news/2026-12-17.jpg"
     ]
+  },
+  "texts": {
+    "tarot-1": {
+      "path": "text/tarot-1.jpg",
+      "problem": "Не знаешь, чего ждать от завтрашнего дня?"
+    },
+    "intuition-1": {
+      "path": "text/intuition-1.jpg",
+      "problem": "Часто чувствуешь, что что-то не так?"
+    },
+    "foxy-pal-1": {
+      "path": "text/foxy-pal-1.jpg",
+      "problem": "Скучно смотреть на обычный экран телефона?"
+    },
+    "moment-now-1": {
+      "path": "text/moment-now-1.jpg",
+      "problem": "Пьёшь чай, а мыслями на работе?"
+    },
+    "news-1": {
+      "path": "text/news-1.jpg",
+      "problem": "Читаешь новости на иностранном языке?"
+    },
+    "breathing-1": {
+      "path": "text/breathing-1.jpg",
+      "problem": "Стресс не даёт расслабиться?"
+    },
+    "parent-lock-1": {
+      "path": "text/parent-lock-1.jpg",
+      "problem": "Ребёнок часами сидит в телефоне?"
+    },
+    "myloveday-1": {
+      "path": "text/myloveday-1.jpg",
+      "problem": "Устала быть одной, а вокруг одни козлы?"
+    },
+    "figure-out-why-1": {
+      "path": "text/figure-out-why-1.jpg",
+      "problem": "Подписываешь договор, не читая мелкий шрифт?"
+    },
+    "head-heart-1": {
+      "path": "text/head-heart-1.jpg",
+      "problem": "Сердце говорит одно, разум другое?"
+    },
+    "phone-detox-1": {
+      "path": "text/phone-detox-1.jpg",
+      "problem": "Каждые пять минут проверяешь телефон?"
+    },
+    "frame-ai-1": {
+      "path": "text/frame-ai-1.jpg",
+      "problem": "Устал собирать Reels и Shorts в нескольких приложениях?"
+    }
   }
 }
