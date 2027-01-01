@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01T13:28:21.971Z",
+  "updated": "2027-01-01T14:07:47.431Z",
   "base": "https://nikolayshcherbakov.com/scenes/",
   "themes": {
     "phone-detox": [
@@ -152,9 +152,17 @@
       "path": "text/tarot-2.jpg",
       "problem": "Стоишь перед важным выбором?"
     },
+    "tarot-3": {
+      "path": "text/tarot-3.jpg",
+      "problem": "Хочешь лучше понимать себя и свою судьбу?"
+    },
     "tarot-x1": {
       "path": "text/tarot-x1.jpg",
       "problem": "Проблемы тянут вниз?"
+    },
+    "tarot-x2": {
+      "path": "text/tarot-x2.jpg",
+      "problem": "В жизни бьёт по голове?"
     },
     "intuition-1": {
       "path": "text/intuition-1.jpg",
@@ -164,6 +172,10 @@
       "path": "text/intuition-2.jpg",
       "problem": "Боишься ошибиться с выбором?"
     },
+    "intuition-3": {
+      "path": "text/intuition-3.jpg",
+      "problem": "Хочешь лучше понимать людей?"
+    },
     "foxy-pal-1": {
       "path": "text/foxy-pal-1.jpg",
       "problem": "Скучно смотреть на обычный экран телефона?"
@@ -171,6 +183,10 @@
     "foxy-pal-2": {
       "path": "text/foxy-pal-2.jpg",
       "problem": "Хочется немного позитива каждый день?"
+    },
+    "foxy-pal-3": {
+      "path": "text/foxy-pal-3.jpg",
+      "problem": "Не хватает милоты в жизни?"
     },
     "moment-now-1": {
       "path": "text/moment-now-1.jpg",
@@ -180,6 +196,10 @@
       "path": "text/moment-now-2.jpg",
       "problem": "Весь день куда-то спешишь?"
     },
+    "moment-now-3": {
+      "path": "text/moment-now-3.jpg",
+      "problem": "Не замечаешь, как проходит жизнь?"
+    },
     "news-1": {
       "path": "text/news-1.jpg",
       "problem": "Читаешь новости на иностранном языке?"
@@ -187,6 +207,10 @@
     "news-2": {
       "path": "text/news-2.jpg",
       "problem": "Хочешь знать, что происходит в других странах?"
+    },
+    "news-3": {
+      "path": "text/news-3.jpg",
+      "problem": "Устал переводить статьи вручную?"
     },
     "breathing-1": {
       "path": "text/breathing-1.jpg",
@@ -196,6 +220,10 @@
       "path": "text/breathing-2.jpg",
       "problem": "Не можешь успокоить мысли перед сном?"
     },
+    "breathing-3": {
+      "path": "text/breathing-3.jpg",
+      "problem": "Чувствуешь напряжение после тяжёлого дня?"
+    },
     "parent-lock-1": {
       "path": "text/parent-lock-1.jpg",
       "problem": "Ребёнок часами сидит в телефоне?"
@@ -204,6 +232,10 @@
       "path": "text/parent-lock-2.jpg",
       "problem": "Не можешь оторвать ребёнка от игр?"
     },
+    "parent-lock-3": {
+      "path": "text/parent-lock-3.jpg",
+      "problem": "Телефон мешает ребёнку учиться и отдыхать?"
+    },
     "myloveday-1": {
       "path": "text/myloveday-1.jpg",
       "problem": "Устала быть одной, а вокруг одни козлы?"
@@ -211,6 +243,10 @@
     "myloveday-2": {
       "path": "text/myloveday-2.jpg",
       "problem": "Не знаешь иностранного языка, но хочешь познакомиться с иностранцем?"
+    },
+    "myloveday-3": {
+      "path": "text/myloveday-3.jpg",
+      "problem": "Живёшь в одной стране, а любовь может быть в другой?"
     },
     "figure-out-why-1": {
       "path": "text/figure-out-why-1.jpg",
@@ -239,6 +275,10 @@
     "phone-detox-x1": {
       "path": "text/phone-detox-x1.jpg",
       "problem": "Все дома, но каждый в телефоне?"
+    },
+    "phone-detox-x2": {
+      "path": "text/phone-detox-x2.jpg",
+      "problem": "Ешь и листаешь ленту?"
     },
     "frame-ai-1": {
       "path": "text/frame-ai-1.jpg",
@@ -311,6 +351,14 @@
     "course-intuition-2": {
       "path": "text/course-intuition-2.jpg",
       "problem": "Ошибаешься при выборе?"
+    },
+    "rodnya-1": {
+      "path": "text/rodnya-1.jpg",
+      "problem": "Стол у окна: старые семейные фотографии, письма и чистый лист, на котором рука рисует первое семейное древо."
+    },
+    "rodnya-2": {
+      "path": "text/rodnya-2.jpg",
+      "problem": "Взрослая внучка и бабушка сидят рядом спиной к нам на кухне, между ними чай, телефон записывает рассказ бабушки."
     }
   }
 }
