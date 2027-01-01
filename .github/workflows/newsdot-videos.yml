@@ -1,0 +1,64 @@
+name: NewsDot daily news videos
+# Every morning renders 30–60 s vertical news videos (ru, en, he) from the kits the NewsDot site builds
+# (https://newsdotglobal.com/api/public/video-kit?lang=..) and publishes them as a GitHub release:
+#   https://github.com/rr1979g-lab/nikolay-site/releases/download/news-YYYY-MM-DD/<lang>.mp4  (+ <lang>.json)
+# Publishing runs (Telegram / YouTube Shorts / TikTok / Reels) download them from there. No secrets needed.
+
+on:
+  schedule:
+    - cron: "40 5 * * *"   # 07:40 Israel (winter) — kits are ready after ~05:20 UTC
+    - cron: "40 6 * * *"   # second try for languages that were not ready
+  workflow_dispatch:
+    inputs:
+      date:
+        description: "Date YYYY-MM-DD (empty = today, UTC)"
+        required: false
+        default: ""
+      force:
+        description: "Re-render even if the video already exists (yes/no)"
+        required: false
+        default: "no"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: newsdot-videos
+  cancel-in-progress: false
+
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - name: Tools
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq ffmpeg fonts-noto-core fonts-dejavu-core libraqm0 libfribidi0 >/dev/null
+          pip install --quiet "pillow>=10"
+          python3 -c "from PIL import features; assert features.check('raqm'), 'raqm missing'"
+      - name: Render and publish
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          DATE="${{ github.event.inputs.date }}"; [ -z "$DATE" ] && DATE=$(date -u +%F)
+          TAG="news-$DATE"
+          mkdir -p out
+          gh release view "$TAG" >/dev/null 2>&1 || gh release create "$TAG" --title "NewsDot.Global news video $DATE" --notes "Daily 30–60 s news videos (ru, en, he) from newsdotglobal.com" --latest=false
+          HAVE=$(gh release view "$TAG" --json assets -q '.assets[].name' || true)
+          for L in ru en he; do
+            if echo "$HAVE" | grep -qx "$L.mp4" && [ "${{ github.event.inputs.force }}" != "yes" ]; then echo "$L: already published"; continue; fi
+            if python3 _build/newsdot_video/render.py --lang "$L" --date "$DATE" --out out; then
+              gh release upload "$TAG" "out/$L.mp4" "out/$L.json" --clobber
+            else
+              echo "$L: skipped"
+            fi
+          done
+      - name: Keep the last 21 days
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release list --limit 200 --json tagName -q '.[].tagName' | grep '^news-' | sort -r | tail -n +22 | while read T; do
+            gh release delete "$T" --yes --cleanup-tag || true
+          done
