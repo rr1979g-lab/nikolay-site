@@ -238,6 +238,7 @@ gOr=o por correo
 gNo=No se completó el acceso con Google. Inténtalo de nuevo o entra por correo.
 art=Artículos sobre historia familiar
 artP=Cómo empezar el árbol, qué preguntar a los mayores y cómo guardar su memoria.
+aNav=Artículos
 artAll=Todos los artículos
 aT=Artículos de historia familiar y genealogía — Rodnya
 aD=Artículos sencillos sobre historia familiar: cómo empezar un árbol, qué preguntar a los abuelos y cómo identificar y guardar fotos antiguas.

@@ -238,6 +238,7 @@ gOr=oder per E-Mail
 gNo=Die Anmeldung mit Google wurde nicht abgeschlossen. Versuchen Sie es noch einmal oder melden Sie sich per E-Mail an.
 art=Artikel zur Familiengeschichte
 artP=Wie man einen Stammbaum beginnt, was man Ältere fragt und wie Erinnerungen bleiben.
+aNav=Artikel
 artAll=Alle Artikel
 aT=Artikel zu Familiengeschichte und Stammbaum — Rodnya
 aD=Einfache Artikel zur Familiengeschichte: einen Stammbaum beginnen, die Großeltern befragen, alte Fotos beschriften und Erinnerungen bewahren.

@@ -1,5 +1,5 @@
 # Rodnya: family history article, runbook
-Goal: one new useful article at nikolayshcherbakov.com/rodnya/ in all 16 languages. Work in a full clone of `rr1979g-lab/nikolay-site` (no `--depth`; `git fetch --unshallow` if needed). Edit only `_build/…`; everything under `/rodnya/` is generated.
+Runs every day. Goal: one new useful article at nikolayshcherbakov.com/rodnya/ in all 16 languages. Work in a full clone of `rr1979g-lab/nikolay-site` (no `--depth`; `git fetch --unshallow` if needed). Edit only `_build/…`; everything under `/rodnya/` is generated.
 Languages: en ru uk he es pt fr de it tr id ar hi zh ja ko.
 
 ## 0. Catch up first

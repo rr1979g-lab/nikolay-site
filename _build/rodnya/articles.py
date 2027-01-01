@@ -38,7 +38,7 @@ def build(B,O,SITE,T,HEAD,ORDER,url):
 <meta property="og:title" content="{q(title)}"><meta property="og:description" content="{q(desc)}"><meta property="og:url" content="{us[l]}"><meta property="og:type" content="{typ}"><meta property="og:image" content="{img}"><meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="/rodnya/art/emblem.webp"><link rel="stylesheet" href="/rodnya/articles/style.css">
 {"".join('<script type="application/ld+json">'+json.dumps(z,ensure_ascii=False).replace("</","<\\/")+"</script>" for z in ld)}</head><body>
-<header><div><a class="n" href="{path(url(l))}"><img src="/rodnya/art/emblem.webp" alt="" width="40" height="40">{e(x.get("brand","Rodnya"))}</a><a href="{path(iu(l))}">{e(x["art"])}</a></div></header>
+<header><div><a class="n" href="{path(url(l))}"><img src="/rodnya/art/emblem.webp" alt="" width="40" height="40">{e(x.get("brand","Rodnya"))}</a><a href="{path(iu(l))}">{e(x["aNav"])}</a></div></header>
 {body}</body></html>
 '''
         f=O+path(us[l])[len('/rodnya'):];os.makedirs(f,exist_ok=True);open(f+'index.html','w').write(h)

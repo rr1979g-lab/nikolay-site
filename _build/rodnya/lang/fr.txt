@@ -238,6 +238,7 @@ gOr=ou par e-mail
 gNo=La connexion avec Google n’a pas abouti. Réessayez ou connectez-vous par e-mail.
 art=Articles sur l’histoire familiale
 artP=Commencer un arbre, interroger les aînés et garder leur mémoire.
+aNav=Articles
 artAll=Tous les articles
 aT=Articles d’histoire familiale et généalogie — Rodnya
 aD=Des articles simples sur l’histoire familiale : commencer un arbre, interroger ses grands-parents, légender de vieilles photos et garder les souvenirs.

@@ -238,6 +238,7 @@ gOr=atau lewat email
 gNo=Masuk dengan Google belum selesai. Coba lagi atau masuk lewat email.
 art=Artikel sejarah keluarga
 artP=Cara memulai pohon, apa yang ditanyakan kepada orang tua, dan cara menjaga kenangan.
+aNav=Artikel
 artAll=Semua artikel
 aT=Artikel sejarah keluarga dan silsilah — Rodnya
 aD=Artikel sederhana tentang sejarah keluarga: cara memulai pohon keluarga, pertanyaan untuk kakek dan nenek, serta cara mengenali foto lama.

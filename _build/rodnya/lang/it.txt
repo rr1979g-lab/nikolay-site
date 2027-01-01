@@ -238,6 +238,7 @@ gOr=oppure via e-mail
 gNo=L’accesso con Google non è stato completato. Riprova o accedi via e-mail.
 art=Articoli sulla storia di famiglia
 artP=Come iniziare l’albero, cosa chiedere agli anziani e come conservarne il ricordo.
+aNav=Articoli
 artAll=Tutti gli articoli
 aT=Articoli di storia familiare e genealogia — Rodnya
 aD=Articoli semplici sulla storia di famiglia: come iniziare un albero, cosa chiedere ai nonni, come riconoscere e conservare le vecchie foto.

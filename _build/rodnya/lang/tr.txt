@@ -238,6 +238,7 @@ gOr=veya e-posta ile
 gNo=Google ile giriş tamamlanmadı. Yeniden deneyin veya e-posta ile girin.
 art=Aile tarihi yazıları
 artP=Ağaca nasıl başlanır, büyüklere ne sorulur ve anılar nasıl saklanır.
+aNav=Yazılar
 artAll=Tüm yazılar
 aT=Aile tarihi ve soy ağacı yazıları — Rodnya
 aD=Aile tarihi üzerine sade yazılar: soy ağacına nasıl başlanır, büyüklere ne sorulur, eski fotoğraflar nasıl tanınır ve saklanır.
