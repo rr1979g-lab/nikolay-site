@@ -7,10 +7,17 @@ name: Daily Gemini scenes
 on:
   schedule:
     - cron: "13 2 * * *"   # 04:13 Israel time (winter)
+  push:
+    branches: [main]
+    paths: ["_build/scenes/texts.json"]   # new/changed texts → make their pictures right away
   workflow_dispatch:
     inputs:
       per_day:
         description: "How many themes to make (19 = all themes, for the first fill)"
+        required: false
+        default: "6"
+      text_per_day:
+        description: "How many text scenes (one per short-video problem phrase) to make"
         required: false
         default: "6"
       themes:
@@ -39,7 +46,9 @@ jobs:
       - name: Generate scenes
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          EVENT: ${{ github.event_name }}
           PER_DAY: ${{ inputs.per_day || '6' }}
+          TEXT_PER_DAY: ${{ inputs.text_per_day || '6' }}
           THEMES: ${{ inputs.themes || '' }}
         run: node _build/scenes/generate.mjs
       - name: Commit

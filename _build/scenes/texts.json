@@ -1,0 +1,745 @@
+{
+ "_note": "One Gemini scene per problem text (slide 1 of short videos). Texts are Nikolay's own (memory /areas/video-texts.md). Publishing runs take scenes/manifest.json → texts[<id>]. Ids: <theme>-<N> = text N of that app (x1..x3 = extra texts), book-*/course-* for books.",
+ "texts": [
+  {
+   "id": "tarot-1",
+   "theme": "tarot",
+   "problem": "Не знаешь, чего ждать от завтрашнего дня?"
+  },
+  {
+   "id": "tarot-2",
+   "theme": "tarot",
+   "problem": "Стоишь перед важным выбором?"
+  },
+  {
+   "id": "tarot-3",
+   "theme": "tarot",
+   "problem": "Хочешь лучше понимать себя и свою судьбу?"
+  },
+  {
+   "id": "tarot-x1",
+   "theme": "tarot",
+   "problem": "Проблемы тянут вниз?"
+  },
+  {
+   "id": "tarot-x2",
+   "theme": "tarot",
+   "problem": "В жизни бьёт по голове?"
+  },
+  {
+   "id": "tarot-x3",
+   "theme": "tarot",
+   "problem": "Не знаешь, что делать?"
+  },
+  {
+   "id": "intuition-1",
+   "theme": "intuition",
+   "problem": "Часто чувствуешь, что что-то не так?"
+  },
+  {
+   "id": "intuition-2",
+   "theme": "intuition",
+   "problem": "Боишься ошибиться с выбором?"
+  },
+  {
+   "id": "intuition-3",
+   "theme": "intuition",
+   "problem": "Хочешь лучше понимать людей?"
+  },
+  {
+   "id": "foxy-pal-1",
+   "theme": "foxy-pal",
+   "problem": "Скучно смотреть на обычный экран телефона?"
+  },
+  {
+   "id": "foxy-pal-2",
+   "theme": "foxy-pal",
+   "problem": "Хочется немного позитива каждый день?"
+  },
+  {
+   "id": "foxy-pal-3",
+   "theme": "foxy-pal",
+   "problem": "Не хватает милоты в жизни?"
+  },
+  {
+   "id": "moment-now-1",
+   "theme": "moment-now",
+   "problem": "Пьёшь чай, а мыслями на работе?"
+  },
+  {
+   "id": "moment-now-2",
+   "theme": "moment-now",
+   "problem": "Весь день куда-то спешишь?"
+  },
+  {
+   "id": "moment-now-3",
+   "theme": "moment-now",
+   "problem": "Не замечаешь, как проходит жизнь?"
+  },
+  {
+   "id": "news-1",
+   "theme": "news",
+   "problem": "Читаешь новости на иностранном языке?"
+  },
+  {
+   "id": "news-2",
+   "theme": "news",
+   "problem": "Хочешь знать, что происходит в других странах?"
+  },
+  {
+   "id": "news-3",
+   "theme": "news",
+   "problem": "Устал переводить статьи вручную?"
+  },
+  {
+   "id": "breathing-1",
+   "theme": "breathing",
+   "problem": "Стресс не даёт расслабиться?"
+  },
+  {
+   "id": "breathing-2",
+   "theme": "breathing",
+   "problem": "Не можешь успокоить мысли перед сном?"
+  },
+  {
+   "id": "breathing-3",
+   "theme": "breathing",
+   "problem": "Чувствуешь напряжение после тяжёлого дня?"
+  },
+  {
+   "id": "parent-lock-1",
+   "theme": "parent-lock",
+   "problem": "Ребёнок часами сидит в телефоне?"
+  },
+  {
+   "id": "parent-lock-2",
+   "theme": "parent-lock",
+   "problem": "Не можешь оторвать ребёнка от игр?"
+  },
+  {
+   "id": "parent-lock-3",
+   "theme": "parent-lock",
+   "problem": "Телефон мешает ребёнку учиться и отдыхать?"
+  },
+  {
+   "id": "myloveday-1",
+   "theme": "myloveday",
+   "problem": "Устала быть одной, а вокруг одни козлы?"
+  },
+  {
+   "id": "myloveday-2",
+   "theme": "myloveday",
+   "problem": "Не знаешь иностранного языка, но хочешь познакомиться с иностранцем?"
+  },
+  {
+   "id": "myloveday-3",
+   "theme": "myloveday",
+   "problem": "Живёшь в одной стране, а любовь может быть в другой?"
+  },
+  {
+   "id": "figure-out-why-1",
+   "theme": "figure-out-why",
+   "problem": "Подписываешь договор, не читая мелкий шрифт?"
+  },
+  {
+   "id": "figure-out-why-2",
+   "theme": "figure-out-why",
+   "problem": "Не понимаешь юридические формулировки?"
+  },
+  {
+   "id": "figure-out-why-3",
+   "theme": "figure-out-why",
+   "problem": "Предлагают подписать непонятное соглашение?"
+  },
+  {
+   "id": "head-heart-1",
+   "theme": "head-heart",
+   "problem": "Сердце говорит одно, разум другое?"
+  },
+  {
+   "id": "head-heart-2",
+   "theme": "head-heart",
+   "problem": "Не можешь выбрать между двумя вариантами?"
+  },
+  {
+   "id": "head-heart-3",
+   "theme": "head-heart",
+   "problem": "Уже неделю думаешь, как поступить?"
+  },
+  {
+   "id": "phone-detox-1",
+   "theme": "phone-detox",
+   "problem": "Каждые пять минут проверяешь телефон?"
+  },
+  {
+   "id": "phone-detox-2",
+   "theme": "phone-detox",
+   "problem": "Не можешь сосредоточиться из-за уведомлений?"
+  },
+  {
+   "id": "phone-detox-3",
+   "theme": "phone-detox",
+   "problem": "Телефон забирает всё свободное время?"
+  },
+  {
+   "id": "phone-detox-x1",
+   "theme": "phone-detox",
+   "problem": "Все дома, но каждый в телефоне?"
+  },
+  {
+   "id": "phone-detox-x2",
+   "theme": "phone-detox",
+   "problem": "Ешь и листаешь ленту?"
+  },
+  {
+   "id": "phone-detox-x3",
+   "theme": "phone-detox",
+   "problem": "Не высыпаешься из-за телефона?"
+  },
+  {
+   "id": "frame-ai-1",
+   "theme": "frame-ai",
+   "problem": "Устал собирать Reels и Shorts в нескольких приложениях?"
+  },
+  {
+   "id": "frame-ai-2",
+   "theme": "frame-ai",
+   "problem": "Хочешь делать красивые видео, но не умеешь монтировать?"
+  },
+  {
+   "id": "frame-ai-3",
+   "theme": "frame-ai",
+   "problem": "Слишком много времени уходит на создание контента?"
+  },
+  {
+   "id": "ferment-lab-1",
+   "theme": "ferment-lab",
+   "problem": "Хочешь приготовить домашнюю квашеную капусту, но не знаешь как?"
+  },
+  {
+   "id": "ferment-lab-2",
+   "theme": "ferment-lab",
+   "problem": "Любишь домашние заготовки?"
+  },
+  {
+   "id": "ferment-lab-3",
+   "theme": "ferment-lab",
+   "problem": "Забыл, когда поставил закваску?"
+  },
+  {
+   "id": "habits-1",
+   "theme": "habits",
+   "problem": "Начинаешь и бросаешь? Это не слабость."
+  },
+  {
+   "id": "habits-2",
+   "theme": "habits",
+   "problem": "Каждый понедельник обещаешь начать новую жизнь?"
+  },
+  {
+   "id": "habits-3",
+   "theme": "habits",
+   "problem": "Не видишь результатов своих усилий?"
+  },
+  {
+   "id": "life-compass-1",
+   "theme": "life-compass",
+   "problem": "Не понимаешь, куда движется твоя жизнь?"
+  },
+  {
+   "id": "life-compass-2",
+   "theme": "life-compass",
+   "problem": "Чувствуешь, что застрял на одном месте?"
+  },
+  {
+   "id": "life-compass-3",
+   "theme": "life-compass",
+   "problem": "Много мечтаешь, но не знаешь, с чего начать?"
+  },
+  {
+   "id": "free-again-1",
+   "theme": "free-again",
+   "problem": "Тянет покурить?"
+  },
+  {
+   "id": "free-again-2",
+   "theme": "free-again",
+   "problem": "Устал обещать себе бросить с понедельника?"
+  },
+  {
+   "id": "free-again-3",
+   "theme": "free-again",
+   "problem": "Хочешь перестать зависеть от привычки?"
+  },
+  {
+   "id": "vovremya-1",
+   "theme": "vovremya",
+   "problem": "Постоянно забываешь о важных делах?"
+  },
+  {
+   "id": "vovremya-2",
+   "theme": "vovremya",
+   "problem": "День проходит, а половина задач забыта?"
+  },
+  {
+   "id": "vovremya-3",
+   "theme": "vovremya",
+   "problem": "Забываешь про ежедневные дела?"
+  },
+  {
+   "id": "affirmation-1",
+   "theme": "affirmation",
+   "problem": "Постоянно критикуешь себя?"
+  },
+  {
+   "id": "affirmation-2",
+   "theme": "affirmation",
+   "problem": "Не хватает веры в собственные силы?"
+  },
+  {
+   "id": "affirmation-3",
+   "theme": "affirmation",
+   "problem": "Устал от негативных мыслей?"
+  },
+  {
+   "id": "my-fridge-1",
+   "theme": "my-fridge",
+   "problem": "Холодильник полный, а есть нечего?"
+  },
+  {
+   "id": "my-fridge-2",
+   "theme": "my-fridge",
+   "problem": "Продукты портятся, потому что забываешь о них?"
+  },
+  {
+   "id": "my-fridge-3",
+   "theme": "my-fridge",
+   "problem": "Не знаешь, что приготовить на ужин?"
+  },
+  {
+   "id": "tarot-4",
+   "theme": "tarot",
+   "problem": "Кажется, что жизнь идёт не по плану?"
+  },
+  {
+   "id": "tarot-5",
+   "theme": "tarot",
+   "problem": "Боитесь сделать неправильный шаг?"
+  },
+  {
+   "id": "tarot-6",
+   "theme": "tarot",
+   "problem": "Постоянно задаёшься вопросом «Почему это происходит именно со мной?»"
+  },
+  {
+   "id": "tarot-7",
+   "theme": "tarot",
+   "problem": "Хочешь заглянуть в своё будущее?"
+  },
+  {
+   "id": "intuition-4",
+   "theme": "intuition",
+   "problem": "Слишком часто жалеешь о принятых решениях?"
+  },
+  {
+   "id": "intuition-5",
+   "theme": "intuition",
+   "problem": "Вроде всё хорошо, но внутри что-то тревожит?"
+  },
+  {
+   "id": "intuition-6",
+   "theme": "intuition",
+   "problem": "Часто понимаешь правду только после ошибки?"
+  },
+  {
+   "id": "intuition-7",
+   "theme": "intuition",
+   "problem": "Не знаешь, кому можно доверять?"
+  },
+  {
+   "id": "foxy-pal-4",
+   "theme": "foxy-pal",
+   "problem": "Некому рассказать, как прошёл твой день?"
+  },
+  {
+   "id": "foxy-pal-5",
+   "theme": "foxy-pal",
+   "problem": "Надоело смотреть на бездушный экран телефона?"
+  },
+  {
+   "id": "foxy-pal-6",
+   "theme": "foxy-pal",
+   "problem": "Хочешь питомца, но не готов убирать шерсть и гулять в любую погоду?"
+  },
+  {
+   "id": "foxy-pal-7",
+   "theme": "foxy-pal",
+   "problem": "Постоянно забываешь о важных мелочах?"
+  },
+  {
+   "id": "moment-now-4",
+   "theme": "moment-now",
+   "problem": "Просыпаешься и сразу хватаешься за телефон?"
+  },
+  {
+   "id": "moment-now-5",
+   "theme": "moment-now",
+   "problem": "Живёшь на автомате и не замечаешь, что происходит вокруг?"
+  },
+  {
+   "id": "moment-now-6",
+   "theme": "moment-now",
+   "problem": "Постоянно прокручиваешь в голове вчерашние ошибки?"
+  },
+  {
+   "id": "moment-now-7",
+   "theme": "moment-now",
+   "problem": "Даже отдых превращается в очередную гонку?"
+  },
+  {
+   "id": "news-4",
+   "theme": "news",
+   "problem": "Узнаёшь о событиях в мире только из новостей своей страны?"
+  },
+  {
+   "id": "news-5",
+   "theme": "news",
+   "problem": "Интересная статья на иностранном языке, но ничего не понятно?"
+  },
+  {
+   "id": "news-6",
+   "theme": "news",
+   "problem": "Устал искать новости на десятках сайтов?"
+  },
+  {
+   "id": "news-7",
+   "theme": "news",
+   "problem": "Хочешь знать, о чём говорят в других странах?"
+  },
+  {
+   "id": "breathing-4",
+   "theme": "breathing",
+   "problem": "Голова переполнена мыслями, а тело напряжено?"
+  },
+  {
+   "id": "breathing-5",
+   "theme": "breathing",
+   "problem": "Не можешь переключиться после рабочего дня?"
+  },
+  {
+   "id": "breathing-6",
+   "theme": "breathing",
+   "problem": "Перед важным разговором сильно волнуешься?"
+  },
+  {
+   "id": "breathing-7",
+   "theme": "breathing",
+   "problem": "Постоянно забываешь уделять время себе?"
+  },
+  {
+   "id": "parent-lock-4",
+   "theme": "parent-lock",
+   "problem": "Ребёнок просит ещё пять минут, а проходит три часа?"
+  },
+  {
+   "id": "parent-lock-5",
+   "theme": "parent-lock",
+   "problem": "Домашнее задание проигрывает мобильным играм?"
+  },
+  {
+   "id": "parent-lock-6",
+   "theme": "parent-lock",
+   "problem": "Каждый вечер заканчивается ссорой из-за телефона?"
+  },
+  {
+   "id": "parent-lock-7",
+   "theme": "parent-lock",
+   "problem": "Ребёнок не выпускает планшет даже за обеденным столом?"
+  },
+  {
+   "id": "myloveday-4",
+   "theme": "myloveday",
+   "problem": "Устал знакомиться, а отношения заканчиваются после первого свидания?"
+  },
+  {
+   "id": "myloveday-5",
+   "theme": "myloveday",
+   "problem": "Влюбилась в человека из другой страны, но не понимаешь его язык?"
+  },
+  {
+   "id": "myloveday-6",
+   "theme": "myloveday",
+   "problem": "Все знакомства начинаются одинаково и быстро заканчиваются?"
+  },
+  {
+   "id": "myloveday-7",
+   "theme": "myloveday",
+   "problem": "Хочешь серьёзных отношений, но не можешь найти своего человека рядом?"
+  },
+  {
+   "id": "figure-out-why-4",
+   "theme": "figure-out-why",
+   "problem": "Работодатель предлагает подписать документ, который ты не понимаешь?"
+  },
+  {
+   "id": "figure-out-why-5",
+   "theme": "figure-out-why",
+   "problem": "В договоре написано мелким шрифтом то, что может дорого обойтись?"
+  },
+  {
+   "id": "figure-out-why-6",
+   "theme": "figure-out-why",
+   "problem": "Арендодатель прислал длинный договор на десятках страниц?"
+  },
+  {
+   "id": "figure-out-why-7",
+   "theme": "figure-out-why",
+   "problem": "Боишься пропустить неприятный пункт в соглашении?"
+  },
+  {
+   "id": "head-heart-4",
+   "theme": "head-heart",
+   "problem": "Боишься выбрать не того человека?"
+  },
+  {
+   "id": "head-heart-5",
+   "theme": "head-heart",
+   "problem": "Не можешь решить: остаться или уйти?"
+  },
+  {
+   "id": "head-heart-6",
+   "theme": "head-heart",
+   "problem": "Все советуют разное, а решение принимать тебе?"
+  },
+  {
+   "id": "head-heart-7",
+   "theme": "head-heart",
+   "problem": "Устал откладывать важное решение из-за сомнений?"
+  },
+  {
+   "id": "phone-detox-4",
+   "theme": "phone-detox",
+   "problem": "Проверяешь телефон даже посреди разговора с близкими?"
+  },
+  {
+   "id": "phone-detox-5",
+   "theme": "phone-detox",
+   "problem": "Ложишься спать с телефоном, а утром просыпаешься с ним?"
+  },
+  {
+   "id": "phone-detox-6",
+   "theme": "phone-detox",
+   "problem": "Не можешь посмотреть фильм, не проверив соцсети десять раз?"
+  },
+  {
+   "id": "phone-detox-7",
+   "theme": "phone-detox",
+   "problem": "Обещаешь себе меньше сидеть в телефоне, но снова проводишь там весь вечер?"
+  },
+  {
+   "id": "frame-ai-4",
+   "theme": "frame-ai",
+   "problem": "Хорошая идея для видео, но монтаж отнимает весь день?"
+  },
+  {
+   "id": "frame-ai-5",
+   "theme": "frame-ai",
+   "problem": "Хочешь вести блог, но боишься сложных программ?"
+  },
+  {
+   "id": "frame-ai-6",
+   "theme": "frame-ai",
+   "problem": "Пока монтируешь одно видео, конкуренты публикуют уже пятое?"
+  },
+  {
+   "id": "frame-ai-7",
+   "theme": "frame-ai",
+   "problem": "У тебя есть фотографии и идеи, но нет готового ролика?"
+  },
+  {
+   "id": "ferment-lab-4",
+   "theme": "ferment-lab",
+   "problem": "Покупаешь дорогие ферментированные продукты, хотя можешь готовить дома?"
+  },
+  {
+   "id": "ferment-lab-5",
+   "theme": "ferment-lab",
+   "problem": "Хочешь попробовать кимчи, комбучу или квашеные овощи, но не знаешь с чего начать?"
+  },
+  {
+   "id": "ferment-lab-6",
+   "theme": "ferment-lab",
+   "problem": "Каждый раз забываешь, сколько дней ферментируется продукт?"
+  },
+  {
+   "id": "ferment-lab-7",
+   "theme": "ferment-lab",
+   "problem": "Надоели одинаковые блюда каждый день?"
+  },
+  {
+   "id": "habits-4",
+   "theme": "habits",
+   "problem": "Уже десятый раз начинаешь заниматься спортом с понедельника?"
+  },
+  {
+   "id": "habits-5",
+   "theme": "habits",
+   "problem": "Хочешь изменить жизнь, но не хватает дисциплины?"
+  },
+  {
+   "id": "habits-6",
+   "theme": "habits",
+   "problem": "Проходят месяцы, а ты всё ещё откладываешь свои цели?"
+  },
+  {
+   "id": "habits-7",
+   "theme": "habits",
+   "problem": "Обещаешь себе читать, учиться и заниматься собой, но постоянно забываешь?"
+  },
+  {
+   "id": "life-compass-4",
+   "theme": "life-compass",
+   "problem": "Тебе 30, 40 или 50, а ты всё ещё не понимаешь, чего хочешь от жизни?"
+  },
+  {
+   "id": "life-compass-5",
+   "theme": "life-compass",
+   "problem": "Работаешь, зарабатываешь, решаешь проблемы, но не чувствуешь смысла?"
+  },
+  {
+   "id": "life-compass-6",
+   "theme": "life-compass",
+   "problem": "Смотришь на чужие успехи и думаешь, что отстаёшь?"
+  },
+  {
+   "id": "life-compass-7",
+   "theme": "life-compass",
+   "problem": "Хочешь начать новую главу жизни, но не знаешь с какой страницы?"
+  },
+  {
+   "id": "free-again-4",
+   "theme": "free-again",
+   "problem": "Обещаешь себе бросить курить, но снова покупаешь сигареты?"
+  },
+  {
+   "id": "free-again-5",
+   "theme": "free-again",
+   "problem": "Вейп всегда под рукой, даже когда ты не хочешь курить?"
+  },
+  {
+   "id": "free-again-6",
+   "theme": "free-again",
+   "problem": "Устал зависеть от перекуров на работе?"
+  },
+  {
+   "id": "free-again-7",
+   "theme": "free-again",
+   "problem": "Каждый раз говоришь «Это последняя сигарета»?"
+  },
+  {
+   "id": "vovremya-4",
+   "theme": "vovremya",
+   "problem": "Забыл о дне рождения близкого человека?"
+  },
+  {
+   "id": "vovremya-5",
+   "theme": "vovremya",
+   "problem": "Постоянно вспоминаешь о важных делах уже поздно вечером?"
+  },
+  {
+   "id": "vovremya-6",
+   "theme": "vovremya",
+   "problem": "Голова забита десятками мелких задач?"
+  },
+  {
+   "id": "vovremya-7",
+   "theme": "vovremya",
+   "problem": "Устал держать всё в голове и бояться что-нибудь забыть?"
+  },
+  {
+   "id": "affirmation-4",
+   "theme": "affirmation",
+   "problem": "Утром смотришь в зеркало и первым делом замечаешь недостатки?"
+  },
+  {
+   "id": "affirmation-5",
+   "theme": "affirmation",
+   "problem": "Одна неудача заставляет думать, что у тебя ничего не получится?"
+  },
+  {
+   "id": "affirmation-6",
+   "theme": "affirmation",
+   "problem": "Слишком часто сравниваешь себя с другими?"
+  },
+  {
+   "id": "affirmation-7",
+   "theme": "affirmation",
+   "problem": "Каждый день слышишь критику, но редко поддержку?"
+  },
+  {
+   "id": "my-fridge-4",
+   "theme": "my-fridge",
+   "problem": "Выбрасываешь продукты, потому что забыл, что они лежат в холодильнике?"
+  },
+  {
+   "id": "my-fridge-5",
+   "theme": "my-fridge",
+   "problem": "Заказываешь доставку еды, хотя дома есть продукты?"
+  },
+  {
+   "id": "my-fridge-6",
+   "theme": "my-fridge",
+   "problem": "Не хочешь каждый вечер ломать голову над ужином?"
+  },
+  {
+   "id": "my-fridge-7",
+   "theme": "my-fridge",
+   "problem": "Снова купил продукты, которые уже есть дома?"
+  },
+  {
+   "id": "book-vse-horosho",
+   "theme": "books",
+   "problem": "Тревога не покидает? Всё время ждёшь плохого?"
+  },
+  {
+   "id": "book-kod-intuicii",
+   "theme": "books",
+   "problem": "Интуиция помогает стать богаче, но как?"
+  },
+  {
+   "id": "book-sudba",
+   "theme": "books",
+   "problem": "Мечты не сбываются?"
+  },
+  {
+   "id": "book-otkroysya",
+   "theme": "books",
+   "problem": "Боишься начать жить?"
+  },
+  {
+   "id": "book-minus-25",
+   "theme": "books",
+   "problem": "Толстеешь?"
+  },
+  {
+   "id": "course-intuition-1",
+   "theme": "books",
+   "problem": "Интуиция не помогает?"
+  },
+  {
+   "id": "course-intuition-2",
+   "theme": "books",
+   "problem": "Ошибаешься при выборе?"
+  },
+  {
+   "id": "book-mysli-po-krugu",
+   "theme": "books",
+   "problem": "Не можешь перестать думать об одном и том же?"
+  },
+  {
+   "id": "book-pravilny-vybor",
+   "theme": "books",
+   "problem": "Боишься ошибиться?"
+  }
+ ]
+}
