@@ -1,8 +1,9 @@
 {
-  "updated": "2027-01-02T06:26:30.226Z",
+  "updated": "2027-01-02T09:03:41.986Z",
   "base": "https://nikolayshcherbakov.com/scenes/",
   "themes": {
     "phone-detox": [
+      "phone-detox/2027-01-02.jpg",
       "phone-detox/2026-12-27.jpg",
       "phone-detox/2026-12-24.jpg",
       "phone-detox/2026-12-21.jpg",
@@ -112,6 +113,7 @@
       "ferment-lab/2026-12-17.jpg"
     ],
     "frame-ai": [
+      "frame-ai/2027-01-02.jpg",
       "frame-ai/2026-12-29.jpg",
       "frame-ai/2026-12-26.jpg",
       "frame-ai/2026-12-23.jpg",
@@ -119,24 +121,28 @@
       "frame-ai/2026-12-17.jpg"
     ],
     "books": [
+      "books/2027-01-02.jpg",
       "books/2026-12-26.jpg",
       "books/2026-12-23.jpg",
       "books/2026-12-20.jpg",
       "books/2026-12-17.jpg"
     ],
     "myloveday-problem": [
+      "myloveday-problem/2027-01-02.jpg",
       "myloveday-problem/2026-12-27.jpg",
       "myloveday-problem/2026-12-23.jpg",
       "myloveday-problem/2026-12-20.jpg",
       "myloveday-problem/2026-12-17.jpg"
     ],
     "myloveday-distance": [
+      "myloveday-distance/2027-01-02.jpg",
       "myloveday-distance/2026-12-27.jpg",
       "myloveday-distance/2026-12-24.jpg",
       "myloveday-distance/2026-12-20.jpg",
       "myloveday-distance/2026-12-17.jpg"
     ],
     "news": [
+      "news/2027-01-02.jpg",
       "news/2026-12-27.jpg",
       "news/2026-12-24.jpg",
       "news/2026-12-21.jpg",
@@ -416,25 +422,49 @@
       "path": "text/foxy-pal-4.jpg",
       "problem": "Некому рассказать, как прошёл твой день?"
     },
+    "foxy-pal-5": {
+      "path": "text/foxy-pal-5.jpg",
+      "problem": "Надоело смотреть на бездушный экран телефона?"
+    },
     "moment-now-4": {
       "path": "text/moment-now-4.jpg",
       "problem": "Просыпаешься и сразу хватаешься за телефон?"
+    },
+    "moment-now-5": {
+      "path": "text/moment-now-5.jpg",
+      "problem": "Живёшь на автомате и не замечаешь, что происходит вокруг?"
     },
     "news-4": {
       "path": "text/news-4.jpg",
       "problem": "Узнаёшь о событиях в мире только из новостей своей страны?"
     },
+    "news-5": {
+      "path": "text/news-5.jpg",
+      "problem": "Интересная статья на иностранном языке, но ничего не понятно?"
+    },
     "breathing-4": {
       "path": "text/breathing-4.jpg",
       "problem": "Голова переполнена мыслями, а тело напряжено?"
+    },
+    "breathing-5": {
+      "path": "text/breathing-5.jpg",
+      "problem": "Не можешь переключиться после рабочего дня?"
     },
     "parent-lock-4": {
       "path": "text/parent-lock-4.jpg",
       "problem": "Ребёнок просит ещё пять минут, а проходит три часа?"
     },
+    "parent-lock-5": {
+      "path": "text/parent-lock-5.jpg",
+      "problem": "Домашнее задание проигрывает мобильным играм?"
+    },
     "myloveday-4": {
       "path": "text/myloveday-4.jpg",
       "problem": "Устал знакомиться, а отношения заканчиваются после первого свидания?"
+    },
+    "myloveday-5": {
+      "path": "text/myloveday-5.jpg",
+      "problem": "Влюбилась в человека из другой страны, но не понимаешь его язык?"
     },
     "figure-out-why-4": {
       "path": "text/figure-out-why-4.jpg",
