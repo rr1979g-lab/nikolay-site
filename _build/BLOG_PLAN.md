@@ -40,3 +40,4 @@ Nikolay may add, remove or reorder lines at any time.
 - [x] (2026-12-30) how-to-rest-during-the-holidays | kak-otdohnut-na-prazdnikah | Как по-настоящему отдохнуть на новогодних праздниках | links: phone-detox, moment-now, breath-prana-moment
 - [x] (2026-12-31) how-to-make-a-new-year-wish | kak-zagadat-zhelanie-na-novyj-god | Как загадать желание на Новый год, чтобы оно сбылось | links: open-up-to-your-dreams, destiny-to-order, affirmation, life-compass
 - [x] (2027-01-01) morning-routine | utrennij-ritual | Утренний ритуал: как создать и не бросить через неделю | links: perennial, breath-prana-moment, affirmation
+- [x] (2027-01-02) how-to-build-self-confidence | kak-stat-uverennee-v-sebe | Как стать увереннее в себе: 7 практичных шагов | links: affirmation, destiny-to-order, perennial
