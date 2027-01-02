@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-02T06:20:39.062Z",
+  "updated": "2027-01-02T06:26:30.226Z",
   "base": "https://nikolayshcherbakov.com/scenes/",
   "themes": {
     "phone-detox": [
@@ -400,9 +400,17 @@
       "path": "text/tarot-4.jpg",
       "problem": "Кажется, что жизнь идёт не по плану?"
     },
+    "tarot-5": {
+      "path": "text/tarot-5.jpg",
+      "problem": "Боитесь сделать неправильный шаг?"
+    },
     "intuition-4": {
       "path": "text/intuition-4.jpg",
       "problem": "Слишком часто жалеешь о принятых решениях?"
+    },
+    "intuition-5": {
+      "path": "text/intuition-5.jpg",
+      "problem": "Вроде всё хорошо, но внутри что-то тревожит?"
     },
     "foxy-pal-4": {
       "path": "text/foxy-pal-4.jpg",
@@ -436,6 +444,42 @@
       "path": "text/head-heart-4.jpg",
       "problem": "Боишься выбрать не того человека?"
     },
+    "phone-detox-4": {
+      "path": "text/phone-detox-4.jpg",
+      "problem": "Проверяешь телефон даже посреди разговора с близкими?"
+    },
+    "frame-ai-4": {
+      "path": "text/frame-ai-4.jpg",
+      "problem": "Хорошая идея для видео, но монтаж отнимает весь день?"
+    },
+    "ferment-lab-4": {
+      "path": "text/ferment-lab-4.jpg",
+      "problem": "Покупаешь дорогие ферментированные продукты, хотя можешь готовить дома?"
+    },
+    "habits-4": {
+      "path": "text/habits-4.jpg",
+      "problem": "Уже десятый раз начинаешь заниматься спортом с понедельника?"
+    },
+    "life-compass-4": {
+      "path": "text/life-compass-4.jpg",
+      "problem": "Тебе 30, 40 или 50, а ты всё ещё не понимаешь, чего хочешь от жизни?"
+    },
+    "free-again-4": {
+      "path": "text/free-again-4.jpg",
+      "problem": "Обещаешь себе бросить курить, но снова покупаешь сигареты?"
+    },
+    "vovremya-4": {
+      "path": "text/vovremya-4.jpg",
+      "problem": "Забыл о дне рождения близкого человека?"
+    },
+    "affirmation-4": {
+      "path": "text/affirmation-4.jpg",
+      "problem": "Утром смотришь в зеркало и первым делом замечаешь недостатки?"
+    },
+    "my-fridge-4": {
+      "path": "text/my-fridge-4.jpg",
+      "problem": "Выбрасываешь продукты, потому что забыл, что они лежат в холодильнике?"
+    },
     "course-intuition-1": {
       "path": "text/course-intuition-1.jpg",
       "problem": "Интуиция не помогает?"
@@ -455,6 +499,10 @@
     "rodnya-3": {
       "path": "text/rodnya-3.jpg",
       "problem": "Руки держат старую чёрно-белую фотографию семьи, лица размыты, рядом коробка со снимками и лупа."
+    },
+    "rodnya-4": {
+      "path": "text/rodnya-4.jpg",
+      "problem": "Тихая комната без людей: старая солдатская шинель 1940-х годов без знаков висит на спинке деревянного стула, рядом на столе у окна лежат пожелтевшие письма, сложенные треугольником, и лупа."
     }
   }
 }
