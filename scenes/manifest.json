@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-02T09:03:41.986Z",
+  "updated": "2027-01-02T11:14:45.136Z",
   "base": "https://nikolayshcherbakov.com/scenes/",
   "themes": {
     "phone-detox": [
@@ -533,6 +533,126 @@
     "rodnya-4": {
       "path": "text/rodnya-4.jpg",
       "problem": "Тихая комната без людей: старая солдатская шинель 1940-х годов без знаков висит на спинке деревянного стула, рядом на столе у окна лежат пожелтевшие письма, сложенные треугольником, и лупа."
+    },
+    "family-tree-1": {
+      "path": "text/family-tree-1.jpg",
+      "problem": "Кем были ваши прадеды?"
+    },
+    "family-tree-2": {
+      "path": "text/family-tree-2.jpg",
+      "problem": "Дети знают имена прабабушек?"
+    },
+    "family-tree-3": {
+      "path": "text/family-tree-3.jpg",
+      "problem": "Бабушка помнит то, чего не знает никто?"
+    },
+    "family-tree-4": {
+      "path": "text/family-tree-4.jpg",
+      "problem": "Откуда ваша фамилия?"
+    },
+    "family-tree-5": {
+      "path": "text/family-tree-5.jpg",
+      "problem": "Не знаете, кто на старых фото?"
+    },
+    "family-tree-6": {
+      "path": "text/family-tree-6.jpg",
+      "problem": "Родня живёт в разных странах?"
+    },
+    "family-tree-7": {
+      "path": "text/family-tree-7.jpg",
+      "problem": "Сколько поколений семьи вы помните?"
+    },
+    "family-tree-8": {
+      "path": "text/family-tree-8.jpg",
+      "problem": "«А каким был мой прадедушка?»"
+    },
+    "family-tree-9": {
+      "path": "text/family-tree-9.jpg",
+      "problem": "Каждый рассказывает по-своему?"
+    },
+    "family-tree-10": {
+      "path": "text/family-tree-10.jpg",
+      "problem": "Не знаете свою дальнюю родню?"
+    },
+    "family-tree-11": {
+      "path": "text/family-tree-11.jpg",
+      "problem": "Ваши дети не знакомы с роднёй за границей?"
+    },
+    "family-tree-12": {
+      "path": "text/family-tree-12.jpg",
+      "problem": "Старые фото лежат в коробке?"
+    },
+    "family-tree-13": {
+      "path": "text/family-tree-13.jpg",
+      "problem": "Внуки спросят о вашем детстве?"
+    },
+    "family-tree-14": {
+      "path": "text/family-tree-14.jpg",
+      "problem": "Помните девичью фамилию бабушки?"
+    },
+    "family-tree-15": {
+      "path": "text/family-tree-15.jpg",
+      "problem": "Знаете, кто был до вас?"
+    },
+    "family-tree-16": {
+      "path": "text/family-tree-16.jpg",
+      "problem": "Этого человека на фото уже никто не помнит?"
+    },
+    "family-tree-17": {
+      "path": "text/family-tree-17.jpg",
+      "problem": "Не знаете, что подарить родителям?"
+    },
+    "family-tree-18": {
+      "path": "text/family-tree-18.jpg",
+      "problem": "Запутались, кто кому кем приходится?"
+    },
+    "family-tree-19": {
+      "path": "text/family-tree-19.jpg",
+      "problem": "За пять поколений у вас 62 предка. Скольких вы знаете?"
+    },
+    "family-tree-20": {
+      "path": "text/family-tree-20.jpg",
+      "problem": "Истории за столом забываются к утру?"
+    },
+    "family-tree-21": {
+      "path": "text/family-tree-21.jpg",
+      "problem": "Девичьи фамилии в семье забыты?"
+    },
+    "family-tree-22": {
+      "path": "text/family-tree-22.jpg",
+      "problem": "Для ребёнка семья это мама и папа?"
+    },
+    "family-tree-23": {
+      "path": "text/family-tree-23.jpg",
+      "problem": "Знаете родню только по фото?"
+    },
+    "family-tree-24": {
+      "path": "text/family-tree-24.jpg",
+      "problem": "Что узнают о вас правнуки?"
+    },
+    "family-tree-25": {
+      "path": "text/family-tree-25.jpg",
+      "problem": "Как ваша семья пережила войну и переезды?"
+    },
+    "family-tree-26": {
+      "path": "text/family-tree-26.jpg",
+      "problem": "Где жили ваши предки?"
+    },
+    "family-tree-27": {
+      "path": "text/family-tree-27.jpg",
+      "problem": "Фамилии разные, а семья одна?"
+    },
+    "family-tree-28": {
+      "path": "text/family-tree-28.jpg",
+      "problem": "Кто самый старший предок, которого помнят?"
+    },
+    "family-tree-29": {
+      "path": "text/family-tree-29.jpg",
+      "problem": "Думаете, дерево нужно только старикам?"
+    },
+    "family-tree-30": {
+      "path": "text/family-tree-30.jpg",
+      "problem": "За вами стоят поколения. Знаете их имена?"
     }
   }
 }
