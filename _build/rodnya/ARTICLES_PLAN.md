@@ -3,7 +3,7 @@ Take the first line with `[ ]`. slug | working title (the reader's problem) | sc
 - [x] (2027-01-01) start-a-family-tree
 - [x] (2027-01-01) questions-to-ask-grandparents
 - [x] (2027-01-01) who-is-in-old-photos
-- [ ] find-great-grandfather-war-record | Прадед воевал, а где и как, никто не знает | старая шинель на стуле и треугольные письма на столе
+- [x] (2027-01-02) find-great-grandfather-war-record | Прадед воевал, а где и как, никто не знает | старая шинель на стуле и треугольные письма на столе
 - [ ] who-is-who-in-the-family | Кто кому кем приходится: сват, деверь, троюродный брат | длинный праздничный стол сверху, много рук и тарелок
 - [ ] scan-old-photos-at-home | Старые фото желтеют: как переснять их дома | телефон над старым снимком у окна
 - [ ] what-does-my-surname-mean | Откуда наша фамилия | старая домовая книга и перо
