@@ -43,7 +43,7 @@ def one(f):
     c=bg(A,1+.07*f/CUT,.75).convert('RGBA');c.alpha_composite(L['g1']);put(c,L['q'],f/10,.95,1);return c
 def two(f):
     t=f-CUT;c=bg(B,1.09-.06*t/(N-CUT),.55).convert('RGBA');c.alpha_composite(L['g2']);put(c,L['e'],t/9,.8);put(c,L['a'],(t-5)/9);put(c,L['c'],(t-17)/9,.8);return c
-p=subprocess.Popen(['ffmpeg','-y','-loglevel','error','-f','rawvideo','-pix_fmt','rgb24','-s',f'{W}x{H}','-r','30','-i','-','-f','lavfi','-i','anullsrc=r=44100:cl=stereo','-shortest','-c:v','libx264','-crf','20','-preset','medium','-pix_fmt','yuv420p','-maxrate','4M','-bufsize','6M','-c:a','aac','-b:a','64k','-movflags','+faststart',TMP+'o.mp4'],stdin=subprocess.PIPE);chk=[]
+p=subprocess.Popen(['ffmpeg','-y','-loglevel','error','-f','rawvideo','-pix_fmt','rgb24','-s',f'{W}x{H}','-r','30','-i','-','-f','lavfi','-i','anullsrc=r=44100:cl=stereo','-shortest','-c:v','libx264','-crf',os.environ.get('CRF','20'),'-preset','slow','-pix_fmt','yuv420p','-maxrate','4M','-bufsize','6M','-c:a','aac','-b:a','64k','-movflags','+faststart',TMP+'o.mp4'],stdin=subprocess.PIPE);chk=[]
 for f in range(N):
     c=one(f) if f<CUT else Image.blend(one(f),two(f),(f-CUT+1)/(X+1)) if f<CUT+X else two(f);c=c.convert('RGB');p.stdin.write(c.tobytes())
     if f in(0,50,180):chk.append(c.resize((360,640)))
