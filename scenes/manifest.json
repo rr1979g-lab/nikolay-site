@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01T14:17:37.648Z",
+  "updated": "2027-01-02T06:20:39.062Z",
   "base": "https://nikolayshcherbakov.com/scenes/",
   "themes": {
     "phone-detox": [
@@ -164,6 +164,10 @@
       "path": "text/tarot-x2.jpg",
       "problem": "В жизни бьёт по голове?"
     },
+    "tarot-x3": {
+      "path": "text/tarot-x3.jpg",
+      "problem": "Не знаешь, что делать?"
+    },
     "intuition-1": {
       "path": "text/intuition-1.jpg",
       "problem": "Часто чувствуешь, что что-то не так?"
@@ -292,6 +296,10 @@
       "path": "text/phone-detox-x2.jpg",
       "problem": "Ешь и листаешь ленту?"
     },
+    "phone-detox-x3": {
+      "path": "text/phone-detox-x3.jpg",
+      "problem": "Не высыпаешься из-за телефона?"
+    },
     "frame-ai-1": {
       "path": "text/frame-ai-1.jpg",
       "problem": "Устал собирать Reels и Shorts в нескольких приложениях?"
@@ -387,6 +395,46 @@
     "my-fridge-3": {
       "path": "text/my-fridge-3.jpg",
       "problem": "Не знаешь, что приготовить на ужин?"
+    },
+    "tarot-4": {
+      "path": "text/tarot-4.jpg",
+      "problem": "Кажется, что жизнь идёт не по плану?"
+    },
+    "intuition-4": {
+      "path": "text/intuition-4.jpg",
+      "problem": "Слишком часто жалеешь о принятых решениях?"
+    },
+    "foxy-pal-4": {
+      "path": "text/foxy-pal-4.jpg",
+      "problem": "Некому рассказать, как прошёл твой день?"
+    },
+    "moment-now-4": {
+      "path": "text/moment-now-4.jpg",
+      "problem": "Просыпаешься и сразу хватаешься за телефон?"
+    },
+    "news-4": {
+      "path": "text/news-4.jpg",
+      "problem": "Узнаёшь о событиях в мире только из новостей своей страны?"
+    },
+    "breathing-4": {
+      "path": "text/breathing-4.jpg",
+      "problem": "Голова переполнена мыслями, а тело напряжено?"
+    },
+    "parent-lock-4": {
+      "path": "text/parent-lock-4.jpg",
+      "problem": "Ребёнок просит ещё пять минут, а проходит три часа?"
+    },
+    "myloveday-4": {
+      "path": "text/myloveday-4.jpg",
+      "problem": "Устал знакомиться, а отношения заканчиваются после первого свидания?"
+    },
+    "figure-out-why-4": {
+      "path": "text/figure-out-why-4.jpg",
+      "problem": "Работодатель предлагает подписать документ, который ты не понимаешь?"
+    },
+    "head-heart-4": {
+      "path": "text/head-heart-4.jpg",
+      "problem": "Боишься выбрать не того человека?"
     },
     "course-intuition-1": {
       "path": "text/course-intuition-1.jpg",
