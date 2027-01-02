@@ -99,12 +99,12 @@ const TEXT_HINT =
   "(real home, street or office, ordinary people, natural light). The situation, in Russian: ";
 const { texts } = JSON.parse(readFileSync("_build/scenes/texts.json", "utf8"));
 const order = (t) => Number(String(t.id).match(/-(x?)(\d+)$/)?.[2] ?? 9) + (/-x\d+$/.test(t.id) ? 0.5 : 0);
-const missing = texts.filter((t) => !existsSync(`scenes/text/${t.id}.jpg`)).sort((a, b) => order(a) - order(b));
+const missing = texts.filter((t) => !existsSync(`scenes/text/${t.id}.jpg`)).sort((a, b) => (b.prio ?? 0) - (a.prio ?? 0) || order(a) - order(b)); // prio: a set Nikolay asked to have at once
 let tok = 0;
-const tTodo = missing.slice(0, TEXT_PER_DAY);
+const tTodo = missing.slice(0, PUSH ? Math.max(TEXT_PER_DAY, missing.filter((t) => t.prio).length) : TEXT_PER_DAY);
 for (const t of tTodo) {
   try {
-    const part = await gemini(TEXT_HINT + "«" + t.problem + "»." + STYLE);
+    const part = await gemini(TEXT_HINT + "«" + (t.scene || t.problem) + "»." + STYLE);
     mkdirSync("scenes/text", { recursive: true });
     const tmp = `/tmp/text-${t.id}.png`;
     writeFileSync(tmp, Buffer.from(part.inlineData.data, "base64"));

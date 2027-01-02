@@ -1,5 +1,5 @@
 {
- "_note": "Nikolay's own short-video texts (slide 1 problem → slide 2 solution), 30 per app (n 1–30) + extra x1–x3. Use word for word in Russian, in order 1→30, no repeat within 30 days. Picture for slide 1: manifest.json texts['<theme>-<n>'].",
+ "_note": "Nikolay's own short-video texts (slide 1 problem → slide 2 solution), 30 per app (n 1–30) + extra x1–x3. Use word for word in Russian, in order 1→30, no repeat within 30 days. Picture for slide 1: manifest.json texts['<theme>-<n>']. family-tree = the website Rodnya (nikolayshcherbakov.com/rodnya), with approved English texts in *_en; make its videos with _build/rodnya/video.py.",
  "apps": {
   "tarot": [
    {
@@ -2917,6 +2917,218 @@
     "n": "30",
     "problem": "Самый дорогой продукт на кухне — тот, который ты купил и забыл?",
     "solution": "Используй My Fridge и не забывай о своих запасах."
+   }
+  ],
+  "family-tree": [
+   {
+    "n": "1",
+    "problem": "Кем были ваши прадеды?",
+    "solution": "Спросите родных и запишите в дерево.",
+    "problem_en": "Who were your great-grandfathers?",
+    "solution_en": "Ask your family and add them to the tree."
+   },
+   {
+    "n": "2",
+    "problem": "Дети знают имена прабабушек?",
+    "solution": "Покажите им семейное дерево.",
+    "problem_en": "Do your children know their great-grandmothers’ names?",
+    "solution_en": "Show them the family tree."
+   },
+   {
+    "n": "3",
+    "problem": "Бабушка помнит то, чего не знает никто?",
+    "solution": "Запишите её рассказ голосом.",
+    "problem_en": "Does Grandma remember what nobody else knows?",
+    "solution_en": "Record her story in her own voice."
+   },
+   {
+    "n": "4",
+    "problem": "Откуда ваша фамилия?",
+    "solution": "Спросите старших и сохраните их рассказ.",
+    "problem_en": "Where does your surname come from?",
+    "solution_en": "Ask older relatives and save what they say."
+   },
+   {
+    "n": "5",
+    "problem": "Не знаете, кто на старых фото?",
+    "solution": "Покажите родным и подпишите вместе.",
+    "problem_en": "Don’t know who is in the old photos?",
+    "solution_en": "Show your family and label them together."
+   },
+   {
+    "n": "6",
+    "problem": "Родня живёт в разных странах?",
+    "solution": "Соберите всех в одном дереве.",
+    "problem_en": "Relatives in different countries?",
+    "solution_en": "Bring everyone together in one tree."
+   },
+   {
+    "n": "7",
+    "problem": "Сколько поколений семьи вы помните?",
+    "solution": "Запишите всех, кого знаете.",
+    "problem_en": "How many generations can you name?",
+    "solution_en": "Write down everyone you know."
+   },
+   {
+    "n": "8",
+    "problem": "«А каким был мой прадедушка?»",
+    "solution": "Сохраните ответ для ребёнка.",
+    "problem_en": "“What was my great-grandpa like?”",
+    "solution_en": "Save the answer for your child."
+   },
+   {
+    "n": "9",
+    "problem": "Каждый рассказывает по-своему?",
+    "solution": "Запишите обе версии в одном месте.",
+    "problem_en": "Everyone tells it differently?",
+    "solution_en": "Keep both versions in one place."
+   },
+   {
+    "n": "10",
+    "problem": "Не знаете свою дальнюю родню?",
+    "solution": "Позовите двоюродных, они добавят своих.",
+    "problem_en": "Don’t know your distant relatives?",
+    "solution_en": "Invite your cousins, they will add theirs."
+   },
+   {
+    "n": "11",
+    "problem": "Ваши дети не знакомы с роднёй за границей?",
+    "solution": "Покажите им всех на одном дереве.",
+    "problem_en": "Your children have never met family abroad?",
+    "solution_en": "Show them everyone on one tree."
+   },
+   {
+    "n": "12",
+    "problem": "Старые фото лежат в коробке?",
+    "solution": "Добавьте их в семейное дерево.",
+    "problem_en": "Old photos sitting in a box?",
+    "solution_en": "Add them to your family tree."
+   },
+   {
+    "n": "13",
+    "problem": "Внуки спросят о вашем детстве?",
+    "solution": "Расскажите им своим голосом.",
+    "problem_en": "Will your grandchildren ask about your childhood?",
+    "solution_en": "Tell them in your own voice."
+   },
+   {
+    "n": "14",
+    "problem": "Помните девичью фамилию бабушки?",
+    "solution": "Запишите, пока не забылась.",
+    "problem_en": "Remember your grandma’s maiden name?",
+    "solution_en": "Write it down before it is forgotten."
+   },
+   {
+    "n": "15",
+    "problem": "Знаете, кто был до вас?",
+    "solution": "Начните с родителей, это 5 минут.",
+    "problem_en": "Do you know who came before you?",
+    "solution_en": "Start with your parents, it takes 5 minutes."
+   },
+   {
+    "n": "16",
+    "problem": "Этого человека на фото уже никто не помнит?",
+    "solution": "Спросите старших и подпишите снимок.",
+    "problem_en": "Nobody remembers the person in this photo?",
+    "solution_en": "Ask the elders and label the picture."
+   },
+   {
+    "n": "17",
+    "problem": "Не знаете, что подарить родителям?",
+    "solution": "Подарите им семейное дерево.",
+    "problem_en": "Don’t know what to give your parents?",
+    "solution_en": "Give them a family tree."
+   },
+   {
+    "n": "18",
+    "problem": "Запутались, кто кому кем приходится?",
+    "solution": "Сайт подскажет сам.",
+    "problem_en": "Confused about who is related to whom?",
+    "solution_en": "The site works it out for you."
+   },
+   {
+    "n": "19",
+    "problem": "За пять поколений у вас 62 предка. Скольких вы знаете?",
+    "solution": "Запишите их имена.",
+    "problem_en": "You have 62 ancestors in five generations. How many can you name?",
+    "solution_en": "Write down their names."
+   },
+   {
+    "n": "20",
+    "problem": "Истории за столом забываются к утру?",
+    "solution": "Запишите их на телефон.",
+    "problem_en": "Table stories forgotten by morning?",
+    "solution_en": "Record them on your phone."
+   },
+   {
+    "n": "21",
+    "problem": "Девичьи фамилии в семье забыты?",
+    "solution": "Соберите их в одном дереве.",
+    "problem_en": "Maiden names forgotten in your family?",
+    "solution_en": "Collect them in one tree."
+   },
+   {
+    "n": "22",
+    "problem": "Для ребёнка семья это мама и папа?",
+    "solution": "Покажите ему четыре поколения.",
+    "problem_en": "For your child, is family just mum and dad?",
+    "solution_en": "Show them four generations."
+   },
+   {
+    "n": "23",
+    "problem": "Знаете родню только по фото?",
+    "solution": "Позовите их в общее дерево.",
+    "problem_en": "Know your relatives only from photos?",
+    "solution_en": "Invite them to your shared tree."
+   },
+   {
+    "n": "24",
+    "problem": "Что узнают о вас правнуки?",
+    "solution": "Оставьте им свою историю.",
+    "problem_en": "What will your great-grandchildren know about you?",
+    "solution_en": "Leave them your story."
+   },
+   {
+    "n": "25",
+    "problem": "Как ваша семья пережила войну и переезды?",
+    "solution": "Запишите, пока помнят.",
+    "problem_en": "How did your family live through war and moving?",
+    "solution_en": "Write it down while someone remembers."
+   },
+   {
+    "n": "26",
+    "problem": "Где жили ваши предки?",
+    "solution": "Отметьте город у каждого.",
+    "problem_en": "Where did your ancestors live?",
+    "solution_en": "Add a town for each of them."
+   },
+   {
+    "n": "27",
+    "problem": "Фамилии разные, а семья одна?",
+    "solution": "Соедините всех в одном дереве.",
+    "problem_en": "Different surnames, one family?",
+    "solution_en": "Connect everyone in one tree."
+   },
+   {
+    "n": "28",
+    "problem": "Кто самый старший предок, которого помнят?",
+    "solution": "Начните дерево с его имени.",
+    "problem_en": "Who is the oldest ancestor you remember?",
+    "solution_en": "Start your tree with that name."
+   },
+   {
+    "n": "29",
+    "problem": "Думаете, дерево нужно только старикам?",
+    "solution": "Сделайте его для своих детей.",
+    "problem_en": "Think a family tree is only for old people?",
+    "solution_en": "Make it for your children."
+   },
+   {
+    "n": "30",
+    "problem": "За вами стоят поколения. Знаете их имена?",
+    "solution": "Создайте семейное дерево!",
+    "problem_en": "Generations stand behind you. Do you know their names?",
+    "solution_en": "Create your family tree!"
    }
   ]
  }
