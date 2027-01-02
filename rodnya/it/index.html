@@ -7,6 +7,18 @@
 <link rel="alternate" hreflang="en" href="https://nikolayshcherbakov.com/rodnya/"><link rel="alternate" hreflang="ru" href="https://nikolayshcherbakov.com/rodnya/ru/"><link rel="alternate" hreflang="uk" href="https://nikolayshcherbakov.com/rodnya/uk/"><link rel="alternate" hreflang="he" href="https://nikolayshcherbakov.com/rodnya/he/"><link rel="alternate" hreflang="es" href="https://nikolayshcherbakov.com/rodnya/es/"><link rel="alternate" hreflang="pt" href="https://nikolayshcherbakov.com/rodnya/pt/"><link rel="alternate" hreflang="fr" href="https://nikolayshcherbakov.com/rodnya/fr/"><link rel="alternate" hreflang="de" href="https://nikolayshcherbakov.com/rodnya/de/"><link rel="alternate" hreflang="it" href="https://nikolayshcherbakov.com/rodnya/it/"><link rel="alternate" hreflang="tr" href="https://nikolayshcherbakov.com/rodnya/tr/"><link rel="alternate" hreflang="id" href="https://nikolayshcherbakov.com/rodnya/id/"><link rel="alternate" hreflang="ar" href="https://nikolayshcherbakov.com/rodnya/ar/"><link rel="alternate" hreflang="hi" href="https://nikolayshcherbakov.com/rodnya/hi/"><link rel="alternate" hreflang="zh" href="https://nikolayshcherbakov.com/rodnya/zh/"><link rel="alternate" hreflang="ja" href="https://nikolayshcherbakov.com/rodnya/ja/"><link rel="alternate" hreflang="ko" href="https://nikolayshcherbakov.com/rodnya/ko/"><link rel="alternate" hreflang="x-default" href="https://nikolayshcherbakov.com/rodnya/">
 <meta property="og:title" content="Rodnya: albero genealogico gratis online"><meta property="og:description" content="Crea gratis l’albero genealogico della tua famiglia: genitori, nonni, bisnonni e altri. Foto, storie, voci, poster e GEDCOM. Da completare insieme alla famiglia."><meta property="og:url" content="https://nikolayshcherbakov.com/rodnya/it/"><meta property="og:type" content="website"><meta property="og:image" content="https://nikolayshcherbakov.com/rodnya/cover.png"><meta name="twitter:card" content="summary_large_image">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Rodnya", "url": "https://nikolayshcherbakov.com/rodnya/it/", "description": "Crea gratis l’albero genealogico della tua famiglia: genitori, nonni, bisnonni e altri. Foto, storie, voci, poster e GEDCOM. Da completare insieme alla famiglia.", "inLanguage": "it", "applicationCategory": "LifestyleApplication", "operatingSystem": "Any", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}}</script>
+<script>
+/* Visit counter of Rodnya: the site's own GoatCounter account, without cookies and without loading a third-party script.
+   Sends only the page address without #… , a utm_… label, the site the visitor came from and the screen size. Never names, e-mail, tree data or invitation links. */
+{const go=(p,t,e)=>{try{if(!/(^|\.)nikolayshcherbakov\.com$/.test(location.hostname)&&!window.rodnyaCountTest||localStorage.skipgc==='t'||navigator.webdriver&&!window.rodnyaCountTest)return;
+const q=[...new URLSearchParams(location.search)].filter(([k])=>/^utm_(source|medium|campaign)$/.test(k)).map(([k,v])=>k+'='+encodeURIComponent(v.slice(0,60))).join('&');
+let r='';try{const u=new URL(document.referrer);if(u.host!==location.host&&!/supabase\.co$|^accounts\.google\./.test(u.host))r=u.origin+u.pathname}catch{}
+const d=new URLSearchParams({p,t,r,s:[screen.width,screen.height,devicePixelRatio||1].join(),rnd:Math.random().toString(36).slice(2,9)});if(q)d.set('q','?'+q);if(e)d.set('e','true');
+fetch('https://nikolayshcherbakov.goatcounter.com/count?'+d,{mode:'no-cors',keepalive:true,credentials:'omit'}).catch(()=>{})}catch{}};
+window.rodnyaCount=e=>go('rodnya-'+e,'Rodnya: '+e,1);
+go(location.pathname,document.title);
+addEventListener('click',e=>{const a=e.target.closest?.('#start,#nArt,#artH,.cta a');if(a)rodnyaCount(a.id==='start'?'start-button':a.closest('.cta')?'article-to-tree':'articles-menu')})}
+</script>
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 30 30'%3E%3Crect width='30' height='30' rx='7' fill='%230e4636'/%3E%3Cpath d='M15 27V13M15 19L8 13M15 17l7-7' stroke='%23d9efcf' stroke-width='2.4' fill='none'/%3E%3Cg fill='%23e8405a'%3E%3Ccircle cx='8' cy='12' r='4'/%3E%3Ccircle cx='22' cy='10' r='4'/%3E%3Ccircle cx='15' cy='7' r='4.5'/%3E%3C/g%3E%3C/svg%3E">
 <link rel="preconnect" href="https://ftpddueqemsuksoftzua.supabase.co" crossorigin><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="preload" as="script" href="/rodnya/supabase-2.80.0.js">
@@ -401,6 +413,7 @@ function whole(){const mine=anc(S.me),N=[],L=[],G=new Map(),nb={},ad=(a,b,d)=>{i
  let a=1/0,b=-1/0,c=1/0,d=-1/0;for(const n of N){a=Math.min(a,n.x-W/2);b=Math.max(b,n.x+W/2);c=Math.min(c,n.y);d=Math.max(d,n.y+H)}
  return{N,L,mine,fx,fy:N.find(n=>n.id===S.me)?.y||0,box:[a,c,b-a,d-c]}}
 // a big family opens whole; after that the choice in the list decides
+let wasS=false;const tally=e=>window.rodnyaCount?.(e);
 const ALL=99,wide=()=>gen?gen===ALL:!S.sample&&all().length>30;
 const setGen=(g,keep)=>{gen=g;if(keep)try{localStorage.setItem(KEY+'.gen',g)}catch{}render(true)};
 // text is measured in the real font: it shrinks a little if needed, and only then is cut
@@ -436,7 +449,7 @@ function fit(whole){whole=whole||blank();const s=$('stage'),w=s.clientWidth,ph=i
 const CK=()=>KEY+'.copy.'+(S.tree||''),copyLen=()=>JSON.stringify(S.p).length,copyGet=()=>{try{return JSON.parse(localStorage.getItem(CK()))||{}}catch{return{}}},copySet=o=>{try{localStorage.setItem(CK(),JSON.stringify(o))}catch{}};
 function copyAsk(){const c=copyGet();$('copy').hidden=!!S.sample||all().length<5||Date.now()<(c.next||0)||c.len===copyLen()}
 function render(refit){const E=blank();if(E){sel=null;refit=true}$('world').innerHTML=E?drawBlank():drawTree();for(const i of['xPng','xGed','xJson'])$(i).hidden=E;for(const i of['q','gen'])$(i).disabled=E;$('gen').value=wide()?ALL:gen0();const on=new Set(B.N.map(n=>n.id)).size-(B.N.some(n=>n.slot)?1:0);$('more').hidden=E||!!S.sample||wide()||on>=all().length;$('more').textContent=T.more(on,all().length);if(refit)fit();else place();
- $('sampleNote').hidden=!S.sample;
+ if(wasS&&!S.sample&&!S.tree)tally('tree-started');wasS=!!S.sample;$('sampleNote').hidden=!S.sample;
  // on a phone the loading button of the invented family goes under the tree, so the tree itself is seen at once
  if(innerWidth<761&&S.sample&&!E)$('stage').after($('load2'));else $('sampleNote').append($('load2'));$('load2').hidden=!S.sample;$('undo').disabled=!hist.length;
  // starting a tree is for those who have none; an owner finds a second tree in the settings
@@ -649,8 +662,8 @@ const cloud=(()=>{let inn=false;try{inn=CLOUD.on&&!!localStorage.getItem(KEY+'.a
  async function settle(){for(let i=0;busy&&i<40;i++)await new Promise(r=>setTimeout(r,250));if(S.tree&&(Object.keys(S.dirty||{}).length||S.meDirty)&&!await push())throw{unsaved:1}}
  async function openTree(id,known){if(!known){await settle();await saveLocal();await settle();await load()}const t=trees.find(x=>x.id===id);if(!t)throw 0;const d=await rows(id),p={};for(const r of d)if(!r.deleted)p[r.id]=norm(r.data,r.id);const k=Object.keys(p)[0];if(!k)throw 0;
   const m=p[t.me]?t.me:'';S={tree:id,role:t.role,me:m,focus:m||(p[t.root]?t.root:k),p,dirty:{},cur:d.at(-1).updated_at};hist=[];sel=null;persist();view(false);render(true);say('synced')}
- async function join(){if(!joinTok||!user)return;const k=joinTok;joinTok='';const id=await ok(sb.rpc('join_tree',{k}));try{localStorage.removeItem(JK)}catch{}if(!id){msg(T.badInv);return}await openTree(id);$('adlg').close();toast(S.me?T.synced:T.joined)}
- async function signedIn(u){if(user?.id===u.id)return;user=u;step='mail';link='';try{const w=localStorage.getItem(KEY+'.who');other=!!w&&w!==u.id;localStorage.setItem(KEY+'.who',u.id)}catch{}try{await check();other=false;if(joinTok)await join();else if(!S.tree&&!S.sample)await saveLocal();else if(!S.tree&&S.sample&&trees.length)await openTree(trees[0].id,1);push();pull()}catch{say('offline')}setIn(true);ui0();if($('adlg').open)show()}
+ async function join(){if(!joinTok||!user)return;const k=joinTok;joinTok='';const id=await ok(sb.rpc('join_tree',{k}));try{localStorage.removeItem(JK)}catch{}if(!id){msg(T.badInv);return}tally('joined');await openTree(id);$('adlg').close();toast(S.me?T.synced:T.joined)}
+ async function signedIn(u){if(user?.id===u.id)return;user=u;step='mail';link='';try{const w=localStorage.getItem(KEY+'.who');other=!!w&&w!==u.id;if(w!==u.id)tally('signed-in');localStorage.setItem(KEY+'.who',u.id)}catch{}try{await check();other=false;if(joinTok)await join();else if(!S.tree&&!S.sample)await saveLocal();else if(!S.tree&&S.sample&&trees.length)await openTree(trees[0].id,1);push();pull()}catch{say('offline')}setIn(true);ui0();if($('adlg').open)show()}
  let gQ;const gAsk=()=>{gQ??=fetch(CLOUD.url+'/auth/v1/settings',{headers:{apikey:CLOUD.key}}).then(q=>q.json()).then(j=>{gOn=!!j.external?.google;if(gOn&&!user&&$('adlg').open&&step==='mail'&&!$('aEmail')?.value)draw()}).catch(()=>{gQ=null})};
  let gOn=false; // the Google button appears by itself once the provider is switched on in Supabase
  const mine=()=>S.tree&&S.role==='owner';
@@ -673,7 +686,7 @@ const cloud=(()=>{let inn=false;try{inn=CLOUD.on&&!!localStorage.getItem(KEY+'.a
  $('aBody').onclick=async e=>{const b=e.target.closest('[data-a]');if(!b||b.disabled)return;if('sure'in b.dataset&&!b.dataset.sure){b.dataset.sure=1;b.textContent=T.sure;return}const a=b.dataset.a;b.disabled=true;msg('');
   try{if(a==='open'){link='';await openTree(b.dataset.id);$('adlg').close();return}
    if(a==='save')await saveLocal();
-   if(a==='mk')link=location.origin+pathL(lang)+'#join-'+await ok(sb.rpc('create_invite',{t:S.tree,p_role:$('aRole').value}));
+   if(a==='mk')link=location.origin+pathL(lang)+'#join-'+await ok(sb.rpc('create_invite',{t:S.tree,p_role:$('aRole').value})),tally('invite-link');
    if(a==='copy'){try{await navigator.clipboard.writeText(link);msg(T.copied)}catch{$('aLink').select()}b.disabled=false;return}
    if(a==='share'){try{await navigator.share({text:T.shareT,url:link})}catch{}b.disabled=false;return}
    if(a==='off'){await ok(sb.rpc('revoke_invites',{t:S.tree}));link='';msg(T.linksOff)}

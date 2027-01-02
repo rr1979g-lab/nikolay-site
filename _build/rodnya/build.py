@@ -3,7 +3,7 @@
 Edit app.html (Russian, English and Hebrew texts are inside it) or lang/*.txt, then run this file. Never edit rodnya/*.html by hand."""
 import os,re,json,html,subprocess
 B=os.path.dirname(os.path.abspath(__file__));O=os.path.join(B,'..','..','rodnya');SITE='https://nikolayshcherbakov.com'
-app=open(B+'/app.html').read()
+app=open(B+'/app.html').read().replace('<!--COUNT-->','<script>\n'+open(B+'/count.js').read()+'</script>') # inline: the query is cleared from the address early
 HEAD={'en':('Eng','Rodnya: free family tree maker online','Build your family tree online for free: parents, grandparents, great-grandparents. Photos, stories, voices, poster and GEDCOM. Fill it in together as a family.'),
 'ru':('Рус','Родня: семейное древо онлайн бесплатно','Бесплатное семейное древо онлайн: родители, деды, прадеды и вся родня. Фото, истории, голоса, плакат и GEDCOM. Заполняйте вместе с роднёй.'),
 'he':('עבר','Rodnya: עץ משפחה אונליין בחינם','בונים עץ משפחה בחינם: הורים, סבים, סבתות וכל הקרובים. תמונות, סיפורים, הקלטות קול, כרזה ו-GEDCOM. ממלאים יחד עם המשפחה.')}
@@ -34,6 +34,7 @@ for l in ls:
     p=re.sub(r'(<h1[^>]*>)([^<|]*)\|([^<]*)',r'\1\2<em>\3</em>',p)
     if l not in('en','ru','he'):p=p.replace('<script>{',f'<script src="/rodnya/lang/{l}.js"></script>\n<script>{{',1)
     dr=O if l=='en' else f'{O}/{l}';os.makedirs(dr,exist_ok=True);open(dr+'/index.html','w').write(p)
+import shutil;shutil.copy(B+'/count.js',O+'/count.js')
 # privacy pages
 P=open(B+'/privacy.html').read();parts=re.findall(r'<!--(\w\w)\|(.*?)-->(.*?)(?=<!--\w\w\||\Z)',P,re.S)
 PD={'en':'What the free family tree site Rodnya stores and where, who can see your tree, how to delete your data, and the rules of use.','ru':'Что хранит бесплатный сайт семейных деревьев «Родня» и где, кто видит ваше древо, как удалить данные и какие правила действуют.'}

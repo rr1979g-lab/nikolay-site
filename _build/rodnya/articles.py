@@ -36,7 +36,7 @@ def build(B,O,SITE,T,HEAD,ORDER,url):
 <html lang="{l}" dir="{"rtl" if l in("he","ar") else "ltr"}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>{e(title)}</title>
 <meta name="description" content="{q(desc)}"><link rel="canonical" href="{us[l]}">{alt}
 <meta property="og:title" content="{q(title)}"><meta property="og:description" content="{q(desc)}"><meta property="og:url" content="{us[l]}"><meta property="og:type" content="{typ}"><meta property="og:image" content="{img}"><meta name="twitter:card" content="summary_large_image">
-<link rel="icon" href="/rodnya/art/emblem.webp"><link rel="stylesheet" href="/rodnya/articles/style.css">
+<link rel="icon" href="/rodnya/art/emblem.webp"><link rel="stylesheet" href="/rodnya/articles/style.css"><script src="/rodnya/count.js" defer></script>
 {"".join('<script type="application/ld+json">'+json.dumps(z,ensure_ascii=False).replace("</","<\\/")+"</script>" for z in ld)}</head><body>
 <header><div><a class="n" href="{path(url(l))}"><img src="/rodnya/art/emblem.webp" alt="" width="40" height="40">{e(x.get("brand","Rodnya"))}</a><a href="{path(iu(l))}">{e(x["aNav"])}</a></div></header>
 {body}</body></html>
